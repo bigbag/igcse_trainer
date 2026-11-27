@@ -43,7 +43,7 @@ export function renderShell(catalog: Catalog, actions: {course:(id:string) => vo
 }
 export function updateShell(shell: Shell, state: LearnerState, levels: readonly Level[], route: Route): void {
   const locked = state.activeAttempt?.mode === 'exam' && state.activeAttempt.status !== 'complete';
-  shell.controls.hidden = route.kind === 'profile' || route.kind === 'manage-progress';
+  shell.controls.hidden = route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision';
   shell.course.value = state.courseId; shell.course.disabled = locked;
   shell.level.replaceChildren(...levels.map(l => new Option(l.title,l.id)));
   shell.level.value = state.levelId; shell.level.disabled = locked || levels.length === 1;
@@ -55,6 +55,8 @@ export function updateShell(shell: Shell, state: LearnerState, levels: readonly 
   } else {
     const topics = link('All topics',`#/course/${state.courseId}`);
     const exams = link('Mock exams',`#/exams/${state.courseId}`);
+    const revision = link('Exam revision','#/exam-revision');
+    if (route.kind === 'exam-revision') revision.setAttribute('aria-current','page');
     const profile = link('Progress','#/profile');
     if (route.kind === 'profile') profile.setAttribute('aria-current','page');
     if (route.kind === 'manage-progress') profile.setAttribute('aria-current','location');
@@ -62,6 +64,6 @@ export function updateShell(shell: Shell, state: LearnerState, levels: readonly 
     if (route.kind === 'exam-list') exams.setAttribute('aria-current','page');
     if (route.kind === 'topic' || route.kind === 'practice') topics.setAttribute('aria-current','location');
     if (route.kind === 'review') (state.activeAttempt?.mode === 'exam' ? exams : topics).setAttribute('aria-current','location');
-    shell.nav.append(topics,exams,profile);
+    shell.nav.append(topics,exams,revision,profile);
   }
 }

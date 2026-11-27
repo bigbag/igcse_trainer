@@ -4,6 +4,7 @@ import { isCourseId } from './content/validate.ts';
 export type Route = {kind:'home';courseId?:CourseId}
   | {kind:'topic';courseId:CourseId;topicId:string}
   | {kind:'exam-list';courseId:CourseId}
+  | {kind:'exam-revision'}
   | {kind:'coverage';courseId:CourseId}
   | {kind:'profile'}
   | {kind:'manage-progress'}
@@ -17,7 +18,7 @@ export function parseRoute(hash: string): Route {
   try { parts = hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent); }
   catch { return {kind:'home'}; }
   const [kind,first,second] = parts;
-  if (parts.length === 1 && (kind === 'profile' || kind === 'manage-progress')) return {kind};
+  if (parts.length === 1 && (kind === 'profile' || kind === 'manage-progress' || kind === 'exam-revision')) return {kind};
   if (parts.length === 3 && kind === 'topic' && isCourseId(first) && id(second)) return {kind:'topic',courseId:first,topicId:second};
   if (parts.length === 2 && isCourseId(first)) {
     if (kind === 'course') return {kind:'home',courseId:first};

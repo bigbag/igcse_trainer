@@ -19,6 +19,7 @@ import { renderQuestion } from './views/question.ts';
 import { renderSolution } from './views/solution.ts';
 import { renderReview } from './views/review.ts';
 import { renderCoverage } from './views/coverage.ts';
+import { renderExamRevision } from './views/exam-revision.ts';
 import { renderManageProgress, renderProfile } from './views/profile.ts';
 
 const base = new URL(import.meta.env.BASE_URL,document.baseURI).href;
@@ -55,8 +56,7 @@ function routeHash(route: Route): string {
   if (route.kind === 'topic') return `#/topic/${route.courseId}/${route.topicId}`;
   if (route.kind === 'exam-list') return `#/exams/${route.courseId}`;
   if (route.kind === 'coverage') return `#/coverage/${route.courseId}`;
-  if (route.kind === 'profile') return '#/profile';
-  if (route.kind === 'manage-progress') return '#/manage-progress';
+  if (route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision') return `#/${route.kind}`;
   return `#/${route.kind}/${route.attemptId}`;
 }
 function answered(attempt: Attempt): number {
@@ -227,7 +227,7 @@ async function render(): Promise<void> {
     const active = 'attemptId' in route ? state.activeAttempt : null;
     const courseId = active?.courseId ?? ('courseId' in route ? route.courseId : undefined) ?? state.courseId;
     const entry = catalog.courses.find(c => c.id === courseId) ?? catalog.courses[0];
-    const pack = active || route.kind === 'profile' || route.kind === 'manage-progress' ? null : await loadCourse(entry,base);
+    const pack = active || route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision' ? null : await loadCourse(entry,base);
     if (version !== generation) return;
     current = pack; state.courseId = active?.courseId ?? entry.id;
     if (active) state.levelId = active.levelId;
@@ -239,6 +239,7 @@ async function render(): Promise<void> {
     let view: HTMLElement;
     if (route.kind === 'profile') view = renderProfile(catalog.courses,state);
     else if (route.kind === 'manage-progress') view = renderManageProgress(catalog.courses,state,resetSubjects);
+    else if (route.kind === 'exam-revision') view = renderExamRevision();
     else if (active) {
       if (route.kind === 'review') {
         const review = getReview(active);
@@ -276,7 +277,7 @@ async function render(): Promise<void> {
     updateExamNavigation(); tick();
     const heading = shell.main.querySelector<HTMLElement>(route.kind === 'practice' && state.activeAttempt?.status === 'solution' ? '.solution h2' : 'h1');
     if (heading) { heading.tabIndex = -1; heading.focus(); }
-    document.title = `${route.kind === 'profile' ? 'Progress' : route.kind === 'manage-progress' ? 'Manage progress' : active?.content.courseTitle ?? entry.title} · Year 11 Study desk`;
+    document.title = `${route.kind === 'profile' ? 'Progress' : route.kind === 'manage-progress' ? 'Manage progress' : route.kind === 'exam-revision' ? 'Exam revision' : active?.content.courseTitle ?? entry.title} · Year 11 Study desk`;
   } catch (error) {
     if (version !== generation) return;
     const recovery = error instanceof CourseRevisionMismatch
