@@ -43,8 +43,7 @@ Keep school files and student data outside the repository. Do not commit local s
 
 The trainer shuffles choices by default when an attempt starts. Set `shuffleOptions` to `false` only if the question needs a fixed order. Retry and reload keep the order saved for that attempt.
 
-See [the content review](docs/content-review.md) for the coverage map, sources and limits.
-The syllabus audit is not in the learner menu. Open `#/coverage/<course>` directly to inspect objectives and their lesson and practice links.
+To check syllabus coverage, select a subject and level first. Then open `#/coverage/<course>` on the running site. For example, use `#/coverage/mathematics`. The page shows objectives, source references, available lessons and practice, and any gaps. It is not in the study menu.
 
 ## Publish
 
