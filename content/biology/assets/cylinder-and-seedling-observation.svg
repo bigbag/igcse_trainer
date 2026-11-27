@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 694 301" role="img" aria-labelledby="title">
+<title id="title">Measuring cylinder with a meniscus near 18 mL and a seedling specimen with a 4 mm scale bar</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M96 38h66v213H96z" fill="#edf4f6" stroke="#253a53" stroke-width="2.2"/>
+<rect x="80" y="250" width="100" height="15" rx="4" fill="#c9d9e0" stroke="#17283b"/>
+<path d="M98 118q32 16 62 0v130H98z" fill="#a8d3e4" stroke="#253a53" stroke-width="1.6"/>
+<path d="M139 70L161 70" stroke="#17283b" fill="none"/><text x="177" y="75" >26</text>
+<path d="M139 84L161 84" stroke="#17283b" fill="none"/><text x="177" y="89" >24</text>
+<path d="M139 98L161 98" stroke="#17283b" fill="none"/><text x="177" y="103" >22</text>
+<path d="M139 112L161 112" stroke="#17283b" fill="none"/><text x="177" y="117" >20</text>
+<path d="M139 126L161 126" stroke="#17283b" fill="none"/><text x="177" y="131" >18</text>
+<path d="M139 140L161 140" stroke="#17283b" fill="none"/><text x="177" y="145" >16</text>
+<path d="M139 154L161 154" stroke="#17283b" fill="none"/><text x="177" y="159" >14</text>
+<path d="M139 168L161 168" stroke="#17283b" fill="none"/><text x="177" y="173" >12</text>
+<text x="128" y="26" >mL</text>
+<text x="33" y="284" >Read at eye level.</text>
+<path d="M430 118q-48-15-62 25q4 30 48 28q39-2 46-25q0-17-32-28Z" fill="#e4cc94" stroke="#735c3e" stroke-width="2"/>
+<path d="M414 170q-4 23 12 43q9 9 7 29m-17-50-14 11m23 12 16 7" fill="none" stroke="#826946" stroke-width="4"/>
+<path d="M423 122Q429 74 459 57" fill="none" stroke="#517d47" stroke-width="6"/>
+<path d="M447 65q-13-28 12-39q9 26-12 39m7-2q23-14 40-3q-12 17-40 6" fill="#98bb81" stroke="#517d47" stroke-width="1.5"/>
+<path d="M439 264L479 264" stroke="#17283b" fill="none"/>
+<path d="M439 259L439 269" stroke="#17283b" fill="none"/>
+<path d="M479 259L479 269" stroke="#17283b" fill="none"/>
+<text x="443" y="287" >4 mm</text>
+<text x="511" y="70" >Seedling specimen</text>
+<path d="M509 77L460 69" stroke="#17283b" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">A triangular pyramid</title>
+  <desc id="desc">Triangular pyramid ABCD with base ABC, top vertex D, and a right angle at C in the base. AB is the common edge of the base and face ABD.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M55 145 L103 188 L266 135 L148 38 Z M148 38 L103 188 M55 145 L266 135"/>
+    
+    <path d="M93 179 L106 175 L119 183"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="42" y="152">A</text><text x="280" y="140">B</text><text x="99" y="205">C</text><text x="149" y="26">D</text>
+  </g>
+</svg>

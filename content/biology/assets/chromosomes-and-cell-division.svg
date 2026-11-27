@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 253" role="img" aria-labelledby="title">
+<title id="title">Conserving chromosome number in mitosis and halving it in meiosis</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="15" y="25" >Before division</text>
+<text x="245" y="25" >After replication</text>
+<text x="521" y="25" >Final nuclei in each process</text>
+<ellipse cx="103" cy="114" rx="55" ry="42" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="316" cy="114" rx="55" ry="42" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="557" cy="76" rx="33" ry="31" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="648" cy="76" rx="33" ry="31" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="557" cy="172" rx="33" ry="16" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="648" cy="172" rx="33" ry="16" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="557" cy="213" rx="33" ry="16" fill="#f5f1dd" stroke="#17283b"/>
+<ellipse cx="648" cy="213" rx="33" ry="16" fill="#f5f1dd" stroke="#17283b"/>
+<path d="M94 104v20" fill="none" stroke="#5d7595" stroke-width="4"/>
+<path d="M113 104v20" fill="none" stroke="#b3777c" stroke-width="4"/>
+<path d="M548 66v20" fill="none" stroke="#5d7595" stroke-width="4"/>
+<path d="M567 66v20" fill="none" stroke="#b3777c" stroke-width="4"/>
+<path d="M640 66v20" fill="none" stroke="#5d7595" stroke-width="4"/>
+<path d="M658 66v20" fill="none" stroke="#b3777c" stroke-width="4"/>
+<path d="M554 162v20" fill="none" stroke="#5d7595" stroke-width="4"/>
+<path d="M650 162v20" fill="none" stroke="#b3777c" stroke-width="4"/>
+<path d="M554 203v20" fill="none" stroke="#5d7595" stroke-width="4"/>
+<path d="M650 203v20" fill="none" stroke="#b3777c" stroke-width="4"/>
+<path d="M291 100l16 30m0-30l-16 30" fill="none" stroke="#5d7595" stroke-width="4"/>
+<path d="M323 100l16 30m0-30l-16 30" fill="none" stroke="#b3777c" stroke-width="4"/>
+<path d="M168 114L256 114" stroke="#17283b" fill="none"/><path d="M247.8959760788259 117.91468980700107L256 114L247.8959760788259 110.08531019299893" stroke="#17283b" fill="none"/>
+<path d="M376 104L512 76" stroke="#17283b" fill="none"/><path d="M504.8518653247864 81.46847059652048L512 76L503.2730480585849 73.79992958925602" stroke="#17283b" fill="none"/>
+<path d="M376 125L512 182" stroke="#17283b" fill="none"/><path d="M503.0126959134265 182.4778757740871L512 182L506.0390692386047 175.25705520874953" stroke="#17283b" fill="none"/>
+<text x="412" y="89" font-size="14">Mitosis</text>
+<text x="411" y="167" font-size="14">Meiosis</text>
+<text x="46" y="177" >Two chromosomes</text>
+<text x="245" y="177" >Each has two copies</text>
+<text x="514" y="123" font-size="13">Two sets in each nucleus.</text>
+<text x="512" y="244" font-size="13">One set per final nucleus.</text>
+</g>
+</svg>

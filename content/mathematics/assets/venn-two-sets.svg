@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 180" role="img" aria-labelledby="title desc">
+  <title id="title">Venn diagram of art and music students</title>
+  <desc id="desc">The universe surrounds two overlapping circles. The art-only count is 12, the overlap count is 6, the music-only count is 8, and 4 students are outside both circles.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="7" y="7" width="332" height="166"/>
+    <circle cx="130" cy="92" r="62"/><circle cx="210" cy="92" r="62"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="16" text-anchor="middle">
+    <text x="26" y="27">E</text><text x="100" y="68">A</text><text x="238" y="68">B</text>
+    <text x="104" y="99">12</text><text x="170" y="99">6</text><text x="237" y="99">8</text><text x="306" y="145">4</text>
+  </g>
+</svg>

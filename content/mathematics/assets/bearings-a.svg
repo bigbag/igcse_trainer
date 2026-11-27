@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Three-figure bearings from point P</title>
+  <desc id="desc">At P, north points up. A is northeast of P with bearing 035 degrees. B is southeast of P with bearing 155 degrees.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M202 58 L157 122 L198 211 Z"/>
+    <path d="M157 122 V30 l-5 8 M157 30 l5 8" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="214" y="52">A</text><text x="209" y="215">B</text><text x="144" y="136">P</text><text x="157" y="22">N</text>
+  </g>
+</svg>

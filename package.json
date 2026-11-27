@@ -1,0 +1,23 @@
+{
+  "name": "year11-study-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "content": "node scripts/build-content.ts",
+    "dev": "npm run content && vite --host 127.0.0.1",
+    "build": "npm run typecheck && npm run content && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.ts tests/content/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "marked": "^18.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 299" role="img" aria-labelledby="title">
+<title id="title">Model population over time, including lag, rapid rise, plateau and decline</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M68 240L608 240" stroke="#c4cbd0" fill="none"/><text x="57" y="245" text-anchor="end">0</text>
+<path d="M68 200L608 200" stroke="#c4cbd0" fill="none"/><text x="57" y="205" text-anchor="end">20</text>
+<path d="M68 160L608 160" stroke="#c4cbd0" fill="none"/><text x="57" y="165" text-anchor="end">40</text>
+<path d="M68 120L608 120" stroke="#c4cbd0" fill="none"/><text x="57" y="125" text-anchor="end">60</text>
+<path d="M68 80L608 80" stroke="#c4cbd0" fill="none"/><text x="57" y="85" text-anchor="end">80</text>
+<path d="M68 40L608 40" stroke="#c4cbd0" fill="none"/><text x="57" y="45" text-anchor="end">100</text>
+<path d="M68 240L68 246" stroke="#17283b" fill="none"/><text x="68" y="266" text-anchor="middle">0</text>
+<path d="M158 240L158 246" stroke="#17283b" fill="none"/><text x="158" y="266" text-anchor="middle">2</text>
+<path d="M248 240L248 246" stroke="#17283b" fill="none"/><text x="248" y="266" text-anchor="middle">4</text>
+<path d="M338 240L338 246" stroke="#17283b" fill="none"/><text x="338" y="266" text-anchor="middle">6</text>
+<path d="M428 240L428 246" stroke="#17283b" fill="none"/><text x="428" y="266" text-anchor="middle">8</text>
+<path d="M518 240L518 246" stroke="#17283b" fill="none"/><text x="518" y="266" text-anchor="middle">10</text>
+<path d="M608 240L608 246" stroke="#17283b" fill="none"/><text x="608" y="266" text-anchor="middle">12</text>
+<path d="M68 40L68 240" stroke="#17283b" fill="none"/>
+<path d="M68 240L611 240" stroke="#17283b" fill="none"/>
+<text x="13" y="25" >Population count</text>
+<text x="295" y="291" >Time (weeks)</text>
+<path d="M68 230L113 228L158 220L203 200L248 156L293 110L338 84L383 76L428 76L473 78L518 92L563 120L608 138" fill="none" stroke="#325d78" stroke-width="3"/>
+<ellipse cx="68" cy="230" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="113" cy="228" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="158" cy="220" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="203" cy="200" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="248" cy="156" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="293" cy="110" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="338" cy="84" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="383" cy="76" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="428" cy="76" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="473" cy="78" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="518" cy="92" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="563" cy="120" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+<ellipse cx="608" cy="138" rx="3.5" ry="3.5" fill="#b8d4df" stroke="#17283b"/>
+</g>
+</svg>

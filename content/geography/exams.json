@@ -1,0 +1,186 @@
+[
+  {
+    "id": "geography-unit-1",
+    "title": "Unit 1: Physical Geography — timed practice",
+    "levelId": "standard",
+    "durationMinutes": 30,
+    "paperTopicId": "unit-1-paper",
+    "sections": [
+      {
+        "title": "River environments",
+        "count": 5,
+        "familyIds": [
+          "geography-physical-rivers-clause-1-1a",
+          "geography-physical-rivers-clause-1-1c",
+          "geography-physical-rivers-clause-1-2b",
+          "geography-physical-rivers-clause-1-2c",
+          "geography-physical-rivers-clause-1-3a",
+          "geography-physical-rivers-clause-1-3b",
+          "geography-physical-rivers-clause-1-3c",
+          "geography-physical-rivers-basin",
+          "geography-physical-rivers-transport"
+        ]
+      },
+      {
+        "title": "Coastal environments",
+        "count": 5,
+        "familyIds": [
+          "geography-physical-coasts-clause-2-1b",
+          "geography-physical-coasts-clause-2-1c",
+          "geography-physical-coasts-clause-2-2a",
+          "geography-physical-coasts-clause-2-2b",
+          "geography-physical-coasts-clause-2-2c",
+          "geography-physical-coasts-clause-2-3a",
+          "geography-physical-coasts-clause-2-3b",
+          "geography-physical-coasts-drift",
+          "geography-physical-coasts-defence"
+        ]
+      },
+      {
+        "title": "Hazardous environments",
+        "count": 4,
+        "familyIds": [
+          "geography-physical-hazards-clause-3-1a",
+          "geography-physical-hazards-clause-3-2a",
+          "geography-physical-hazards-clause-3-2b",
+          "geography-physical-hazards-clause-3-2c",
+          "geography-physical-hazards-clause-3-3a",
+          "geography-physical-hazards-clause-3-3b",
+          "geography-physical-hazards-clause-3-3c",
+          "geography-physical-hazards-boundary",
+          "geography-physical-hazards-cyclone"
+        ]
+      },
+      {
+        "title": "Physical fieldwork and skills",
+        "count": 6,
+        "familyIds": [
+          "geography-physical-river-fieldwork-discharge",
+          "geography-physical-river-fieldwork-gradient",
+          "geography-physical-coastal-fieldwork-mean",
+          "geography-physical-coastal-fieldwork-sampling",
+          "geography-physical-hazardous-fieldwork-proportion",
+          "geography-physical-hazardous-fieldwork-evidence",
+          "geography-physical-physical-geographical-skills-scale",
+          "geography-physical-physical-geographical-skills-statistics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geography-unit-2",
+    "title": "Unit 2: Human Geography — timed practice",
+    "levelId": "standard",
+    "durationMinutes": 30,
+    "paperTopicId": "unit-2-paper",
+    "sections": [
+      {
+        "title": "Economic activity and energy",
+        "count": 3,
+        "familyIds": [
+          "human-sector-classification",
+          "human-population-theory",
+          "human-clause-4-1b",
+          "human-clause-4-1c",
+          "human-clause-4-2a",
+          "human-clause-4-2b",
+          "human-clause-4-3a",
+          "human-clause-4-3b",
+          "human-clause-4-3c"
+        ]
+      },
+      {
+        "title": "Rural environments",
+        "count": 3,
+        "familyIds": [
+          "human-biome-location",
+          "human-farming-system",
+          "human-clause-5-1b",
+          "human-clause-5-2a",
+          "human-clause-5-2b",
+          "human-clause-5-2c",
+          "human-clause-5-3a",
+          "human-clause-5-3b",
+          "human-clause-5-3c"
+        ]
+      },
+      {
+        "title": "Urban environments",
+        "count": 3,
+        "familyIds": [
+          "human-urban-process",
+          "human-fringe-land",
+          "human-clause-6-1b",
+          "human-clause-6-1c",
+          "human-clause-6-2a",
+          "human-clause-6-2b",
+          "human-clause-6-2c",
+          "human-clause-6-3b",
+          "human-clause-6-3c"
+        ]
+      },
+      {
+        "title": "Human fieldwork and skills",
+        "count": 5,
+        "familyIds": [
+          "human-energy-sampling",
+          "human-energy-evaluation",
+          "human-rural-percent",
+          "human-rural-evidence",
+          "human-bangkok-counts",
+          "human-bangkok-frontages",
+          "human-scale",
+          "human-sampling"
+        ]
+      },
+      {
+        "title": "Fragile environments and climate change",
+        "count": 2,
+        "familyIds": [
+          "global-7-1a",
+          "global-7-1b",
+          "global-7-1c",
+          "global-7-2a",
+          "global-7-2b",
+          "global-7-2c",
+          "global-7-3a",
+          "global-7-3b",
+          "global-7-3c",
+          "global-sea-level"
+        ]
+      },
+      {
+        "title": "Globalisation and migration",
+        "count": 2,
+        "familyIds": [
+          "global-8-1a",
+          "global-8-1b",
+          "global-8-1c",
+          "global-8-2a",
+          "global-8-2b",
+          "global-8-2c",
+          "global-8-3a",
+          "global-8-3b",
+          "global-8-3c",
+          "global-flow-map"
+        ]
+      },
+      {
+        "title": "Development and human welfare",
+        "count": 2,
+        "familyIds": [
+          "global-9-1a",
+          "global-9-1b",
+          "global-9-1c",
+          "global-9-2a",
+          "global-9-2b",
+          "global-9-2c",
+          "global-9-3a",
+          "global-9-3b",
+          "global-9-3c",
+          "global-pyramid"
+        ]
+      }
+    ]
+  }
+]

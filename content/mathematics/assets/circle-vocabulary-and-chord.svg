@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 240" role="img" aria-labelledby="title desc">
+  <title id="title">Chord, diameter, tangent and perpendicular</title>
+  <desc id="desc">A circle centred on O. Line MS joins the top and bottom of the circle through the centre. Chord AB runs across the lower part. The line from O meets it at a right angle at K. The tangent line through R is vertical and the radius OR is horizontal.</desc>
+  <circle cx="147" cy="113" r="81" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <polyline points="147.00,32.00 147.00,194.00" fill="none" stroke="currentColor" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <polyline points="85.00,165.00 209.00,165.00" fill="none" stroke="currentColor" stroke-width="2.2" />
+  <polyline points="147.00,113.00 228.00,113.00 228.00,210.00" fill="none" stroke="currentColor" stroke-width="2.2" /><polyline points="228.00,26.00 228.00,113.00" fill="none" stroke="currentColor" stroke-width="2.2" />
+  <path d="M147 155h10v10 M218 113V103H228" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="147.00" y="22.00">M</text><text x="147.00" y="214.00">S</text><text x="134.00" y="108.00">O</text><text x="73.00" y="177.00">A</text><text x="219.00" y="177.00">B</text><text x="151.00" y="182.00">K</text><text x="242.00" y="118.00">R</text><text x="267.00" y="32.00">Tangent</text></g>
+</svg>

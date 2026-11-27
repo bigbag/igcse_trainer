@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" role="img" aria-labelledby="title desc">
+<title id="title">Model arterial pressure during one cardiac cycle</title>
+<desc id="desc">Time in seconds and pressure in millimetres of mercury: 0, 73; 0.1, 90; 0.2, 116; 0.3, 100; 0.5, 85; 0.8, 73.</desc>
+<rect width="640" height="390" fill="white"/>
+<g font-family="system-ui,sans-serif" fill="#17283b" font-size="16">
+<text x="230" y="28">Model arterial pressure</text>
+<text x="300" y="375">Time (s)</text>
+<text x="18" y="200" transform="rotate(-90 18 200)">Arterial pressure (mmHg)</text>
+<g stroke="#d6dfe6" stroke-width="1"><path d="M95 320H575 M95 270H575 M95 220H575 M95 170H575 M95 120H575 M95 70H575"/></g>
+<g fill="none" stroke="#17283b" stroke-width="2"><path d="M95 70V320H575"/><path d="M95 320v6 M215 320v6 M335 320v6 M455 320v6 M575 320v6"/></g>
+<g text-anchor="end"><text x="85" y="325">70</text><text x="85" y="275">80</text><text x="85" y="225">90</text><text x="85" y="175">100</text><text x="85" y="125">110</text><text x="85" y="75">120</text></g>
+<g text-anchor="middle"><text x="95" y="348">0</text><text x="215" y="348">0.2</text><text x="335" y="348">0.4</text><text x="455" y="348">0.6</text><text x="575" y="348">0.8</text></g>
+<polyline points="95,305 155,220 215,90 275,170 395,245 575,305" fill="none" stroke="#a14252" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#a14252"><circle cx="95" cy="305" r="4"/><circle cx="155" cy="220" r="4"/><circle cx="215" cy="90" r="4"/><circle cx="275" cy="170" r="4"/><circle cx="395" cy="245" r="4"/><circle cx="575" cy="305" r="4"/></g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 359 222" role="img" aria-labelledby="title desc">
+  <title id="title">Add directed displacements</title>
+  <desc id="desc">The arrows go from O to A, from A to B and from B to C. The dashed arrow goes directly from O to C. It is the resultant of the other three arrows.</desc>
+  <defs><marker id="tip" viewBox="0 0 9 8" refX="8" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L9 4L0 8Z" fill="currentColor"/></marker></defs>
+  <g fill="none" stroke="currentColor" stroke-width="2.4" marker-end="url(#tip)"><path d="M45 178L133 122"/><path d="M133 122H220"/><path d="M220 122L300 50"/><path d="M45 178L300 50" stroke-dasharray="5 5"/></g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="38.00" y="198.00">O</text><text x="132.00" y="108.00">A</text><text x="222.00" y="144.00">B</text><text x="308.00" y="40.00">C</text><text x="84.00" y="138.00">a</text><text x="169.00" y="145.00">b</text><text x="276.00" y="104.00">c</text><text x="164.00" y="87.00">OC</text></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 741 323" role="img" aria-labelledby="title">
+<title id="title">Human arm, whale flipper and bat wing share a proximal pentadactyl forelimb plan</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="29" >Human arm</text>
+<text x="266" y="29" >Whale flipper</text>
+<text x="507" y="29" >Bat forelimb</text>
+<path d="M62 55q62 110 82 132q46 20 61 3q-47-136-118-149Z" fill="none" stroke="#798894" stroke-width="1.3"/>
+<path d="M299 52q92 3 139 61q30 56-4 139q-18 28-65-22q-52-43-92-84Z" fill="#dceaf0" stroke="#798894" stroke-width="1.5"/>
+<path d="M535 53l81 78l60-48l32 162q-62-5-79 35q-46-68-112-90Z" fill="#e2e8f4" stroke="#798894" stroke-width="1.5"/>
+<path d="M82 63L111 124" fill="none" stroke="#b36979" stroke-width="9"/><path d="M108 127L135 169" fill="none" stroke="#3b6c89" stroke-width="9"/><path d="M117 125L144 168" fill="none" stroke="#8eabc1" stroke-width="9"/><path d="M139 166L155 183" fill="none" stroke="#a48b54" stroke-width="6"/>
+<path d="M306 65L344 121" fill="none" stroke="#b36979" stroke-width="9"/><path d="M343 122L373 164" fill="none" stroke="#3b6c89" stroke-width="9"/><path d="M357 126L389 167" fill="none" stroke="#8eabc1" stroke-width="9"/><path d="M380 158L396 181" fill="none" stroke="#a48b54" stroke-width="6"/>
+<path d="M545 62L578 120" fill="none" stroke="#b36979" stroke-width="9"/><path d="M581 118L610 145" fill="none" stroke="#3b6c89" stroke-width="9"/><path d="M578 127L600 155" fill="none" stroke="#8eabc1" stroke-width="9"/><path d="M605 151L622 167" fill="none" stroke="#a48b54" stroke-width="6"/>
+<path d="M153 182L172 170" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M151 183L181 177" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M149 184L185 189" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M147 185L179 202" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M145 186L165 205" fill="none" stroke="#748e70" stroke-width="3.6"/>
+<path d="M393 180L418 174" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M391 181L427 188" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M389 182L429 208" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M387 183L416 219" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M385 184L399 224" fill="none" stroke="#748e70" stroke-width="3.6"/>
+<path d="M620 166L679 91" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M618 167L696 141" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M616 168L703 209" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M614 169L676 253" fill="none" stroke="#748e70" stroke-width="3.6"/><path d="M612 170L629 269" fill="none" stroke="#748e70" stroke-width="3.6"/>
+<path d="M73 304L99 304" stroke="#b36979" fill="none"/>
+<text x="107" y="310" font-size="13">Humerus</text>
+<path d="M235 304L261 304" stroke="#3b6c89" fill="none"/>
+<text x="271" y="310" font-size="13">Radius and ulna</text>
+<path d="M422 304L448 304" stroke="#748e70" fill="none"/>
+<text x="458" y="310" font-size="13">Digits</text>
+</g>
+</svg>

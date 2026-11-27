@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Chambers of the heart and direction of blood flow</title>
+  <desc id="desc">A and C receive blood into the upper chambers. Blood flows A to B, then to the lungs, then C to D, then to the body.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="58" y="62" width="70" height="49" rx="10"/><rect x="58" y="136" width="70" height="49" rx="10"/>
+    <rect x="192" y="62" width="70" height="49" rx="10"/><rect x="192" y="136" width="70" height="49" rx="10"/>
+    <path d="M93 111 V136 l-5 -6 M93 136 l5 -6 M227 111 V136 l-5 -6 M227 136 l5 -6 M58 160 H42 V38 H128 l-6 -5 M128 38 l-6 5 M192 38 H227 V62 l-5 -6 M227 62 l5 -6 M262 160 H278 V206 H192 l6 5 M192 206 l6 -5 M128 206 H19 V86 H58 l-6 -5 M58 86 l-6 5"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="93" y="92">A</text><text x="93" y="166">B</text><text x="227" y="92">C</text><text x="227" y="166">D</text><text x="160" y="43">Lungs</text><text x="160" y="211">Body</text>
+  </g>
+</svg>

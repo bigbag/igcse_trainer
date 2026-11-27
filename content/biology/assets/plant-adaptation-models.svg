@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 293" role="img" aria-labelledby="title">
+<title id="title">Leaf sections of a floating water plant and a plant from a dry habitat</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="80" y="27" >Floating leaf: hydrophyte</text>
+<text x="472" y="27" >Dry-habitat leaf: xerophyte</text>
+<path d="M22 155H337M22 168H337M22 181H337" fill="none" stroke="#86b2c4" stroke-width="2"/>
+<rect x="53" y="86" width="273" height="64" rx="12" fill="#dceccb" stroke="#17283b"/>
+<ellipse cx="93" cy="128" rx="16" ry="11" fill="#f7f8ec" stroke="#17283b"/>
+<ellipse cx="143" cy="125" rx="16" ry="11" fill="#f7f8ec" stroke="#17283b"/>
+<ellipse cx="190" cy="129" rx="16" ry="11" fill="#f7f8ec" stroke="#17283b"/>
+<ellipse cx="241" cy="125" rx="16" ry="11" fill="#f7f8ec" stroke="#17283b"/>
+<ellipse cx="292" cy="128" rx="16" ry="11" fill="#f7f8ec" stroke="#17283b"/>
+<ellipse cx="107" cy="86" rx="8" ry="4" fill="#4e7953" stroke="#17283b"/>
+<ellipse cx="202" cy="86" rx="8" ry="4" fill="#4e7953" stroke="#17283b"/>
+<ellipse cx="274" cy="86" rx="8" ry="4" fill="#4e7953" stroke="#17283b"/>
+<text x="34" y="59" >Pores open to air</text>
+<path d="M159 55L112 83" stroke="#17283b" fill="none"/>
+<text x="53" y="222" >Large air spaces</text>
+<path d="M133 208L143 138" stroke="#17283b" fill="none"/>
+<text x="235" y="179" font-size="13">Water</text>
+<path d="M437 92q146-36 277 0v104h-96q-25 0-35-24q-10-21-38-21q-24 0-36 24q-10 21-35 21h-37Z" fill="#d8e4c4" stroke="#17283b" stroke-width="2"/>
+<path d="M436 91q146-36 279 0" fill="none" stroke="#6c8663" stroke-width="9"/>
+<path d="M530 158q-4 15 -12 24" fill="none" stroke="#687e62" stroke-width="1.8"/>
+<path d="M542 151q-4 15 -12 24" fill="none" stroke="#687e62" stroke-width="1.8"/>
+<path d="M553 153q-4 15 -12 24" fill="none" stroke="#687e62" stroke-width="1.8"/>
+<path d="M566 155q-4 15 -12 24" fill="none" stroke="#687e62" stroke-width="1.8"/>
+<path d="M579 164q-4 15 -12 24" fill="none" stroke="#687e62" stroke-width="1.8"/>
+<ellipse cx="558" cy="153" rx="10" ry="4" fill="#4e7953" stroke="#17283b"/>
+<text x="532" y="62" >Thick cuticle</text>
+<path d="M602 66L606 72" stroke="#17283b" fill="none"/>
+<text x="464" y="224" >Sunken pore</text>
+<path d="M541 214L557 158" stroke="#17283b" fill="none"/>
+<text x="614" y="226" >Hairs</text>
+<path d="M610 218L573 172" stroke="#17283b" fill="none"/>
+<text x="36" y="272" font-size="13">Buoyancy and air exchange</text>
+<text x="439" y="272" font-size="13">Features that can reduce water loss</text>
+</g>
+</svg>

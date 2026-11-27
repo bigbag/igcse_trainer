@@ -1,0 +1,126 @@
+[
+  {
+    "id": "writers-effects",
+    "title": "Writer’s effects",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/writers-effects.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "inference",
+    "title": "Inference and limits of evidence",
+    "objectiveIds": [
+      "0500-R2",
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/inference.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "summary",
+    "title": "Summary selection and paraphrase",
+    "objectiveIds": [
+      "0500-R5",
+      "0500-R1"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/summary.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "audience",
+    "title": "Audience and purpose: recognition",
+    "objectiveIds": [
+      "0500-W4-recognition",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/audience.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "accuracy",
+    "title": "Accuracy: bounded editing",
+    "objectiveIds": [
+      "0500-W5-editing"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/accuracy.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "structure",
+    "title": "Structure and focus",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/structure.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "comparison",
+    "title": "Comparison across texts",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R4",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/comparison.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "evaluation",
+    "title": "Evaluation of claims and evidence",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/evaluation.md",
+    "assessment": "direct"
+  },
+  {"id":"writing","title":"Paper 2 Section B: Descriptive and narrative composition","objectiveIds":["0500-W1","0500-W2","0500-W3","0500-W4","0500-W5","0500-p2-describe","0500-p2-narrate"],"levelIds":["standard"],"lessonSource":"lessons/writing.md","assessment":"support-only","selfChecks":[{"source":"lessons/paper-2-descriptive-model.md","levelIds":["standard"],"objectiveIds":["0500-W1","0500-W2","0500-W3","0500-W4","0500-W5","0500-p2-describe"]},{"source":"lessons/paper-2-narrative-model.md","levelIds":["standard"],"objectiveIds":["0500-W1","0500-W2","0500-W3","0500-W4","0500-W5","0500-p2-narrate"]}]},
+  {
+    "id": "close-reading",
+    "title": "Close reading and precise selection",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R5",
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/close-reading.md",
+    "assessment": "direct"
+  },
+  {"id":"directed-writing","title":"Paper 2 Section A: Directed writing and evaluation","objectiveIds":["0500-R3","0500-R4","0500-R5","0500-p2-evaluate","0500-p2-directed","0500-read-perspective"],"levelIds":["standard"],"lessonSource":"lessons/directed-writing.md","assessment":"direct","selfChecks":[{"source":"lessons/paper-2-directed-model.md","levelIds":["standard"],"objectiveIds":["0500-p2-evaluate","0500-p2-directed","0500-read-perspective"]}]},
+  {"id":"coursework-preparation","title":"Component 3: Coursework portfolio","objectiveIds":["0500-W1","0500-W2","0500-W3","0500-W4","0500-W5","0500-c3-directed","0500-c3-describe","0500-c3-narrate"],"levelIds":["standard"],"lessonSource":"lessons/coursework-preparation.md","assessment":"support-only","selfChecks":[{"source":"lessons/coursework-directed-model.md","levelIds":["standard"],"objectiveIds":["0500-c3-directed"]},{"source":"lessons/coursework-description-model.md","levelIds":["standard"],"objectiveIds":["0500-c3-describe"]},{"source":"lessons/coursework-narrative-model.md","levelIds":["standard"],"objectiveIds":["0500-c3-narrate"]}]},
+  {"id":"paper-1-comprehension","title":"Paper 1 Question 1: Comprehension","objectiveIds":["0500-p1-comprehension","0500-R1","0500-R2","0500-R3","0500-R4","0500-R5","0500-read-genres","0500-read-perspective"],"levelIds":["standard"],"lessonSource":"lessons/paper-1-comprehension.md","assessment":"direct","selfChecks":[{"source":"lessons/p1-comprehension-model.md","levelIds":["standard"],"objectiveIds":["0500-p1-comprehension","0500-read-perspective"]}]},
+  {"id":"paper-1-summary-and-attitude","title":"Paper 1 Question 2: Summary and attitude","objectiveIds":["0500-p1-summary","0500-p1-attitudes","0500-R1","0500-R2","0500-R3","0500-R5","0500-read-perspective"],"levelIds":["standard"],"lessonSource":"lessons/paper-1-summary-and-attitude.md","assessment":"direct","selfChecks":[{"source":"lessons/p1-summary-model.md","levelIds":["standard"],"objectiveIds":["0500-p1-summary","0500-p1-attitudes","0500-read-perspective"]}]},
+  {"id":"paper-1-language-and-response","title":"Paper 1 Questions 3 and 4: Language and extended response","objectiveIds":["0500-p1-language-short","0500-p1-language-extended","0500-p1-extended","0500-R1","0500-R2","0500-R3","0500-R4","0500-R5","0500-W4-recognition"],"levelIds":["standard"],"lessonSource":"lessons/paper-1-language-and-response.md","assessment":"direct","selfChecks":[{"source":"lessons/p1-language-response-model.md","levelIds":["standard"],"objectiveIds":["0500-p1-language-short","0500-p1-language-extended","0500-p1-extended"]}]},
+  {"id":"paper-1-practice-a","title":"Paper 1 Reading practice A","objectiveIds":["0500-p1-comprehension","0500-p1-summary","0500-p1-attitudes","0500-p1-language-short","0500-p1-language-extended","0500-p1-extended","0500-read-perspective"],"levelIds":["standard"],"lessonSource":"lessons/paper-1-practice-a.md","assessment":"support-only","selfChecks":[{"source":"lessons/p1-comprehension-model.md","levelIds":["standard"],"objectiveIds":["0500-p1-comprehension","0500-read-perspective"]},{"source":"lessons/p1-summary-model.md","levelIds":["standard"],"objectiveIds":["0500-p1-summary","0500-p1-attitudes","0500-read-perspective"]},{"source":"lessons/p1-language-response-model.md","levelIds":["standard"],"objectiveIds":["0500-p1-language-short","0500-p1-language-extended","0500-p1-extended"]}]},
+  {"id":"paper-1-practice-b","title":"Paper 1 Reading practice B","objectiveIds":["0500-p1-comprehension","0500-p1-summary","0500-p1-attitudes","0500-p1-language-short","0500-p1-language-extended","0500-p1-extended","0500-read-perspective"],"levelIds":["standard"],"lessonSource":"lessons/paper-1-practice-b.md","assessment":"support-only","selfChecks":[{"source":"lessons/p1-complete-paper-b.md","levelIds":["standard"],"objectiveIds":["0500-p1-comprehension","0500-p1-summary","0500-p1-attitudes","0500-p1-language-short","0500-p1-language-extended","0500-p1-extended","0500-read-perspective"]}]},
+  {"id":"speaking-and-listening","title":"Component 4: Speaking and listening","objectiveIds":["0500-SL1","0500-SL2","0500-SL3","0500-SL4","0500-SL5","0500-c4-talk","0500-c4-conversation"],"levelIds":["standard"],"lessonSource":"lessons/speaking-and-listening.md","assessment":"support-only","selfChecks":[{"source":"lessons/oral-partner-model.md","levelIds":["standard"],"objectiveIds":["0500-SL1","0500-SL2","0500-SL3","0500-SL4","0500-SL5","0500-c4-talk","0500-c4-conversation"]}]}
+]

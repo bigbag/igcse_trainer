@@ -1,0 +1,2874 @@
+[
+  {"id":"es-usage-noun-number-a","familyId":"es-usage-noun-number","topicId":"noun-phrases","objectiveIds":["0530-g-nouns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Para dibujar necesito tres ___.","contextLang":"es","prompt":"Choose the phrase that completes the sentence.","answerLang":"es","options":[{"id":"answer","text":"lápices","lang":"es"},{"id":"distractor-1","text":"lápiz","lang":"es"},{"id":"distractor-2","text":"lápizes","lang":"es"},{"id":"distractor-3","text":"lápicés","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"lápices","steps":["Lápiz changes -z to -ces in the plural."]}},
+  {"id":"es-usage-noun-number-b","familyId":"es-usage-noun-number","topicId":"noun-phrases","objectiveIds":["0530-g-nouns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Por la noche encendemos las ___.","contextLang":"es","prompt":"Choose the phrase that completes the sentence.","answerLang":"es","options":[{"id":"answer","text":"luces","lang":"es"},{"id":"distractor-1","text":"luz","lang":"es"},{"id":"distractor-2","text":"luzes","lang":"es"},{"id":"distractor-3","text":"luzes blancas","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"luces","steps":["Luz becomes luces; the determiner is also plural."]}},
+  {"id":"es-usage-articles-a","familyId":"es-usage-articles","topicId":"noun-phrases","objectiveIds":["0530-g-articles","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Salgo a las seis y vuelvo ___ trabajo a las cuatro.","contextLang":"es","prompt":"Choose the missing group to say that you return from work.","answerLang":"es","options":[{"id":"answer","text":"del","lang":"es"},{"id":"distractor-1","text":"de el","lang":"es"},{"id":"distractor-2","text":"de al","lang":"es"},{"id":"distractor-3","text":"al","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"del","steps":["To say from work, use de + el trabajo. De and the article el contract to del."]}},
+  {"id":"es-usage-articles-b","familyId":"es-usage-articles","topicId":"noun-phrases","objectiveIds":["0530-g-articles","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"___ mejor del paseo fue el silencio.","contextLang":"es","prompt":"Choose the missing group.","answerLang":"es","options":[{"id":"answer","text":"Lo","lang":"es"},{"id":"distractor-1","text":"Un","lang":"es"},{"id":"distractor-2","text":"La","lang":"es"},{"id":"distractor-3","text":"Los","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Lo","steps":["Neuter lo makes an adjective into an abstract phrase."]}},
+  {"id":"es-usage-adjective-agreement-a","familyId":"es-usage-adjective-agreement","topicId":"noun-phrases","objectiveIds":["0530-g-adjectives","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El plano muestra ___ calles estrechas a la derecha.","contextLang":"es","prompt":"Choose the group that agrees with the noun.","answerLang":"es","options":[{"id":"answer","text":"aquellas","lang":"es"},{"id":"distractor-1","text":"aquello","lang":"es"},{"id":"distractor-2","text":"aquellos","lang":"es"},{"id":"distractor-3","text":"aquel","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"aquellas","steps":["Calles is feminine plural; use aquellas."]}},
+  {"id":"es-usage-adjective-agreement-b","familyId":"es-usage-adjective-agreement","topicId":"noun-phrases","objectiveIds":["0530-g-adjectives","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Nosotras queremos colgar ___ fotos nuevas.","contextLang":"es","prompt":"Choose the group that agrees with the noun.","answerLang":"es","options":[{"id":"answer","text":"nuestras","lang":"es"},{"id":"distractor-1","text":"nuestro","lang":"es"},{"id":"distractor-2","text":"míos","lang":"es"},{"id":"distractor-3","text":"vuestro","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"nuestras","steps":["The possessor is nosotros or nosotras, but the adjective agrees with the feminine plural item possessed."]}},
+  {"id":"es-usage-direct-and-indirect-a","familyId":"es-usage-direct-and-indirect","topicId":"pronouns-and-questions","objectiveIds":["0530-g-pronouns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Entrego las entradas a Clara. → ___ entrego.","contextLang":"es","prompt":"Choose the phrase that replaces the named objects correctly.","answerLang":"es","options":[{"id":"answer","text":"Se las","lang":"es"},{"id":"distractor-1","text":"Le las","lang":"es"},{"id":"distractor-2","text":"Se lo","lang":"es"},{"id":"distractor-3","text":"Las se","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Se las","steps":["Le becomes se before las; the tickets are feminine plural."]}},
+  {"id":"es-usage-direct-and-indirect-b","familyId":"es-usage-direct-and-indirect","topicId":"pronouns-and-questions","objectiveIds":["0530-g-pronouns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El mapa es mío, no tuyo. El libro de Lucía es ___.","contextLang":"es","prompt":"Choose the phrase that replaces the named objects correctly.","answerLang":"es","options":[{"id":"answer","text":"el suyo","lang":"es"},{"id":"distractor-1","text":"la suya","lang":"es"},{"id":"distractor-2","text":"el míos","lang":"es"},{"id":"distractor-3","text":"su","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"el suyo","steps":["Possessive pronouns agree with the item; libro is masculine singular."]}},
+  {"id":"es-usage-relative-and-prepositional-a","familyId":"es-usage-relative-and-prepositional","topicId":"pronouns-and-questions","objectiveIds":["0530-g-pronouns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿Quieres venir ___? Los dos podemos ir juntos.","contextLang":"es","prompt":"Choose the missing word.","answerLang":"es","options":[{"id":"answer","text":"conmigo","lang":"es"},{"id":"distractor-1","text":"con yo","lang":"es"},{"id":"distractor-2","text":"con mí","lang":"es"},{"id":"distractor-3","text":"me","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"conmigo","steps":["Con plus the first person uses the special form conmigo."]}},
+  {"id":"es-usage-relative-and-prepositional-b","familyId":"es-usage-relative-and-prepositional","topicId":"pronouns-and-questions","objectiveIds":["0530-g-pronouns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Esa es la profesora con ___ hablé ayer.","contextLang":"es","prompt":"Choose the missing word.","answerLang":"es","options":[{"id":"answer","text":"quien","lang":"es"},{"id":"distractor-1","text":"qué","lang":"es"},{"id":"distractor-2","text":"cuánto","lang":"es"},{"id":"distractor-3","text":"eso","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"quien","steps":["Quien works for a person after con in this relative clause."]}},
+  {"id":"es-usage-unspecified-person-and-item-a","familyId":"es-usage-unspecified-person-and-item","topicId":"pronouns-and-questions","objectiveIds":["0530-g-indefinites","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿Hay ___ que pueda explicar el horario? Busco a una persona.","contextLang":"es","prompt":"Choose the missing word.","answerLang":"es","options":[{"id":"answer","text":"alguien","lang":"es"},{"id":"distractor-1","text":"algo","lang":"es"},{"id":"distractor-2","text":"ninguna","lang":"es"},{"id":"distractor-3","text":"todos","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"alguien","steps":["Alguien refers to an unspecified person."]}},
+  {"id":"es-usage-unspecified-person-and-item-b","familyId":"es-usage-unspecified-person-and-item","topicId":"pronouns-and-questions","objectiveIds":["0530-g-indefinites","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Puedes elegir ___ asiento que esté libre.","contextLang":"es","prompt":"Choose the missing word.","answerLang":"es","options":[{"id":"answer","text":"cualquier","lang":"es"},{"id":"distractor-1","text":"cualquiera","lang":"es"},{"id":"distractor-2","text":"cualesquiera","lang":"es"},{"id":"distractor-3","text":"algo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"cualquier","steps":["Cualquiera shortens to cualquier before a singular noun."]}},
+  {"id":"es-usage-question-purpose-and-count-a","familyId":"es-usage-question-purpose-and-count","topicId":"pronouns-and-questions","objectiveIds":["0530-g-interrogatives","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿___ usas esa aplicación? — Para aprender vocabulario.","contextLang":"es","prompt":"Choose the question word that matches the answer.","answerLang":"es","options":[{"id":"answer","text":"Para qué","lang":"es"},{"id":"distractor-1","text":"Dónde","lang":"es"},{"id":"distractor-2","text":"Cuánto","lang":"es"},{"id":"distractor-3","text":"Quién","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Para qué","steps":["The answer states purpose, so use para qué."]}},
+  {"id":"es-usage-question-purpose-and-count-b","familyId":"es-usage-question-purpose-and-count","topicId":"pronouns-and-questions","objectiveIds":["0530-g-interrogatives","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿___ entradas necesitas? — Dos.","contextLang":"es","prompt":"Choose the question word that matches the answer.","answerLang":"es","options":[{"id":"answer","text":"Cuántas","lang":"es"},{"id":"distractor-1","text":"Cuál","lang":"es"},{"id":"distractor-2","text":"Cómo","lang":"es"},{"id":"distractor-3","text":"Adónde","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Cuántas","steps":["The noun entradas is feminine plural. Use cuántas for the count."]}},
+  {"id":"es-usage-adverbs-of-manner-and-degree-a","familyId":"es-usage-adverbs-of-manner-and-degree","topicId":"comparison-and-quantity","objectiveIds":["0530-g-adverbs","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El aviso pide entrar “quietly, with no noise”: entren ___.","contextLang":"es","prompt":"Choose the option that fits the indicated meaning.","answerLang":"es","options":[{"id":"answer","text":"en silencio","lang":"es"},{"id":"distractor-1","text":"demasiadas","lang":"es"},{"id":"distractor-2","text":"a las tres","lang":"es"},{"id":"distractor-3","text":"allí","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"en silencio","steps":["En silencio describes manner rather than time, place or count."]}},
+  {"id":"es-usage-adverbs-of-manner-and-degree-b","familyId":"es-usage-adverbs-of-manner-and-degree","topicId":"comparison-and-quantity","objectiveIds":["0530-g-adverbs","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La explicación me parece ___ clara. (quite clear)","contextLang":"es","prompt":"Choose the option that fits the indicated meaning.","answerLang":"es","options":[{"id":"answer","text":"bastante","lang":"es"},{"id":"distractor-1","text":"bastantes","lang":"es"},{"id":"distractor-2","text":"muchas","lang":"es"},{"id":"distractor-3","text":"claramente de","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"bastante","steps":["A degree adverb modifying clara does not agree for gender or number."]}},
+  {"id":"es-usage-compare-quantity-and-quality-a","familyId":"es-usage-compare-quantity-and-quality","topicId":"comparison-and-quantity","objectiveIds":["0530-g-comparison","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Mi hermana tiene ___ revistas como yo.","contextLang":"es","prompt":"Choose the missing group.","answerLang":"es","options":[{"id":"answer","text":"tantas","lang":"es"},{"id":"distractor-1","text":"tan","lang":"es"},{"id":"distractor-2","text":"tanto","lang":"es"},{"id":"distractor-3","text":"tanta","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"tantas","steps":["Use tantas with a feminine plural noun in a comparison of equal quantity."]}},
+  {"id":"es-usage-compare-quantity-and-quality-b","familyId":"es-usage-compare-quantity-and-quality","topicId":"comparison-and-quantity","objectiveIds":["0530-g-comparison","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El viaje de hoy fue bueno, pero el de ayer fue aún ___.","contextLang":"es","prompt":"Choose the missing group.","answerLang":"es","options":[{"id":"answer","text":"mejor","lang":"es"},{"id":"distractor-1","text":"más mejor","lang":"es"},{"id":"distractor-2","text":"lo menor","lang":"es"},{"id":"distractor-3","text":"tan bueno","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"mejor","steps":["Mejor is the normal comparative of bueno here; it does not require más."]}},
+  {"id":"es-usage-time-and-duration-a","familyId":"es-usage-time-and-duration","topicId":"comparison-and-quantity","objectiveIds":["0530-g-quantities","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La visita empieza a las dieciocho y cuarto.","contextLang":"es","prompt":"Choose the interpretation that matches the Spanish.","answerLang":"es","options":[{"id":"answer","text":"18:15","lang":"es"},{"id":"distractor-1","text":"08:15","lang":"es"},{"id":"distractor-2","text":"18:45","lang":"es"},{"id":"distractor-3","text":"06:45","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"18:15","steps":["Dieciocho is 18; y cuarto adds 15 minutes."]}},
+  {"id":"es-usage-time-and-duration-b","familyId":"es-usage-time-and-duration","topicId":"comparison-and-quantity","objectiveIds":["0530-g-quantities","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Vivo en este barrio desde hace tres meses.","contextLang":"es","prompt":"Choose the interpretation that matches the Spanish.","answerLang":"es","options":[{"id":"answer","text":"Hace tres meses que vivo aquí.","lang":"es"},{"id":"distractor-1","text":"Viví allí durante tres años y ya no vivo allí.","lang":"es"},{"id":"distractor-2","text":"Me mudaré dentro de tres meses.","lang":"es"},{"id":"distractor-3","text":"Llegué el tres de marzo, según el aviso.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Hace tres meses que vivo aquí.","steps":["The present plus desde hace states a duration that continues to now."]}},
+  {"id":"es-usage-present-forms-and-reflexives-a","familyId":"es-usage-present-forms-and-reflexives","topicId":"verb-foundations","objectiveIds":["0530-g-verb-forms","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Nosotros ___ la cena a las ocho. (pedir)","contextLang":"es","prompt":"Choose the form that fits the speaker.","answerLang":"es","options":[{"id":"answer","text":"pedimos","lang":"es"},{"id":"distractor-1","text":"pidimos","lang":"es"},{"id":"distractor-2","text":"piden","lang":"es"},{"id":"distractor-3","text":"pido","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"pedimos","steps":["The stressed stem changes in pido but not in the present nosotros form pedimos."]}},
+  {"id":"es-usage-present-forms-and-reflexives-b","familyId":"es-usage-present-forms-and-reflexives","topicId":"verb-foundations","objectiveIds":["0530-g-verb-forms","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Ustedes ___ a las siete. (levantarse)","contextLang":"es","prompt":"Choose the form that fits the speaker.","answerLang":"es","options":[{"id":"answer","text":"se levantan","lang":"es"},{"id":"distractor-1","text":"os levantáis","lang":"es"},{"id":"distractor-2","text":"nos levantamos","lang":"es"},{"id":"distractor-3","text":"se levanta","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"se levantan","steps":["Ustedes takes a third-person plural verb and the reflexive se."]}},
+  {"id":"es-usage-negative-position-a","familyId":"es-usage-negative-position","topicId":"verb-foundations","objectiveIds":["0530-g-negatives","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"No queda ___ en el aula; todos se han ido.","contextLang":"es","prompt":"Choose the group that completes the sentence.","answerLang":"es","options":[{"id":"answer","text":"nadie","lang":"es"},{"id":"distractor-1","text":"alguien","lang":"es"},{"id":"distractor-2","text":"todo","lang":"es"},{"id":"distractor-3","text":"alguno","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"nadie","steps":["Use nadie for no person. After the verb it can occur with no."]}},
+  {"id":"es-usage-negative-position-b","familyId":"es-usage-negative-position","topicId":"verb-foundations","objectiveIds":["0530-g-negatives","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"___ bebo café por la noche; tomo agua.","contextLang":"es","prompt":"Which word completes the sentence with the meaning 'never'?","answerLang":"es","options":[{"id":"answer","text":"Nunca","lang":"es"},{"id":"distractor-1","text":"Tampoco","lang":"es"},{"id":"distractor-2","text":"Ninguna","lang":"es"},{"id":"distractor-3","text":"Algo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Nunca","steps":["Nunca means never. Before the verb, it carries the negation without no."]}},
+  {"id":"es-usage-common-ser-estar-tener-a","familyId":"es-usage-common-ser-estar-tener","topicId":"verb-foundations","objectiveIds":["0530-g-verb-patterns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿Dónde ___ el concierto de mañana? — En el teatro.","contextLang":"es","prompt":"Choose the missing form.","answerLang":"es","options":[{"id":"answer","text":"es","lang":"es"},{"id":"distractor-1","text":"están","lang":"es"},{"id":"distractor-2","text":"tienen","lang":"es"},{"id":"distractor-3","text":"soy","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"es","steps":["Events can use ser for their location."]}},
+  {"id":"es-usage-common-ser-estar-tener-b","familyId":"es-usage-common-ser-estar-tener","topicId":"verb-foundations","objectiveIds":["0530-g-verb-patterns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El niño bosteza y quiere dormir. Tiene ___.","contextLang":"es","prompt":"Choose the missing form.","answerLang":"es","options":[{"id":"answer","text":"sueño","lang":"es"},{"id":"distractor-1","text":"nublado","lang":"es"},{"id":"distractor-2","text":"sed","lang":"es"},{"id":"distractor-3","text":"frío","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"sueño","steps":["Tener sueño means to be sleepy, which fits the clues."]}},
+  {"id":"es-usage-weather-experiencers-and-se-a","familyId":"es-usage-weather-experiencers-and-se","topicId":"verb-foundations","objectiveIds":["0530-g-verb-patterns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Me ___ los pies después de la carrera.","contextLang":"es","prompt":"Choose the natural form in context.","answerLang":"es","options":[{"id":"answer","text":"duelen","lang":"es"},{"id":"distractor-1","text":"duele","lang":"es"},{"id":"distractor-2","text":"doléis","lang":"es"},{"id":"distractor-3","text":"dolo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"duelen","steps":["Los pies is the plural subject. Me identifies who feels pain."]}},
+  {"id":"es-usage-weather-experiencers-and-se-b","familyId":"es-usage-weather-experiencers-and-se","topicId":"verb-foundations","objectiveIds":["0530-g-verb-patterns","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Aquí se ___ bicicletas para el recorrido.","contextLang":"es","prompt":"Choose the natural form in context.","answerLang":"es","options":[{"id":"answer","text":"alquilan","lang":"es"},{"id":"distractor-1","text":"alquila a ellas","lang":"es"},{"id":"distractor-2","text":"alquilas","lang":"es"},{"id":"distractor-3","text":"alquilamos se","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"alquilan","steps":["In this se passive construction the verb agrees with bicicletas."]}},
+  {"id":"es-usage-present-progressive-and-plans-a","familyId":"es-usage-present-progressive-and-plans","topicId":"tense-and-voice","objectiveIds":["0530-g-nonpast","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Ahora mismo Eva ___ la noticia; todavía no ha terminado. (leer; action in progress)","contextLang":"es","prompt":"Choose the form for the specified time relationship.","answerLang":"es","options":[{"id":"answer","text":"está leyendo","lang":"es"},{"id":"distractor-1","text":"leyó","lang":"es"},{"id":"distractor-2","text":"había leído","lang":"es"},{"id":"distractor-3","text":"estaba leíndo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"está leyendo","steps":["Use estar in the present plus the irregular gerund leyendo."]}},
+  {"id":"es-usage-present-progressive-and-plans-b","familyId":"es-usage-present-progressive-and-plans","topicId":"tense-and-voice","objectiveIds":["0530-g-nonpast","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿___ indicarme dónde está la salida? (polite conditional; tú)","contextLang":"es","prompt":"Choose the form for the specified time relationship.","answerLang":"es","options":[{"id":"answer","text":"Podrías","lang":"es"},{"id":"distractor-1","text":"Pudiera","lang":"es"},{"id":"distractor-2","text":"Pudiste","lang":"es"},{"id":"distractor-3","text":"Puedes","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Podrías","steps":["The conditional of poder in tú is podrías; it can soften a request."]}},
+  {"id":"es-usage-past-reference-and-interruption-a","familyId":"es-usage-past-reference-and-interruption","topicId":"tense-and-voice","objectiveIds":["0530-g-past","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Cuando llegué, la película ya ___. (empezar, completed earlier)","contextLang":"es","prompt":"Choose the form that matches the stated relationship.","answerLang":"es","options":[{"id":"answer","text":"había empezado","lang":"es"},{"id":"distractor-1","text":"empieza","lang":"es"},{"id":"distractor-2","text":"iba a empezar después","lang":"es"},{"id":"distractor-3","text":"empezará","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"había empezado","steps":["The pluperfect locates an earlier completed action relative to llegué."]}},
+  {"id":"es-usage-past-reference-and-interruption-b","familyId":"es-usage-past-reference-and-interruption","topicId":"tense-and-voice","objectiveIds":["0530-g-past","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Cada verano, de pequeño, ___ al río. (ir, repeated background)","contextLang":"es","prompt":"Choose the form that matches the stated relationship.","answerLang":"es","options":[{"id":"answer","text":"iba","lang":"es"},{"id":"distractor-1","text":"fui una vez","lang":"es"},{"id":"distractor-2","text":"habré ido","lang":"es"},{"id":"distractor-3","text":"voy a ir","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"iba","steps":["Cada verano and the requested habitual view take the imperfect iba."]}},
+  {"id":"es-usage-passive-agreement-and-gerund-a","familyId":"es-usage-passive-agreement-and-gerund","topicId":"tense-and-voice","objectiveIds":["0530-g-passive","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Las invitaciones fueron ___ por correo. (enviar)","contextLang":"es","prompt":"Choose the right form.","answerLang":"es","options":[{"id":"answer","text":"enviadas","lang":"es"},{"id":"distractor-1","text":"enviado","lang":"es"},{"id":"distractor-2","text":"enviando","lang":"es"},{"id":"distractor-3","text":"envían","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"enviadas","steps":["With ser in the passive, the participle agrees with the feminine plural subject."]}},
+  {"id":"es-usage-passive-agreement-and-gerund-b","familyId":"es-usage-passive-agreement-and-gerund","topicId":"tense-and-voice","objectiveIds":["0530-g-passive","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Ana estaba ___ un mensaje cuando llegó su padre. (escribir)","contextLang":"es","prompt":"Choose the right form.","answerLang":"es","options":[{"id":"answer","text":"escribiendo","lang":"es"},{"id":"distractor-1","text":"escrita","lang":"es"},{"id":"distractor-2","text":"escribido","lang":"es"},{"id":"distractor-3","text":"escribirá","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"escribiendo","steps":["Estar plus the gerund shows the action in progress."]}},
+  {"id":"es-usage-positive-and-negative-commands-a","familyId":"es-usage-positive-and-negative-commands","topicId":"mood-and-connections","objectiveIds":["0530-g-commands","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"A un amigo: “No ___ aquí, por favor”. (pasar)","contextLang":"es","prompt":"Choose the form that matches the register and instruction.","answerLang":"es","options":[{"id":"answer","text":"pases","lang":"es"},{"id":"distractor-1","text":"pasas","lang":"es"},{"id":"distractor-2","text":"pasa","lang":"es"},{"id":"distractor-3","text":"pasarás","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"pases","steps":["A negative tú command uses the present subjunctive."]}},
+  {"id":"es-usage-positive-and-negative-commands-b","familyId":"es-usage-positive-and-negative-commands","topicId":"mood-and-connections","objectiveIds":["0530-g-commands","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"A una persona de usted: “___ su nombre, por favor”. (decir + me)","contextLang":"es","prompt":"Choose the form that matches the register and instruction.","answerLang":"es","options":[{"id":"answer","text":"Dígame","lang":"es"},{"id":"distractor-1","text":"Dime","lang":"es"},{"id":"distractor-2","text":"Me dice tú","lang":"es"},{"id":"distractor-3","text":"No diga yo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Dígame","steps":["The formal positive command attaches me to diga and takes a stress accent."]}},
+  {"id":"es-usage-purpose-and-unrealised-time-a","familyId":"es-usage-purpose-and-unrealised-time","topicId":"mood-and-connections","objectiveIds":["0530-g-subjunctive","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Te enviaré el plano para que ___ llegar a tiempo. (poder; tú)","contextLang":"es","prompt":"Choose the missing verb form.","answerLang":"es","options":[{"id":"answer","text":"puedas","lang":"es"},{"id":"distractor-1","text":"puedes ayer","lang":"es"},{"id":"distractor-2","text":"podrías","lang":"es"},{"id":"distractor-3","text":"pudiste","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"puedas","steps":["Para que with a different subject introduces the purpose with subjunctive."]}},
+  {"id":"es-usage-purpose-and-unrealised-time-b","familyId":"es-usage-purpose-and-unrealised-time","topicId":"mood-and-connections","objectiveIds":["0530-g-subjunctive","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Si ___ más tiempo, viajaría en tren. (tener; a hypothetical present)","contextLang":"es","prompt":"Choose the missing verb form.","answerLang":"es","options":[{"id":"answer","text":"tuviera","lang":"es"},{"id":"distractor-1","text":"tendría","lang":"es"},{"id":"distractor-2","text":"tenga","lang":"es"},{"id":"distractor-3","text":"tenéis","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"tuviera","steps":["The imperfect subjunctive in the si clause pairs with a conditional result."]}},
+  {"id":"es-usage-personal-a-and-purpose-a","familyId":"es-usage-personal-a-and-purpose","topicId":"mood-and-connections","objectiveIds":["0530-g-prepositions","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Veo ___ mi profesora junto al puente.","contextLang":"es","prompt":"Choose the missing phrase.","answerLang":"es","options":[{"id":"answer","text":"a","lang":"es"},{"id":"distractor-1","text":"sin","lang":"es"},{"id":"distractor-2","text":"desde lejos de","lang":"es"},{"id":"distractor-3","text":"para","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"a","steps":["A is commonly required before a particular person as a direct object."]}},
+  {"id":"es-usage-personal-a-and-purpose-b","familyId":"es-usage-personal-a-and-purpose","topicId":"mood-and-connections","objectiveIds":["0530-g-prepositions","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Guardamos este asiento ___ Marta: ella llega en cinco minutos.","contextLang":"es","prompt":"Choose the missing phrase.","answerLang":"es","options":[{"id":"answer","text":"para","lang":"es"},{"id":"distractor-1","text":"de","lang":"es"},{"id":"distractor-2","text":"por","lang":"es"},{"id":"distractor-3","text":"entre","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"para","steps":["Para introduces the intended recipient."]}},
+  {"id":"es-usage-conjunctions-and-corrections-a","familyId":"es-usage-conjunctions-and-corrections","topicId":"mood-and-connections","objectiveIds":["0530-g-conjunctions","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"No cerramos los lunes, ___ los martes.","contextLang":"es","prompt":"Choose the connector that fits the meaning.","answerLang":"es","options":[{"id":"answer","text":"sino","lang":"es"},{"id":"distractor-1","text":"porque","lang":"es"},{"id":"distractor-2","text":"mientras","lang":"es"},{"id":"distractor-3","text":"aunque","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"sino","steps":["Sino introduces a correction after a negated alternative."]}},
+  {"id":"es-usage-conjunctions-and-corrections-b","familyId":"es-usage-conjunctions-and-corrections","topicId":"mood-and-connections","objectiveIds":["0530-g-conjunctions","0530-W4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"¿Prefieres siete ___ ocho entradas?","contextLang":"es","prompt":"Choose the connector that fits the meaning.","answerLang":"es","options":[{"id":"answer","text":"u","lang":"es"},{"id":"distractor-1","text":"o","lang":"es"},{"id":"distractor-2","text":"ni","lang":"es"},{"id":"distractor-3","text":"e","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"u","steps":["O changes to u before the o sound of ocho."]}},
+  {"id":"es-context-travel-clock-a","familyId":"es-context-travel-clock","topicId":"everyday-activities","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El martes sale un tren a las nueve, pero solo el de las diez y media para en el pueblo.","contextLang":"es","prompt":"Which departure stops in the village?","answerLang":"es","options":[{"id":"answer","text":"a las diez y media","lang":"es"},{"id":"distractor-1","text":"a las nueve","lang":"es"},{"id":"distractor-2","text":"a las nueve y media","lang":"es"},{"id":"distractor-3","text":"a las diez menos media","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"a las diez y media","steps":["Only the ten-thirty train stops there; pero introduces the contrast."]}},
+  {"id":"es-context-travel-clock-b","familyId":"es-context-travel-clock","topicId":"everyday-activities","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El viernes el autobús de las 19:15 no pasa por el hospital; el de las 20:00 sí.","contextLang":"es","prompt":"Which departure should a passenger take to the hospital?","answerLang":"es","options":[{"id":"answer","text":"a las 20:00","lang":"es"},{"id":"distractor-1","text":"a las 19:15","lang":"es"},{"id":"distractor-2","text":"a las 20:15","lang":"es"},{"id":"distractor-3","text":"a las 19:00","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"a las 20:00","steps":["The first route is explicitly excluded. Sí refers back to stopping at the hospital."]}},
+  {"id":"es-context-meal-and-health-requests-a","familyId":"es-context-meal-and-health-requests","topicId":"everyday-activities","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"—Me duele la garganta. Solo quiero un vaso de agua. —Ahora mismo se lo traigo.","contextLang":"es","prompt":"Which item should the speaker bring?","answerLang":"es","options":[{"id":"answer","text":"un vaso de agua","lang":"es"},{"id":"distractor-1","text":"un tazón de sopa","lang":"es"},{"id":"distractor-2","text":"un plato de pescado","lang":"es"},{"id":"distractor-3","text":"una taza de café","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"un vaso de agua","steps":["Solo restricts the request to a glass of water."]}},
+  {"id":"es-context-meal-and-health-requests-b","familyId":"es-context-meal-and-health-requests","topicId":"everyday-activities","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"En la merienda hay fruta y zumo. Para la cena servirán pollo y ensalada.","contextLang":"es","prompt":"Which foods are for the evening meal?","answerLang":"es","options":[{"id":"answer","text":"pollo y ensalada","lang":"es"},{"id":"distractor-1","text":"fruta y zumo","lang":"es"},{"id":"distractor-2","text":"pollo y zumo","lang":"es"},{"id":"distractor-3","text":"ensalada y fruta","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"pollo y ensalada","steps":["La cena is the evening meal; the fruit and juice belong to merienda."]}},
+  {"id":"es-context-home-and-appearance-a","familyId":"es-context-home-and-appearance","topicId":"personal-social-life","objectiveIds":["0530-topic-b"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La bufanda verde de mi prima está debajo de la mesa. Mi padre dejó sus gafas encima de la mesa.","contextLang":"es","prompt":"Where is the scarf?","answerLang":"es","options":[{"id":"answer","text":"debajo de la mesa","lang":"es"},{"id":"distractor-1","text":"encima de la mesa","lang":"es"},{"id":"distractor-2","text":"en la lavadora","lang":"es"},{"id":"distractor-3","text":"detrás de la puerta","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"debajo de la mesa","steps":["The glasses are on top; the question asks for the scarf, which is below."]}},
+  {"id":"es-context-home-and-appearance-b","familyId":"es-context-home-and-appearance","topicId":"personal-social-life","objectiveIds":["0530-topic-b"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Hoy Sonia lleva una falda negra y zapatos azules, aunque normalmente prefiere los pantalones grises.","contextLang":"es","prompt":"What is she wearing today?","answerLang":"es","options":[{"id":"answer","text":"una falda negra y zapatos azules","lang":"es"},{"id":"distractor-1","text":"unos pantalones grises y zapatos blancos","lang":"es"},{"id":"distractor-2","text":"una falda azul y zapatos negros","lang":"es"},{"id":"distractor-3","text":"unos pantalones negros y una bufanda azul","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"una falda negra y zapatos azules","steps":["Hoy refers to what she is wearing now. Normalmente introduces a usual preference, not today’s clothes."]}},
+  {"id":"es-context-friends-and-leisure-conditions-a","familyId":"es-context-friends-and-leisure-conditions","topicId":"personal-social-life","objectiveIds":["0530-topic-b"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Si hay viento, Paula y su prima verán una película. Si no, jugarán al bádminton en el jardín.","contextLang":"es","prompt":"What will they do if it is windy?","answerLang":"es","options":[{"id":"answer","text":"ver una película","lang":"es"},{"id":"distractor-1","text":"jugar al bádminton","lang":"es"},{"id":"distractor-2","text":"trabajar en el jardín","lang":"es"},{"id":"distractor-3","text":"tocar la guitarra","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"ver una película","steps":["The first condition is wind and its matched activity is a film."]}},
+  {"id":"es-context-friends-and-leisure-conditions-b","familyId":"es-context-friends-and-leisure-conditions","topicId":"personal-social-life","objectiveIds":["0530-topic-b"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Iván se lleva bien con su vecino porque los dos hacen senderismo. Este sábado no salen: el vecino tiene un examen.","contextLang":"es","prompt":"Why are they not hiking on Saturday?","answerLang":"es","options":[{"id":"answer","text":"El vecino tiene un examen.","lang":"es"},{"id":"distractor-1","text":"Ya no se llevan bien.","lang":"es"},{"id":"distractor-2","text":"No les gusta el senderismo.","lang":"es"},{"id":"distractor-3","text":"El jardín está cerrado.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"El vecino tiene un examen.","steps":["Shared interest explains the relationship; the reason the trip is cancelled is the exam."]}},
+  {"id":"es-context-sizes-materials-and-locations-a","familyId":"es-context-sizes-materials-and-locations","topicId":"world-around-us","objectiveIds":["0530-topic-c"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Se busca una mesa de madera, cuadrada y de un metro de ancho para la biblioteca al sur del parque.","contextLang":"es","prompt":"Which item matches the request?","answerLang":"es","options":[{"id":"answer","text":"mesa cuadrada de madera de un metro de ancho","lang":"es"},{"id":"distractor-1","text":"mesa de metal, redonda y de un metro de ancho","lang":"es"},{"id":"distractor-2","text":"mesa cuadrada de madera de dos metros de ancho","lang":"es"},{"id":"distractor-3","text":"mesa redonda de madera de un metro de largo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"mesa cuadrada de madera de un metro de ancho","steps":["Check shape, material and dimension, not just one shared word."]}},
+  {"id":"es-context-sizes-materials-and-locations-b","familyId":"es-context-sizes-materials-and-locations","topicId":"world-around-us","objectiveIds":["0530-topic-c"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La sala de exposiciones está al norte del mercado. Para entrar, muestra el código en la pantalla del móvil; no hace falta imprimir nada.","contextLang":"es","prompt":"What should a visitor do on entry?","answerLang":"es","options":[{"id":"answer","text":"mostrar el código en el móvil","lang":"es"},{"id":"distractor-1","text":"imprimir el código en la oficina","lang":"es"},{"id":"distractor-2","text":"buscar la sala al sur del mercado","lang":"es"},{"id":"distractor-3","text":"enviar una foto del mercado","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"mostrar el código en el móvil","steps":["The notice asks to display the mobile code and removes the need to print."]}},
+  {"id":"es-context-context-clues-with-environment-a","familyId":"es-context-context-clues-with-environment","topicId":"world-around-us","objectiveIds":["0530-topic-c","0530-vocabulary-inference"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La botella es reutilizable: lávala y úsala muchas veces en lugar de comprar otra cada día.","contextLang":"es","prompt":"What does reutilizable mean here?","answerLang":"es","options":[{"id":"answer","text":"que se puede usar más de una vez","lang":"es"},{"id":"distractor-1","text":"que se rompe al lavarla","lang":"es"},{"id":"distractor-2","text":"que solo sirve una vez","lang":"es"},{"id":"distractor-3","text":"que pesa más que el agua","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"que se puede usar más de una vez","steps":["The following instruction and contrast explain repeated use."]}},
+  {"id":"es-context-context-clues-with-environment-b","familyId":"es-context-context-clues-with-environment","topicId":"world-around-us","objectiveIds":["0530-topic-c","0530-vocabulary-inference"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Por la sequía casi no ha llovido y el río está muy bajo. La ciudad pide ahorrar agua.","contextLang":"es","prompt":"What does sequía refer to here?","answerLang":"es","options":[{"id":"answer","text":"un periodo con muy poca lluvia","lang":"es"},{"id":"distractor-1","text":"un río que se desborda","lang":"es"},{"id":"distractor-2","text":"una tormenta con mucha nieve","lang":"es"},{"id":"distractor-3","text":"una recogida de plástico","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"un periodo con muy poca lluvia","steps":["The low river and lack of rain indicate drought."]}},
+  {"id":"es-context-training-and-class-equipment-a","familyId":"es-context-training-and-class-equipment","topicId":"education-and-work","objectiveIds":["0530-topic-d"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"En el taller de fotografía prestan cámaras. Cada estudiante trae solo una libreta para apuntes.","contextLang":"es","prompt":"What must a student bring?","answerLang":"es","options":[{"id":"answer","text":"una libreta","lang":"es"},{"id":"distractor-1","text":"una cámara","lang":"es"},{"id":"distractor-2","text":"una pizarra","lang":"es"},{"id":"distractor-3","text":"una impresora","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"una libreta","steps":["Prestan means they lend cameras; solo specifies the notebook as the item to bring."]}},
+  {"id":"es-context-training-and-class-equipment-b","familyId":"es-context-training-and-class-equipment","topicId":"education-and-work","objectiveIds":["0530-topic-d"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La clase de historia empieza a las doce, pero la de ciencias pasa al laboratorio a las diez.","contextLang":"es","prompt":"Where is the science class?","answerLang":"es","options":[{"id":"answer","text":"en el laboratorio","lang":"es"},{"id":"distractor-1","text":"en la biblioteca","lang":"es"},{"id":"distractor-2","text":"en el gimnasio","lang":"es"},{"id":"distractor-3","text":"en el aula de historia","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"en el laboratorio","steps":["En el laboratorio modifies the science class; do not use the first class named."]}},
+  {"id":"es-context-jobs-and-applicant-needs-a","familyId":"es-context-jobs-and-applicant-needs","topicId":"education-and-work","objectiveIds":["0530-topic-d"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El café busca a alguien para trabajar los sábados por la mañana. No pide experiencia y ofrece formación.","contextLang":"es","prompt":"Who fits the information?","answerLang":"es","options":[{"id":"answer","text":"una persona libre los sábados por la mañana","lang":"es"},{"id":"distractor-1","text":"una persona que solo puede los lunes","lang":"es"},{"id":"distractor-2","text":"una persona libre los sábados únicamente por la noche","lang":"es"},{"id":"distractor-3","text":"una persona que busca un curso sin trabajo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"una persona libre los sábados por la mañana","steps":["A person must be available Saturday mornings; prior experience is not required."]}},
+  {"id":"es-context-jobs-and-applicant-needs-b","familyId":"es-context-jobs-and-applicant-needs","topicId":"education-and-work","objectiveIds":["0530-topic-d"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Ana quiere ser electricista. Prefiere una formación con prácticas y no busca un puesto de oficina.","contextLang":"es","prompt":"Which listing suits Ana?","answerLang":"es","options":[{"id":"answer","text":"curso de electricidad con prácticas","lang":"es"},{"id":"distractor-1","text":"puesto de secretaria sin formación","lang":"es"},{"id":"distractor-2","text":"curso de cocina sin prácticas","lang":"es"},{"id":"distractor-3","text":"trabajo de oficina a tiempo completo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"curso de electricidad con prácticas","steps":["The only listing combines electricity and placement."]}},
+  {"id":"es-context-language-exchange-and-nationality-a","familyId":"es-context-language-exchange-and-nationality","topicId":"international-world","objectiveIds":["0530-topic-e"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Soy peruana y hablo español y quechua. En el intercambio quiero aprender portugués, no francés.","contextLang":"es","prompt":"Which language does she want to learn?","answerLang":"es","options":[{"id":"answer","text":"portugués","lang":"es"},{"id":"distractor-1","text":"quechua","lang":"es"},{"id":"distractor-2","text":"francés","lang":"es"},{"id":"distractor-3","text":"español","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"portugués","steps":["The first languages are already spoken; the explicit desired language is Portuguese."]}},
+  {"id":"es-context-language-exchange-and-nationality-b","familyId":"es-context-language-exchange-and-nationality","topicId":"international-world","objectiveIds":["0530-topic-e"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La anfitriona nació en España y vive en Chile. El grupo busca a alguien que explique la feria en español e inglés.","contextLang":"es","prompt":"Which pair of languages does the group request?","answerLang":"es","options":[{"id":"answer","text":"español e inglés","lang":"es"},{"id":"distractor-1","text":"español y alemán","lang":"es"},{"id":"distractor-2","text":"inglés y quechua","lang":"es"},{"id":"distractor-3","text":"francés e inglés","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"español e inglés","steps":["The question asks what the group requests, not the host’s country or national languages."]}},
+  {"id":"es-context-celebration-conditions-and-attitudes-a","familyId":"es-context-celebration-conditions-and-attitudes","topicId":"international-world","objectiveIds":["0530-topic-e"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El desfile se celebra en la plaza. La comida familiar será en casa. Marta disfruta del desfile, pero no espera que todos celebren igual.","contextLang":"es","prompt":"Which statement matches Marta’s opinion?","answerLang":"es","options":[{"id":"answer","text":"Le gusta el desfile y reconoce que hay costumbres diferentes.","lang":"es"},{"id":"distractor-1","text":"No le gusta el desfile y todos deben celebrar igual.","lang":"es"},{"id":"distractor-2","text":"La comida familiar se celebrará en la plaza.","lang":"es"},{"id":"distractor-3","text":"Marta no conoce ninguna costumbre.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Le gusta el desfile y reconoce que hay costumbres diferentes.","steps":["The positive opinion and acknowledgement of different customs both appear."]}},
+  {"id":"es-context-celebration-conditions-and-attitudes-b","familyId":"es-context-celebration-conditions-and-attitudes","topicId":"international-world","objectiveIds":["0530-topic-e"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El programa anuncia una visita a un lugar de culto y, después, una feria abierta a todo el barrio. La visita es voluntaria.","contextLang":"es","prompt":"Which event can people choose not to join according to the notice?","answerLang":"es","options":[{"id":"answer","text":"la visita al lugar de culto","lang":"es"},{"id":"distractor-1","text":"la feria abierta al barrio","lang":"es"},{"id":"distractor-2","text":"la comida mencionada en otro programa","lang":"es"},{"id":"distractor-3","text":"el viaje de regreso","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"la visita al lugar de culto","steps":["Voluntaria describes the visit. The notice does not make the fair part of the visit."]}},
+  {"id":"es-reading-match-scenes-a","familyId":"es-reading-match-scenes","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-pictures","0530-R1"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La mochila está debajo de la mesa.","contextLang":"es","prompt":"Which illustration matches the statement?","answerLang":"es","options":[{"id":"answer","text":"Ilustración B","lang":"es"},{"id":"distractor-1","text":"Ilustración A","lang":"es"},{"id":"distractor-2","text":"Ilustración C","lang":"es"},{"id":"distractor-3","text":"Ilustración D","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Ilustración B","steps":["The backpack in B is beneath a table."]},"images":[{"src":"assets/reading-context-scenes.svg","alt":"Four scenes: A, a clock and bus; B, a backpack below a table; C, a bottle next to books; D, a coat on a hanger.","lang":"en"}]},
+  {"id":"es-reading-match-scenes-b","familyId":"es-reading-match-scenes","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-pictures","0530-R1"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Dejaron un abrigo en una percha.","contextLang":"es","prompt":"Which illustration matches the statement?","answerLang":"es","options":[{"id":"answer","text":"Ilustración D","lang":"es"},{"id":"distractor-1","text":"Ilustración A","lang":"es"},{"id":"distractor-2","text":"Ilustración B","lang":"es"},{"id":"distractor-3","text":"Ilustración C","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Ilustración D","steps":["D shows a coat on a hanger. The bag in B is a different object."]},"images":[{"src":"assets/reading-context-scenes.svg","alt":"Four scenes: A, a clock and bus; B, a backpack below a table; C, a bottle next to books; D, a coat on a hanger.","lang":"en"}]},
+  {"id":"es-reading-distinguish-visible-positions-a","familyId":"es-reading-distinguish-visible-positions","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-pictures","0530-R1"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La botella de agua está junto a un montón de libros.","contextLang":"es","prompt":"Which illustration matches the sentence?","answerLang":"es","options":[{"id":"answer","text":"Ilustración C","lang":"es"},{"id":"distractor-1","text":"Ilustración B","lang":"es"},{"id":"distractor-2","text":"Ilustración A","lang":"es"},{"id":"distractor-3","text":"Ilustración D","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Ilustración C","steps":["Junto a means next to; C places a bottle next to the books."]},"images":[{"src":"assets/reading-context-scenes.svg","alt":"Four scenes: A, a clock and bus; B, a backpack below a table; C, a bottle next to books; D, a coat on a hanger.","lang":"en"}]},
+  {"id":"es-reading-distinguish-visible-positions-b","familyId":"es-reading-distinguish-visible-positions","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-pictures","0530-R1"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El autobús aparece debajo de un reloj.","contextLang":"es","prompt":"Which illustration matches the sentence?","answerLang":"es","options":[{"id":"answer","text":"Ilustración A","lang":"es"},{"id":"distractor-1","text":"Ilustración D","lang":"es"},{"id":"distractor-2","text":"Ilustración B","lang":"es"},{"id":"distractor-3","text":"Ilustración C","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Ilustración A","steps":["A shows both a bus and a clock above it."]},"images":[{"src":"assets/reading-context-scenes.svg","alt":"Four scenes: A, a clock and bus; B, a backpack below a table; C, a bottle next to books; D, a coat on a hanger.","lang":"en"}]},
+  {"id":"es-reading-notice-instructions-a","familyId":"es-reading-notice-instructions","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-signs","0530-R1","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"En la biblioteca: se pueden dejar las mochilas en la entrada, pero no en las mesas de lectura.","contextLang":"es","prompt":"Which statement matches the notice?","answerLang":"es","options":[{"id":"answer","text":"Las mochilas se dejan en la entrada.","lang":"es"},{"id":"distractor-1","text":"Se prohíbe llevar mochila hasta la entrada.","lang":"es"},{"id":"distractor-2","text":"Las mochilas se dejan sobre las mesas.","lang":"es"},{"id":"distractor-3","text":"Hay que leer en la entrada.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Las mochilas se dejan en la entrada.","steps":["The notice permits bags at the entrance and excludes the reading tables."]}},
+  {"id":"es-reading-notice-instructions-b","familyId":"es-reading-notice-instructions","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-signs","0530-R1","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"En la piscina: duchas obligatorias antes de entrar al agua. No es necesario llevar gorro los domingos.","contextLang":"es","prompt":"Which action is compulsory?","answerLang":"es","options":[{"id":"answer","text":"ducharse antes de entrar al agua","lang":"es"},{"id":"distractor-1","text":"llevar gorro los domingos","lang":"es"},{"id":"distractor-2","text":"ducharse después de salir como primera acción","lang":"es"},{"id":"distractor-3","text":"entrar al agua sin ducharse","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"ducharse antes de entrar al agua","steps":["Obligatorias identifies the pre-swim shower. A swimming cap is not required on Sundays."]}},
+  {"id":"es-reading-notice-limits-and-exceptions-a","familyId":"es-reading-notice-limits-and-exceptions","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-signs","0530-R1","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Entrada gratuita hasta los doce años. El espectáculo empieza a las cuatro y dura una hora.","contextLang":"es","prompt":"Which condition concerns the price?","answerLang":"es","options":[{"id":"answer","text":"No pagan los niños de hasta doce años.","lang":"es"},{"id":"distractor-1","text":"Todo el público entra gratis a las doce.","lang":"es"},{"id":"distractor-2","text":"Los niños pagan al terminar el espectáculo.","lang":"es"},{"id":"distractor-3","text":"Solo dura una hora si entran los niños.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"No pagan los niños de hasta doce años.","steps":["Hasta los doce años is an age condition. The duration and starting time do not state the price."]}},
+  {"id":"es-reading-notice-limits-and-exceptions-b","familyId":"es-reading-notice-limits-and-exceptions","topicId":"paper-2-signs-and-pictures","objectiveIds":["0530-p2-signs","0530-R1","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"El jardín cierra a las seis. Los viernes en verano cerramos una hora más tarde.","contextLang":"es","prompt":"When does it close on a summer Friday?","answerLang":"es","options":[{"id":"answer","text":"a las siete","lang":"es"},{"id":"distractor-1","text":"a las seis","lang":"es"},{"id":"distractor-2","text":"a las cinco","lang":"es"},{"id":"distractor-3","text":"a las ocho","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"a las siete","steps":["Add one hour to the usual six o’clock closing time."]}},
+  {"id":"es-reading-short-email-three-options-a","familyId":"es-reading-short-email-three-options","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-facts","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Hola, Vera. El concierto de ayer iba a ser en la plaza, pero por el viento lo cambiaron al teatro. Vi a Carmen al salir. El próximo domingo volveré al teatro con ella, esta vez para ver una comedia. Pablo.","contextLang":"es","prompt":"Where was yesterday’s concert?","answerLang":"es","options":[{"id":"answer","text":"en el teatro","lang":"es"},{"id":"distractor-1","text":"en la plaza","lang":"es"},{"id":"distractor-2","text":"en la casa de Carmen","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"en el teatro","steps":["The initial plan is cancelled by pero. The theatre is the new venue."]}},
+  {"id":"es-reading-short-email-three-options-b","familyId":"es-reading-short-email-three-options","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-facts","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Hola, Andrés. Mañana iré a tu casa después del entrenamiento. Si termina pronto llegaré a las cinco; si acaba más tarde te escribiré. Ya no necesito el libro, pero ¿puedes prestarme tu cargador? Alba.","contextLang":"es","prompt":"What does Alba want to borrow?","answerLang":"es","options":[{"id":"answer","text":"el cargador","lang":"es"},{"id":"distractor-1","text":"el libro","lang":"es"},{"id":"distractor-2","text":"la bolsa de deporte","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"el cargador","steps":["She no longer needs the book. The final question asks for the charger."]}},
+  {"id":"es-reading-long-message-places-a","familyId":"es-reading-long-message-places","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-messages","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Hola, Daniela: el sábado visitaremos el centro cultural. En el plan inicial íbamos a salir de la plaza a las diez, pero ahora quedaremos a las nueve y media delante de la biblioteca, porque el autobús del centro solo pasa una vez por la mañana. Lleva algo para beber y una libreta. Los materiales de dibujo los presta el centro, así que no hace falta comprarlos. Si llueve, en vez de comer en el parque podremos usar una sala del centro. Por la tarde veremos una exposición de fotografía. Mi hermano Miguel no viene: tiene un partido a las cuatro. Si llegas tarde, escríbeme; no llames durante la visita, porque tendremos el móvil en silencio. Un abrazo, Lucía.","contextLang":"es","prompt":"Give only the place name in Spanish for the updated meeting point, with or without its article.","answerLang":"es","accepted":["biblioteca","la biblioteca","delante de la biblioteca"],"caseSensitive":false,"solution":{"answer":"biblioteca","steps":["The square belongs to the original plan. The updated place is in front of the library."]}},
+  {"id":"es-reading-long-message-places-b","familyId":"es-reading-long-message-places","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-messages","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Hola, Tomás: el domingo participaremos en la jornada del río. Antes pensábamos reunirnos en el mercado, pero han cambiado el punto de encuentro al puente viejo. La actividad empieza a las once. Si llegas en bicicleta, la puedes dejar junto al puente. Lleva una botella de agua y ropa cómoda. El grupo organiza una visita para observar aves antes de comer. Las bolsas para la recogida las proporciona la asociación. Al terminar, algunos iremos al polideportivo a ver un partido, pero no es obligatorio. Si se anuncia una tormenta, lo avisaremos en la página web esa misma mañana. Sara.","contextLang":"es","prompt":"Give only the place name in Spanish for the updated meeting point, with or without its article.","answerLang":"es","accepted":["puente viejo","el puente viejo","al puente viejo","junto al puente viejo"],"caseSensitive":false,"solution":{"answer":"puente viejo","steps":["The market was the old plan; the new meeting point is the old bridge."]}},
+  {"id":"es-reading-long-message-provisions-a","familyId":"es-reading-long-message-provisions","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-messages","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Hola, Daniela: el sábado visitaremos el centro cultural. En el plan inicial íbamos a salir de la plaza a las diez, pero ahora quedaremos a las nueve y media delante de la biblioteca, porque el autobús del centro solo pasa una vez por la mañana. Lleva algo para beber y una libreta. Los materiales de dibujo los presta el centro, así que no hace falta comprarlos. Si llueve, en vez de comer en el parque podremos usar una sala del centro. Por la tarde veremos una exposición de fotografía. Mi hermano Miguel no viene: tiene un partido a las cuatro. Si llegas tarde, escríbeme; no llames durante la visita, porque tendremos el móvil en silencio. Un abrazo, Lucía.","contextLang":"es","prompt":"In Spanish, what item should Daniela bring to write notes? Enter a short phrase.","answerLang":"es","accepted":["una libreta","libreta","su libreta","una libreta para apuntes"],"caseSensitive":false,"solution":{"answer":"una libreta","steps":["The centre provides drawing materials. Daniela needs to bring her own notebook."]}},
+  {"id":"es-reading-long-message-provisions-b","familyId":"es-reading-long-message-provisions","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-messages","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Hola, Tomás: el domingo participaremos en la jornada del río. Antes pensábamos reunirnos en el mercado, pero han cambiado el punto de encuentro al puente viejo. La actividad empieza a las once. Si llegas en bicicleta, la puedes dejar junto al puente. Lleva una botella de agua y ropa cómoda. El grupo organiza una visita para observar aves antes de comer. Las bolsas para la recogida las proporciona la asociación. Al terminar, algunos iremos al polideportivo a ver un partido, pero no es obligatorio. Si se anuncia una tormenta, lo avisaremos en la página web esa misma mañana. Sara.","contextLang":"es","prompt":"In Spanish, what object must Tomás bring to carry water? Enter a short phrase.","answerLang":"es","accepted":["una botella","botella","una botella de agua","botella de agua"],"caseSensitive":false,"solution":{"answer":"una botella","steps":["The instruction explicitly says una botella de agua. The association supplies the rubbish bags."]}},
+  {"id":"es-reading-match-necessary-requirements-a","familyId":"es-reading-match-necessary-requirements","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-match","0530-R3","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Lola solo puede los martes y busca una actividad de dibujo que no cueste dinero. No tiene sus propios materiales.","contextLang":"es","prompt":"Which listing meets all her needs?","answerLang":"es","options":[{"id":"answer","text":"Taller de dibujo gratuito el martes; material incluido.","lang":"es"},{"id":"distractor-1","text":"Taller de dibujo gratuito el jueves; material incluido.","lang":"es"},{"id":"distractor-2","text":"Taller de fotografía gratuito el martes; material incluido.","lang":"es"},{"id":"distractor-3","text":"Taller de dibujo el martes; cuota y material propio.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Taller de dibujo gratuito el martes; material incluido.","steps":["She needs Tuesday, drawing, no cost and supplied materials. Only the first listing meets all four."]}},
+  {"id":"es-reading-match-necessary-requirements-b","familyId":"es-reading-match-necessary-requirements","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-match","0530-R3","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Nora busca practicar español, solo puede por la tarde y necesita un encuentro en línea.","contextLang":"es","prompt":"Which listing matches?","answerLang":"es","options":[{"id":"answer","text":"Conversación en español por videollamada a las cinco.","lang":"es"},{"id":"distractor-1","text":"Conversación en español presencial a las cinco.","lang":"es"},{"id":"distractor-2","text":"Conversación en inglés por videollamada a las cinco.","lang":"es"},{"id":"distractor-3","text":"Conversación en español por videollamada a las nueve de la mañana.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Conversación en español por videollamada a las cinco.","steps":["All three requirements matter: Spanish, afternoon, and online."]}},
+  {"id":"es-reading-article-opinion-and-evidence-a","familyId":"es-reading-article-opinion-and-evidence","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-article","0530-R3","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"La biblioteca del barrio abrió un taller semanal para reparar objetos pequeños. Antes muchos vecinos tiraban auriculares o juguetes cuando dejaban de funcionar. Ahora pueden llevar un objeto al taller cada miércoles. Elena, una estudiante que participa desde abril, pensaba que solo vendrían adultos con experiencia. Le sorprendió ver a familias enteras y a gente que nunca había usado herramientas. No todo se puede reparar. Si un aparato no es seguro, el grupo explica dónde se puede llevar al punto de recogida. El taller no cobra entrada, pero hay que reservar plaza porque la sala es pequeña. Elena cree que la ventaja principal es aprender de otros, no ahorrar siempre dinero. El equipo planea añadir una sesión para arreglar ropa el próximo mes.","contextLang":"es","prompt":"What surprised Elena?","answerLang":"es","solution":{"answer":"Que vinieran familias y personas sin experiencia.","steps":["Elena expected experienced adults only. Le sorprendió ver describes how the visitors changed her expectation."]},"options":[{"id":"answer","text":"Que vinieran familias y personas sin experiencia.","lang":"es"},{"id":"adults","text":"Que solo vinieran adultos con experiencia.","lang":"es"},{"id":"money","text":"Que el ahorro de dinero fuera siempre la ventaja principal.","lang":"es"},{"id":"booking","text":"Que no hiciera falta reservar plaza.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true},
+  {"id":"es-reading-article-opinion-and-evidence-b","familyId":"es-reading-article-opinion-and-evidence","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-article","0530-R3","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"multi","context":"Desde hace un año el mercado abre temprano un sábado al mes para ofrecer una feria de intercambio de libros. Los organizadores pidieron que cada persona llevara como máximo tres libros. La idea no es venderlos, sino cambiarlos. Roberto, que trabaja por la tarde, al principio quería abrir una segunda feria en domingo. Después de hablar con las familias, propuso mantener el sábado y abrir durante una hora más. Algunas personas no pueden traer libros; también pueden participar y leer allí. Este mes el espacio se trasladará al patio cubierto de la escuela porque harán obras en el mercado. El grupo espera que el nuevo lugar facilite el acceso, aunque todavía no sabe cuántas personas asistirán.","contextLang":"es","prompt":"Select both parts of Roberto’s proposal after he spoke to the families.","answerLang":"es","solution":{"answer":"Mantener la feria el sábado y abrir una hora más.","steps":["Después marks the new proposal. The Sunday opening was his earlier idea, and bringing a book is not required."]},"options":[{"id":"day","text":"Mantener la feria el sábado.","lang":"es"},{"id":"hour","text":"Abrir una hora más.","lang":"es"},{"id":"sunday","text":"Abrir una segunda feria en domingo.","lang":"es"},{"id":"books","text":"Pedir un libro para poder entrar.","lang":"es"}],"correctOptionIds":["day","hour"],"shuffleOptions":true},
+  {"id":"es-reading-article-conditions-a","familyId":"es-reading-article-conditions","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-article","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"La biblioteca del barrio abrió un taller semanal para reparar objetos pequeños. Antes muchos vecinos tiraban auriculares o juguetes cuando dejaban de funcionar. Ahora pueden llevar un objeto al taller cada miércoles. Elena, una estudiante que participa desde abril, pensaba que solo vendrían adultos con experiencia. Le sorprendió ver a familias enteras y a gente que nunca había usado herramientas. No todo se puede reparar. Si un aparato no es seguro, el grupo explica dónde se puede llevar al punto de recogida. El taller no cobra entrada, pero hay que reservar plaza porque la sala es pequeña. Elena cree que la ventaja principal es aprender de otros, no ahorrar siempre dinero. El equipo planea añadir una sesión para arreglar ropa el próximo mes.","contextLang":"es","prompt":"On which weekday is the repair workshop held? Give a short Spanish answer.","answerLang":"es","accepted":["miércoles","el miércoles","los miércoles","cada miércoles"],"caseSensitive":false,"solution":{"answer":"miércoles","steps":["Cada miércoles identifies the regular day. The month April refers to when Elena joined."]}},
+  {"id":"es-reading-article-conditions-b","familyId":"es-reading-article-conditions","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-article","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Desde hace un año el mercado abre temprano un sábado al mes para ofrecer una feria de intercambio de libros. Los organizadores pidieron que cada persona llevara como máximo tres libros. La idea no es venderlos, sino cambiarlos. Roberto, que trabaja por la tarde, al principio quería abrir una segunda feria en domingo. Después de hablar con las familias, propuso mantener el sábado y abrir durante una hora más. Algunas personas no pueden traer libros; también pueden participar y leer allí. Este mes el espacio se trasladará al patio cubierto de la escuela porque harán obras en el mercado. El grupo espera que el nuevo lugar facilite el acceso, aunque todavía no sabe cuántas personas asistirán.","contextLang":"es","prompt":"How many books may a person bring at most? Enter the number or a short Spanish phrase.","answerLang":"es","accepted":["3","tres","tres libros","3 libros","como máximo tres libros"],"caseSensitive":false,"solution":{"answer":"3","steps":["Como máximo gives the upper limit; readers can also join without books."]}},
+  {"id":"es-marti-authentic-factual-reading-a","familyId":"es-marti-authentic-factual-reading","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-marti-1889","type":"single","context":"Para eso se publica La Edad de Oro: para que los niños americanos sepan cómo se vivía antes, y se vive hoy, en América, y en las demás tierras; y cómo se hacen tantas cosas de cristal y de hierro, y las máquinas de vapor, y los puentes colgantes, y la luz eléctrica; para que cuando el niño vea una piedra de color sepa por qué tiene colores la piedra, y qué quiere decir cada color; para que el niño conozca los libros famosos donde se cuentan las batallas y las religiones de los pueblos antiguos.","contextLang":"es","prompt":"Which scope does Martí explicitly give for the past and present lessons?","answerLang":"es","options":[{"id":"answer","text":"América y las demás tierras.","lang":"es"},{"id":"distractor-1","text":"Solo una ciudad, sin comparar épocas.","lang":"es"},{"id":"distractor-2","text":"Solo Europa en el futuro.","lang":"es"},{"id":"distractor-3","text":"Las máquinas, pero no lugares ni épocas.","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"América y las demás tierras.","steps":["The lines antes ... hoy and en América y en las demás tierras identify times and geographical scope."]}},
+  {"id":"es-marti-authentic-factual-reading-b","familyId":"es-marti-authentic-factual-reading","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-marti-1889","type":"single","context":"Para eso se publica La Edad de Oro: para que los niños americanos sepan cómo se vivía antes, y se vive hoy, en América, y en las demás tierras; y cómo se hacen tantas cosas de cristal y de hierro, y las máquinas de vapor, y los puentes colgantes, y la luz eléctrica; para que cuando el niño vea una piedra de color sepa por qué tiene colores la piedra, y qué quiere decir cada color; para que el niño conozca los libros famosos donde se cuentan las batallas y las religiones de los pueblos antiguos.","contextLang":"es","prompt":"Which pair is named among the examples of technology?","answerLang":"es","options":[{"id":"answer","text":"máquinas de vapor y luz eléctrica","lang":"es"},{"id":"distractor-1","text":"teléfonos móviles y trenes eléctricos","lang":"es"},{"id":"distractor-2","text":"coches y radios portátiles","lang":"es"},{"id":"distractor-3","text":"motores de avión y ordenadores","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"máquinas de vapor y luz eléctrica","steps":["Both machines using steam and electric light appear in the original list."]}},
+  {"id":"es-context-travel-two-required-details-a","familyId":"es-context-travel-two-required-details","topicId":"everyday-activities","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"sourceId":"es-original","type":"multi","context":"Para viajar a la costa, el tren sale del andén tres. Lleva tu billete y agua. Ya no necesitas imprimir el plano.","prompt":"Select both items the text asks you to take.","contextLang":"es","answerLang":"es","options":[{"id":"option-1","text":"el billete","lang":"es"},{"id":"option-2","text":"agua","lang":"es"},{"id":"option-3","text":"el plano impreso","lang":"es"},{"id":"option-4","text":"una maleta extra","lang":"es"},{"id":"option-5","text":"una taza de café","lang":"es"}],"correctOptionIds":["option-1","option-2"],"shuffleOptions":true,"solution":{"answer":"El billete y agua","steps":["Lleva introduces two requested items. Ya no necesitas excludes the printed map."]}},
+  {"id":"es-context-travel-two-required-details-b","familyId":"es-context-travel-two-required-details","topicId":"everyday-activities","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"sourceId":"es-original","type":"multi","context":"La cita es a las once y media del lunes. Trae una tarjeta de identidad y la lista que te dieron. No hace falta pagar aquí.","prompt":"Select both required items.","contextLang":"es","answerLang":"es","options":[{"id":"option-1","text":"una tarjeta de identidad","lang":"es"},{"id":"option-2","text":"la lista","lang":"es"},{"id":"option-3","text":"una tarjeta para pagar aquí","lang":"es"},{"id":"option-4","text":"el calendario de junio","lang":"es"},{"id":"option-5","text":"una botella de zumo","lang":"es"}],"correctOptionIds":["option-1","option-2"],"shuffleOptions":true,"solution":{"answer":"Una tarjeta de identidad y la lista","steps":["The text requests the first two objects; it does not request a means of payment."]}},
+  {"id":"es-reading-listing-two-stated-conditions-a","familyId":"es-reading-listing-two-stated-conditions","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-match","0530-R3","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"multi","context":"Taller de fotografía: viernes de 17:00 a 18:30. Prestamos cámaras. No cobramos por las clases, pero la impresión de fotos se paga aparte.","prompt":"Select the two statements supported by the listing.","contextLang":"es","answerLang":"es","options":[{"id":"option-1","text":"Las clases son gratuitas.","lang":"es"},{"id":"option-2","text":"Se pueden pedir cámaras prestadas.","lang":"es"},{"id":"option-3","text":"La impresión está incluida en la entrada.","lang":"es"},{"id":"option-4","text":"Las clases son los sábados.","lang":"es"},{"id":"option-5","text":"La actividad termina a las cinco.","lang":"es"}],"correctOptionIds":["option-1","option-2"],"shuffleOptions":true,"solution":{"answer":"Clases gratuitas y cámaras prestadas","steps":["Free classes and borrowed cameras are explicit. Printing costs extra."]}},
+  {"id":"es-reading-listing-two-stated-conditions-b","familyId":"es-reading-listing-two-stated-conditions","topicId":"paper-2-listings-and-articles","objectiveIds":["0530-p2-match","0530-R3","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"multi","context":"Club de lectura: reunión por videollamada el miércoles a las siete. Puedes participar sin comprar el libro. Se requiere inscripción previa.","prompt":"Select the two conditions or facts that are stated.","contextLang":"es","answerLang":"es","options":[{"id":"option-1","text":"La reunión es en línea.","lang":"es"},{"id":"option-2","text":"Hay que apuntarse antes.","lang":"es"},{"id":"option-3","text":"Todos tienen que comprar el libro.","lang":"es"},{"id":"option-4","text":"La reunión es el jueves.","lang":"es"},{"id":"option-5","text":"Solo se reúnen por la mañana.","lang":"es"}],"correctOptionIds":["option-1","option-2"],"shuffleOptions":true,"solution":{"answer":"Reunión en línea e inscripción previa","steps":["Por videollamada and inscripción previa state the two facts directly."]}},
+  {"id":"es-reading-postcard-three-options-a","familyId":"es-reading-postcard-three-options","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-facts","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Querida Luz: en la primera semana del curso de verano estuve en la montaña. Esta semana vivimos cerca del lago y el jueves queremos observar aves. La excursión a la cueva que había en el programa se suspendió por la lluvia. Omar.","contextLang":"es","prompt":"What is planned for Thursday?","answerLang":"es","options":[{"id":"answer","text":"observar aves","lang":"es"},{"id":"distractor-1","text":"visitar la cueva","lang":"es"},{"id":"distractor-2","text":"subir a la montaña","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"observar aves","steps":["The cave trip was cancelled; bird-watching is the stated Thursday plan."]}},
+  {"id":"es-reading-postcard-three-options-b","familyId":"es-reading-postcard-three-options","topicId":"paper-2-factual-texts","objectiveIds":["0530-p2-facts","0530-R2","0530-R4"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Hola, Leo. Reservé para el viernes, pero cambié la visita al domingo por el examen. Ese día iré en tren. Pensaba ir con mi hermano, pero al final me acompaña Sara. No olvides que el billete del tren no incluye la entrada. Nico.","contextLang":"es","prompt":"Who is going with Nico?","answerLang":"es","options":[{"id":"answer","text":"Sara","lang":"es"},{"id":"distractor-1","text":"su hermano","lang":"es"},{"id":"distractor-2","text":"Leo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Sara","steps":["The brother was in the initial plan, but al final names Sara."]}},
+  {"id":"es-form-country-or-nationality-a","familyId":"es-form-country-or-nationality","topicId":"writing","objectiveIds":["0530-W1","0530-W4","0530-p4-form"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Camila Ramos es de México. En la ficha se pide su nacionalidad.","contextLang":"es","prompt":"Complete the nationality field for Camila.","answerLang":"es","options":[{"id":"answer","text":"mexicana","lang":"es"},{"id":"distractor-1","text":"México","lang":"es"},{"id":"distractor-2","text":"mexicano","lang":"es"},{"id":"distractor-3","text":"española","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"mexicana","steps":["The form asks for an adjective of nationality. It agrees with Camila."]}},
+  {"id":"es-form-country-or-nationality-b","familyId":"es-form-country-or-nationality","topicId":"writing","objectiveIds":["0530-W1","0530-W4","0530-p4-form"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Mateo León nació en Perú. El formulario pide el país.","contextLang":"es","prompt":"Choose the entry for the country field.","answerLang":"es","options":[{"id":"answer","text":"Perú","lang":"es"},{"id":"distractor-1","text":"peruano","lang":"es"},{"id":"distractor-2","text":"peruana","lang":"es"},{"id":"distractor-3","text":"Lima","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"Perú","steps":["The field asks for a country, not a nationality adjective or city."]}},
+  {"id":"es-form-shift-and-role-a","familyId":"es-form-shift-and-role","topicId":"writing","objectiveIds":["0530-W1","0530-W4","0530-p4-form"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Alicia se apunta al taller del miércoles a las 17:00. Por la mañana trabaja como enfermera. Ficha: turno del taller.","contextLang":"es","prompt":"Which entry fills the shift field?","answerLang":"es","options":[{"id":"answer","text":"miércoles por la tarde","lang":"es"},{"id":"distractor-1","text":"miércoles por la mañana","lang":"es"},{"id":"distractor-2","text":"enfermera","lang":"es"},{"id":"distractor-3","text":"taller de dibujo","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"miércoles por la tarde","steps":["At 17:00 the workshop takes place in the afternoon; her job is not the requested field."]}},
+  {"id":"es-form-shift-and-role-b","familyId":"es-form-shift-and-role","topicId":"writing","objectiveIds":["0530-W1","0530-W4","0530-p4-form"],"levelIds":["standard"],"sourceId":"es-original","type":"single","context":"Samuel trabaja en una panadería y hace pan. Se apunta a un curso a las nueve del martes. Ficha: profesión.","contextLang":"es","prompt":"Choose the occupation entry.","answerLang":"es","options":[{"id":"answer","text":"panadero","lang":"es"},{"id":"distractor-1","text":"martes por la mañana","lang":"es"},{"id":"distractor-2","text":"cliente","lang":"es"},{"id":"distractor-3","text":"curso de panadería","lang":"es"}],"correctOptionId":"answer","shuffleOptions":true,"solution":{"answer":"panadero","steps":["The prompt asks for what he does at work, rather than the time or the course name."]}},
+  {"id":"es-form-bounded-spanish-fields-a","familyId":"es-form-bounded-spanish-fields","topicId":"writing","objectiveIds":["0530-W1","0530-W4","0530-p4-form"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Valeria, de Colombia, quiere apuntarse al grupo de la tarde. Campo: nacionalidad.","contextLang":"es","prompt":"Enter one Spanish nationality adjective for Valeria.","answerLang":"es","accepted":["colombiana"],"caseSensitive":false,"solution":{"answer":"colombiana","steps":["The form asks for the feminine singular adjective, not the country Colombia."]}},
+  {"id":"es-form-bounded-spanish-fields-b","familyId":"es-form-bounded-spanish-fields","topicId":"writing","objectiveIds":["0530-W1","0530-W4","0530-p4-form"],"levelIds":["standard"],"sourceId":"es-original","type":"text","context":"Sara lleva la comida y trabaja en la cocina de un restaurante. Su ficha dice que es cocinera. Campo: profesión.","contextLang":"es","prompt":"Enter only Sara’s occupation in Spanish.","answerLang":"es","accepted":["cocinera","la cocinera"],"caseSensitive":false,"solution":{"answer":"cocinera","steps":["Use the named occupation. Do not give the place of work."]}},
+  {
+    "type": "text",
+    "prompt": "Complete the sentence with the Spanish pronoun meaning “he”.",
+    "accepted": [
+      "él"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "él",
+      "steps": [
+        "The subject pronoun has an accent: él.",
+        "Without the accent, el is the masculine singular definite article."
+      ]
+    },
+    "context": "___ es mi hermano.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-accent-a",
+    "familyId": "es-grammar-accent",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Complete the sentence with the Spanish word for “tea”.",
+    "accepted": [
+      "té"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "té",
+      "steps": [
+        "The drink is té, with an accent.",
+        "Te without an accent is an object or reflexive pronoun."
+      ]
+    },
+    "context": "Para beber, quiero un ___.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-accent-b",
+    "familyId": "es-grammar-accent",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the first-person singular preterite form of the verb.",
+    "accepted": [
+      "hablé"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "hablé",
+      "steps": [
+        "Yesterday identifies a completed past action.",
+        "For yo, the regular -ar preterite ending is -é: hablé."
+      ]
+    },
+    "context": "Ayer yo ___ con mi profesora. (hablar)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-preterite-a",
+    "familyId": "es-grammar-preterite",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the third-person plural preterite form of the verb.",
+    "accepted": [
+      "comieron"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "comieron",
+      "steps": [
+        "The subject is plural: my friends.",
+        "The regular -er preterite ending for ellos is -ieron: comieron."
+      ]
+    },
+    "context": "Anoche mis amigos ___ en casa. (comer)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-preterite-b",
+    "familyId": "es-grammar-preterite",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the present-tense form that agrees with the liked things.",
+    "accepted": [
+      "gustan"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "gustan",
+      "steps": [
+        "The grammatical subject is the plural novels.",
+        "Use gustan, not gusta."
+      ]
+    },
+    "context": "Me ___ las novelas de aventuras. (gustar)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-agreement-a",
+    "familyId": "es-grammar-agreement",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the adjective with the correct agreement.",
+    "accepted": [
+      "pequeña"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "pequeña",
+      "steps": [
+        "Mochila is feminine singular.",
+        "Change pequeño to pequeña."
+      ]
+    },
+    "context": "La mochila es muy ___. (pequeño)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-agreement-b",
+    "familyId": "es-grammar-agreement",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Use the imperfect for the repeated childhood habit.",
+    "accepted": [
+      "iba"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "iba",
+      "steps": [
+        "The daily childhood routine needs the imperfect.",
+        "The yo form of ir is iba."
+      ]
+    },
+    "context": "De niño, yo ___ al parque cada tarde. (ir)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-imperfect-a",
+    "familyId": "es-grammar-imperfect",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Use the imperfect to describe the former situation.",
+    "accepted": [
+      "vivíamos"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "vivíamos",
+      "steps": [
+        "The subject is nosotros.",
+        "The imperfect ending is -íamos: vivíamos, with an accent."
+      ]
+    },
+    "context": "Antes, nosotros ___ cerca del mar. (vivir)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-imperfect-b",
+    "familyId": "es-grammar-imperfect",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Complete the request with the present subjunctive.",
+    "accepted": [
+      "abra"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "abra",
+      "steps": [
+        "The wish has a different subject after que.",
+        "The yo present subjunctive of abrir is abra."
+      ]
+    },
+    "context": "Mi madre quiere que yo ___ la ventana. (abrir)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-subjunctive-a",
+    "familyId": "es-grammar-subjunctive",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Complete the request with the present subjunctive.",
+    "accepted": [
+      "lleguemos"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "lleguemos",
+      "steps": [
+        "Use the nosotros subjunctive ending -emos.",
+        "Keep the hard g sound with gu: lleguemos."
+      ]
+    },
+    "context": "El profesor quiere que nosotros ___ a tiempo. (llegar)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-subjunctive-b",
+    "familyId": "es-grammar-subjunctive",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Replace the feminine plural direct object with one pronoun.",
+    "accepted": [
+      "las"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "las",
+      "steps": [
+        "The object is las montañas, feminine plural.",
+        "Use las before the conjugated verb."
+      ]
+    },
+    "context": "Veo las montañas y ___ dibujo.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-object-pronoun-a",
+    "familyId": "es-grammar-object-pronoun",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Replace the masculine singular direct object with one pronoun.",
+    "accepted": [
+      "lo"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "lo",
+      "steps": [
+        "The object is un mapa, masculine singular.",
+        "Use lo before consulto."
+      ]
+    },
+    "context": "Tengo un mapa y ___ consulto.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-grammar-object-pronoun-b",
+    "familyId": "es-grammar-object-pronoun",
+    "topicId": "grammar",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Read the notice. On which day is the place closed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Monday"
+      },
+      {
+        "id": "o2",
+        "text": "Tuesday"
+      },
+      {
+        "id": "o3",
+        "text": "Sunday"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Monday",
+      "steps": [
+        "The notice names lunes, which means Monday.",
+        "It describes a closure, not an opening day."
+      ]
+    },
+    "answerLang": "en",
+    "images": [
+      {
+        "src": "assets/closed-monday.svg",
+        "alt": "Cerrado los lunes.",
+        "lang": "es"
+      }
+    ],
+    "id": "es-reading-notice-a",
+    "familyId": "es-reading-notice",
+    "topicId": "reading",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Read the notice. On which day is the place closed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Wednesday"
+      },
+      {
+        "id": "o2",
+        "text": "Monday"
+      },
+      {
+        "id": "o3",
+        "text": "Friday"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Wednesday",
+      "steps": [
+        "The notice names miércoles, which means Wednesday.",
+        "The accent is part of the written word."
+      ]
+    },
+    "answerLang": "en",
+    "images": [
+      {
+        "src": "assets/closed-wednesday.svg",
+        "alt": "Cerrado los miércoles.",
+        "lang": "es"
+      }
+    ],
+    "id": "es-reading-notice-b",
+    "familyId": "es-reading-notice",
+    "topicId": "reading",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why was this message written?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To arrange the return of a jacket"
+      },
+      {
+        "id": "o2",
+        "text": "To invite Leo to dinner"
+      },
+      {
+        "id": "o3",
+        "text": "To ask Leo to buy a jacket"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To arrange the return of a jacket",
+      "steps": [
+        "The writer has Leo’s jacket and will take it to school.",
+        "The message removes the need for an extra visit."
+      ]
+    },
+    "context": "Hola, Leo: dejaste tu chaqueta en mi casa. La llevaré mañana al instituto. No necesitas volver esta tarde.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-reading-purpose-a",
+    "familyId": "es-reading-purpose",
+    "topicId": "reading",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What is the main purpose of the notice?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To warn about temporary lift maintenance"
+      },
+      {
+        "id": "o2",
+        "text": "To advertise new flats"
+      },
+      {
+        "id": "o3",
+        "text": "To cancel all building repairs"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To warn about temporary lift maintenance",
+      "steps": [
+        "The notice gives a limited period when the lift will not work.",
+        "The reason is a scheduled inspection."
+      ]
+    },
+    "context": "Vecinos: el ascensor no funcionará el jueves por la mañana. La revisión terminará antes del mediodía. Disculpen las molestias.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-reading-purpose-b",
+    "familyId": "es-reading-purpose",
+    "topicId": "reading",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Complete the nationality field for Ana with one Spanish adjective.",
+    "accepted": [
+      "española"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "española",
+      "steps": [
+        "The country is Spain.",
+        "Use the feminine singular nationality española for Ana."
+      ]
+    },
+    "context": "Nombre: Ana. País: España. Nacionalidad: ___.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-writing-form-a",
+    "familyId": "es-writing-form",
+    "topicId": "writing",
+    "objectiveIds": [
+      "0530-W1",
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Complete the nationality field for Luis with one Spanish adjective.",
+    "accepted": [
+      "mexicano"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "mexicano",
+      "steps": [
+        "Use the nationality adjective, not the country name.",
+        "For Luis, the masculine singular form is mexicano."
+      ]
+    },
+    "context": "Nombre: Luis. País: México. Nacionalidad: ___.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-writing-form-b",
+    "familyId": "es-writing-form",
+    "topicId": "writing",
+    "objectiveIds": [
+      "0530-W1",
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Choose the connector that introduces the reason.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "porque",
+        "lang": "es"
+      },
+      {
+        "id": "o2",
+        "text": "pero",
+        "lang": "es"
+      },
+      {
+        "id": "o3",
+        "text": "aunque",
+        "lang": "es"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "porque",
+      "steps": [
+        "The rain gives the reason for not going.",
+        "Porque means because."
+      ]
+    },
+    "context": "No voy al parque ___ está lloviendo.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-writing-connector-a",
+    "familyId": "es-writing-connector",
+    "topicId": "writing",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Choose the connector that contrasts the two descriptions.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "pero",
+        "lang": "es"
+      },
+      {
+        "id": "o2",
+        "text": "porque",
+        "lang": "es"
+      },
+      {
+        "id": "o3",
+        "text": "entonces",
+        "lang": "es"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "pero",
+      "steps": [
+        "The second description contrasts with the first.",
+        "Pero means but."
+      ]
+    },
+    "context": "El viaje fue largo, ___ muy interesante.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-writing-connector-b",
+    "familyId": "es-writing-connector",
+    "topicId": "writing",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where does the bus finish today?",
+    "options": [{"id":"answer","text":"estación","lang":"es"},{"id":"distractor-1","text":"parque","lang":"es"},{"id":"distractor-2","text":"museo","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "estación",
+      "steps": [
+        "The destination is introduced by termina en.",
+        "The park is explicitly rejected; the answer is la estación."
+      ]
+    },
+    "context": "El autobús de la línea 6 sale del museo a las ocho. Hoy termina en la estación, no en el parque.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-transport-detail-a",
+    "familyId": "es-transport-detail",
+    "topicId": "transport",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "At what time should you arrive? Use HH:MM in the morning.",
+    "options": [{"id":"answer","text":"09:05","lang":"es"},{"id":"distractor-1","text":"09:15","lang":"es"},{"id":"distractor-2","text":"09:25","lang":"es"},{"id":"distractor-3","text":"08:55","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "09:05",
+      "steps": [
+        "A quarter past nine is 09:15.",
+        "Subtract ten minutes to get 09:05."
+      ]
+    },
+    "context": "El tranvía sale a las nueve y cuarto. Para subir sin prisa, llega diez minutos antes.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-transport-detail-b",
+    "familyId": "es-transport-detail",
+    "topicId": "transport",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why does the speaker prefer cycling?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It takes less time"
+      },
+      {
+        "id": "o2",
+        "text": "The bus is expensive"
+      },
+      {
+        "id": "o3",
+        "text": "Bicycles are forbidden in the centre"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It takes less time",
+      "steps": [
+        "The bus is described as cheap but slow.",
+        "The longer route explains the preference for cycling."
+      ]
+    },
+    "context": "Voy en bicicleta al centro. El autobús cuesta poco, pero tarda más porque da una vuelta muy larga.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-transport-reason-a",
+    "familyId": "es-transport-reason",
+    "topicId": "transport",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why was the ticket bought online?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To avoid waiting in a queue"
+      },
+      {
+        "id": "o2",
+        "text": "To get a lower price"
+      },
+      {
+        "id": "o3",
+        "text": "Because the station was closed"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To avoid waiting in a queue",
+      "steps": [
+        "Para introduces the purpose: avoiding a queue.",
+        "The price was the same, so a discount is not the reason."
+      ]
+    },
+    "context": "Compré el billete por internet para no hacer cola. El precio era igual que en la estación.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-transport-reason-b",
+    "familyId": "es-transport-reason",
+    "topicId": "transport",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What fruit was eaten?",
+    "options": [{"id":"answer","text":"fresas","lang":"es"},{"id":"distractor-1","text":"verduras","lang":"es"},{"id":"distractor-2","text":"helado","lang":"es"},{"id":"distractor-3","text":"arroz","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "fresas",
+      "steps": [
+        "The dessert sentence names strawberries.",
+        "The ice cream was unavailable, so it cannot be the answer."
+      ]
+    },
+    "context": "Hoy preparé arroz con verduras. De postre, comimos fresas y no quedaba helado.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-food-detail-a",
+    "familyId": "es-food-detail",
+    "topicId": "food",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which drink costs extra?",
+    "options": [{"id":"answer","text":"café","lang":"es"},{"id":"distractor-1","text":"agua","lang":"es"},{"id":"distractor-2","text":"té","lang":"es"},{"id":"distractor-3","text":"zumo","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "café",
+      "steps": [
+        "Se paga aparte means it is paid for separately.",
+        "This applies to el café, not to the water."
+      ]
+    },
+    "context": "El menú incluye ensalada y pollo. El agua está incluida, pero el café se paga aparte.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-food-detail-b",
+    "familyId": "es-food-detail",
+    "topicId": "food",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which listed dish meets both preferences?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Vegetable soup"
+      },
+      {
+        "id": "o2",
+        "text": "Cold salad"
+      },
+      {
+        "id": "o3",
+        "text": "Roast chicken"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Vegetable soup",
+      "steps": [
+        "The meal must contain neither meat nor fish and must be hot.",
+        "Vegetable soup fits both conditions; the salad fails the temperature preference."
+      ]
+    },
+    "context": "No como carne ni pescado. Prefiero una comida caliente y en el menú hay sopa de verduras, ensalada fría y pollo asado.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-food-choice-a",
+    "familyId": "es-food-choice",
+    "topicId": "food",
+    "objectiveIds": [
+      "0530-R3",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does Clara want today?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A mild dish to share"
+      },
+      {
+        "id": "o2",
+        "text": "The hottest dish available"
+      },
+      {
+        "id": "o3",
+        "text": "A meal that she will eat alone"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "A mild dish to share",
+      "steps": [
+        "The contrast word pero changes the choice for today.",
+        "She wants a mild dish because she will share it."
+      ]
+    },
+    "context": "A Clara le gustan los platos picantes, pero hoy busca algo suave porque va a compartirlo con su hermano pequeño.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-food-choice-b",
+    "familyId": "es-food-choice",
+    "topicId": "food",
+    "objectiveIds": [
+      "0530-R3",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day is the new appointment?",
+    "options": [{"id":"answer","text":"jueves","lang":"es"},{"id":"distractor-1","text":"martes","lang":"es"},{"id":"distractor-2","text":"miércoles","lang":"es"},{"id":"distractor-3","text":"viernes","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "jueves",
+      "steps": [
+        "The Tuesday appointment changes.",
+        "Nueva cita identifies Thursday as the new day."
+      ]
+    },
+    "context": "La consulta era el martes, pero la médica no estará. Mi nueva cita es el jueves a las cuatro.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-health-routine-appointment-a",
+    "familyId": "es-health-routine-appointment",
+    "topicId": "health-routine",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which document is still to be prepared?",
+    "options": [{"id":"answer","text":"lista","lang":"es"},{"id":"distractor-1","text":"tarjeta","lang":"es"},{"id":"distractor-2","text":"receta","lang":"es"},{"id":"distractor-3","text":"informe","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "lista",
+      "steps": [
+        "The card is already ready.",
+        "Todavía debo preparar identifies the list as the remaining task."
+      ]
+    },
+    "context": "Para la consulta necesito mi tarjeta y una lista de medicamentos. Ya tengo la tarjeta; todavía debo preparar la lista.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-health-routine-appointment-b",
+    "familyId": "es-health-routine-appointment",
+    "topicId": "health-routine",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the reflexive pronoun for the first-person singular.",
+    "accepted": [
+      "me"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "me",
+      "steps": [
+        "The subject is yo.",
+        "Its reflexive pronoun is me: me levanto."
+      ]
+    },
+    "context": "Cada mañana yo ___ levanto a las siete.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-health-routine-routine-a",
+    "familyId": "es-health-routine-routine",
+    "topicId": "health-routine",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the present-tense form that agrees with the plural body part.",
+    "accepted": [
+      "duelen"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "duelen",
+      "steps": [
+        "The grammatical subject is los pies, plural.",
+        "Use duelen; the indirect object le refers to Luis."
+      ]
+    },
+    "context": "A Luis le ___ los pies después de caminar. (doler)",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-health-routine-routine-b",
+    "familyId": "es-health-routine-routine",
+    "topicId": "health-routine",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "In which room are the keys?",
+    "options": [{"id":"answer","text":"cocina","lang":"es"},{"id":"distractor-1","text":"dormitorio","lang":"es"},{"id":"distractor-2","text":"salón","lang":"es"},{"id":"distractor-3","text":"garaje","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "cocina",
+      "steps": [
+        "The first sentence places the keys in the kitchen.",
+        "The bedroom is the location of a different object."
+      ]
+    },
+    "context": "Dejé las llaves en la cocina, encima de la mesa. La mochila está en mi dormitorio.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-home-location-a",
+    "familyId": "es-home-location",
+    "topicId": "home",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where are the bicycles kept?",
+    "options": [{"id":"answer","text":"garaje","lang":"es"},{"id":"distractor-1","text":"balcón","lang":"es"},{"id":"distractor-2","text":"jardín","lang":"es"},{"id":"distractor-3","text":"pasillo","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "garaje",
+      "steps": [
+        "The second sentence states where the bicycles are stored.",
+        "The balcony and missing garden are distractors."
+      ]
+    },
+    "context": "Nuestro piso tiene un balcón, pero no un jardín. Guardamos las bicicletas en el garaje del edificio.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-home-location-b",
+    "familyId": "es-home-location",
+    "topicId": "home",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What advantage does the speaker give for the new home?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It is close to the library"
+      },
+      {
+        "id": "o2",
+        "text": "It has more space"
+      },
+      {
+        "id": "o3",
+        "text": "It has a private library inside"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It is close to the library",
+      "steps": [
+        "The contrast introduces the benefit of location.",
+        "The passage says the old home, not the new one, was larger."
+      ]
+    },
+    "context": "La casa antigua era más grande. Sin embargo, en el piso nuevo puedo ir andando a la biblioteca en dos minutos.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-home-comparison-a",
+    "familyId": "es-home-comparison",
+    "topicId": "home",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does the speaker value most in this description?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The quiet surroundings"
+      },
+      {
+        "id": "o2",
+        "text": "The large amount of daylight"
+      },
+      {
+        "id": "o3",
+        "text": "The sound of traffic"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The quiet surroundings",
+      "steps": [
+        "Studying without hearing cars is the positive feature.",
+        "The lack of light is a drawback, not the stated benefit."
+      ]
+    },
+    "context": "Mi habitación da a una calle muy tranquila. Tiene poca luz, pero puedo estudiar sin oír coches.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-home-comparison-b",
+    "familyId": "es-home-comparison",
+    "topicId": "home",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where will they meet?",
+    "options": [{"id":"answer","text":"cine","lang":"es"},{"id":"distractor-1","text":"cafetería","lang":"es"},{"id":"distractor-2","text":"biblioteca","lang":"es"},{"id":"distractor-3","text":"estación","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "cine",
+      "steps": [
+        "The meeting point is outside the cinema.",
+        "The café is explicitly ruled out."
+      ]
+    },
+    "context": "Lucía termina a las cinco. Quedamos a las cinco y media delante del cine, no dentro de la cafetería.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-friendships-meeting-a",
+    "familyId": "es-friendships-meeting",
+    "topicId": "friendships",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day will the book be returned?",
+    "options": [{"id":"answer","text":"viernes","lang":"es"},{"id":"distractor-1","text":"jueves","lang":"es"},{"id":"distractor-2","text":"sábado","lang":"es"},{"id":"distractor-3","text":"domingo","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "viernes",
+      "steps": [
+        "The return is planned for Friday.",
+        "Thursday explains an unavailable day."
+      ]
+    },
+    "context": "Voy a devolverle el libro a Omar el viernes. El jueves estaré fuera de la ciudad.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-friendships-meeting-b",
+    "familyId": "es-friendships-meeting",
+    "topicId": "friendships",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What explains Sara’s silence?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "She was tired after not sleeping"
+      },
+      {
+        "id": "o2",
+        "text": "She had argued with the narrator"
+      },
+      {
+        "id": "o3",
+        "text": "She had lost her ticket"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "She was tired after not sleeping",
+      "steps": [
+        "The later explanation is lack of sleep.",
+        "The narrator’s first guess about anger is not confirmed."
+      ]
+    },
+    "context": "Sara no habló durante el viaje. Creí que estaba enfadada, pero luego me dijo que no había dormido nada.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-friendships-interpretation-a",
+    "familyId": "es-friendships-interpretation",
+    "topicId": "friendships",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which description is best supported?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Daniel was helpful"
+      },
+      {
+        "id": "o2",
+        "text": "Daniel refused to share"
+      },
+      {
+        "id": "o3",
+        "text": "Daniel caused the problem deliberately"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Daniel was helpful",
+      "steps": [
+        "Sharing notes is the specific helpful action.",
+        "The text does not say that he caused the problem."
+      ]
+    },
+    "context": "Olvidé mi cuaderno y Daniel compartió sus apuntes conmigo. No tuvo que hacerlo, pero quiso ayudarme.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-friendships-interpretation-b",
+    "familyId": "es-friendships-interpretation",
+    "topicId": "friendships",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day does the chess club meet?",
+    "options": [{"id":"answer","text":"martes","lang":"es"},{"id":"distractor-1","text":"jueves","lang":"es"},{"id":"distractor-2","text":"miércoles","lang":"es"},{"id":"distractor-3","text":"lunes","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "martes",
+      "steps": [
+        "The chess-club sentence names Tuesday.",
+        "Thursday belongs to the theatre activity."
+      ]
+    },
+    "context": "El club de ajedrez se reúne los martes. Los jueves hay teatro, pero no puedo asistir ese día.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-sport-leisure-schedule-a",
+    "familyId": "es-sport-leisure-schedule",
+    "topicId": "sport-leisure",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What must participants bring?",
+    "options": [{"id":"answer","text":"camiseta","lang":"es"},{"id":"distractor-1","text":"pinceles","lang":"es"},{"id":"distractor-2","text":"delantal","lang":"es"},{"id":"distractor-3","text":"cuaderno","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "camiseta",
+      "steps": [
+        "The brushes are provided or not required.",
+        "The required item is an old T-shirt."
+      ]
+    },
+    "context": "Para el taller de pintura no hace falta traer pinceles. Solo debes llevar una camiseta vieja.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-sport-leisure-schedule-b",
+    "familyId": "es-sport-leisure-schedule",
+    "topicId": "sport-leisure",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why does the speaker run?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To relax after studying"
+      },
+      {
+        "id": "o2",
+        "text": "To win competitions"
+      },
+      {
+        "id": "o3",
+        "text": "To earn prizes"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To relax after studying",
+      "steps": [
+        "The purpose is clearing the mind after study.",
+        "Races and prizes are explicitly rejected."
+      ]
+    },
+    "context": "Corro por el parque para despejarme después de estudiar. No me interesan las carreras ni ganar premios.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-sport-leisure-preference-a",
+    "familyId": "es-sport-leisure-preference",
+    "topicId": "sport-leisure",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why is the Saturday group suitable?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It accepts beginners and lends instruments"
+      },
+      {
+        "id": "o2",
+        "text": "It requires advanced skills"
+      },
+      {
+        "id": "o3",
+        "text": "It only accepts professional performers"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It accepts beginners and lends instruments",
+      "steps": [
+        "Starting from zero means being a beginner.",
+        "The group’s entry level and equipment policy meet that need."
+      ]
+    },
+    "context": "Busco un grupo para aprender guitarra desde cero. El grupo del sábado acepta principiantes y presta instrumentos.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-sport-leisure-preference-b",
+    "familyId": "es-sport-leisure-preference",
+    "topicId": "sport-leisure",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What proof of purchase is required?",
+    "options": [{"id":"answer","text":"recibo","lang":"es"},{"id":"distractor-1","text":"caja","lang":"es"},{"id":"distractor-2","text":"etiqueta","lang":"es"},{"id":"distractor-3","text":"tarjeta bancaria","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "recibo",
+      "steps": [
+        "The instruction explicitly asks for the receipt.",
+        "The box is not required."
+      ]
+    },
+    "context": "Para cambiar los zapatos, trae el recibo. La caja no es necesaria, pero no podemos aceptar un cambio sin prueba de compra.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-shopping-detail-a",
+    "familyId": "es-shopping-detail",
+    "topicId": "shopping",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day does the offer end?",
+    "options": [{"id":"answer","text":"sábado","lang":"es"},{"id":"distractor-1","text":"viernes","lang":"es"},{"id":"distractor-2","text":"domingo","lang":"es"},{"id":"distractor-3","text":"lunes","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "sábado",
+      "steps": [
+        "The offer ends on Saturday.",
+        "The shop opening on Sunday does not extend the discount."
+      ]
+    },
+    "context": "La oferta termina el sábado. El domingo la tienda abre, pero los precios vuelven a ser normales.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-shopping-detail-b",
+    "familyId": "es-shopping-detail",
+    "topicId": "shopping",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two items required for this return.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Receipt"
+      },
+      {
+        "id": "o2",
+        "text": "Original label"
+      },
+      {
+        "id": "o3",
+        "text": "Shopping bag"
+      },
+      {
+        "id": "o4",
+        "text": "A photograph of the shop"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Receipt; Original label",
+      "steps": [
+        "The passage requires both the receipt and the original label.",
+        "It explicitly says the bag is unnecessary."
+      ]
+    },
+    "context": "Puedes devolver el abrigo dentro de siete días. Necesitas el recibo y la etiqueta original. No hace falta traer la bolsa.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-shopping-conditions-a",
+    "familyId": "es-shopping-conditions",
+    "topicId": "shopping",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two things required for collection.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Identity document"
+      },
+      {
+        "id": "o2",
+        "text": "Booking code"
+      },
+      {
+        "id": "o3",
+        "text": "Printed email"
+      },
+      {
+        "id": "o4",
+        "text": "A cash payment"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Identity document; Booking code",
+      "steps": [
+        "The two required items follow presenta.",
+        "Printing the email is explicitly unnecessary; no payment condition is given."
+      ]
+    },
+    "context": "Para recoger el pedido, presenta tu documento de identidad y el código de reserva. No necesitas imprimir el correo.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-shopping-conditions-b",
+    "familyId": "es-shopping-conditions",
+    "topicId": "shopping",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What material goes in the blue box?",
+    "options": [{"id":"answer","text":"papel","lang":"es"},{"id":"distractor-1","text":"envases","lang":"es"},{"id":"distractor-2","text":"vidrio","lang":"es"},{"id":"distractor-3","text":"pilas","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "papel",
+      "steps": [
+        "The blue box is assigned to used paper.",
+        "Packaging belongs to the other box."
+      ]
+    },
+    "context": "En clase juntamos el papel usado en una caja azul. Los envases van en otra caja amarilla.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-environment-action-a",
+    "familyId": "es-environment-action",
+    "topicId": "environment",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What must each participant bring?",
+    "options": [{"id":"answer","text":"guantes","lang":"es"},{"id":"distractor-1","text":"bolsas","lang":"es"},{"id":"distractor-2","text":"botas","lang":"es"},{"id":"distractor-3","text":"cubos","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "guantes",
+      "steps": [
+        "Participants must bring gloves.",
+        "The council supplies the bags."
+      ]
+    },
+    "context": "La limpieza del río será el domingo. Cada participante debe traer guantes; las bolsas las dará el ayuntamiento.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-environment-action-b",
+    "familyId": "es-environment-action",
+    "topicId": "environment",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What is the purpose of the new habit?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To reduce electricity use"
+      },
+      {
+        "id": "o2",
+        "text": "To replace every lamp"
+      },
+      {
+        "id": "o3",
+        "text": "To make the room brighter"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To reduce electricity use",
+      "steps": [
+        "The purpose is stated after para.",
+        "Buying new lamps is explicitly denied."
+      ]
+    },
+    "context": "Apagamos las luces al salir del aula para usar menos electricidad. No hemos comprado nuevas lámparas.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-environment-intent-a",
+    "familyId": "es-environment-intent",
+    "topicId": "environment",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What has already been done?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The planting locations have been selected"
+      },
+      {
+        "id": "o2",
+        "text": "All trees have been planted"
+      },
+      {
+        "id": "o3",
+        "text": "The project has been cancelled"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The planting locations have been selected",
+      "steps": [
+        "Por ahora separates completed planning from the future action.",
+        "The planting is still planned for next month."
+      ]
+    },
+    "context": "El colegio quiere plantar árboles el mes próximo. Por ahora, los alumnos solo han elegido los lugares.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-environment-intent-b",
+    "familyId": "es-environment-intent",
+    "topicId": "environment",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day is rain expected?",
+    "options": [{"id":"answer","text":"miércoles","lang":"es"},{"id":"distractor-1","text":"martes","lang":"es"},{"id":"distractor-2","text":"jueves","lang":"es"},{"id":"distractor-3","text":"viernes","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "miércoles",
+      "steps": [
+        "Rain is linked to Wednesday.",
+        "The other days describe sunshine and lower temperature."
+      ]
+    },
+    "context": "El martes hará sol. El miércoles se espera lluvia y el jueves bajará la temperatura.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-weather-forecast-a",
+    "familyId": "es-weather-forecast",
+    "topicId": "weather",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What reduced visibility in the morning?",
+    "options": [{"id":"answer","text":"niebla","lang":"es"},{"id":"distractor-1","text":"lluvia","lang":"es"},{"id":"distractor-2","text":"nieve","lang":"es"},{"id":"distractor-3","text":"viento","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "niebla",
+      "steps": [
+        "The morning condition is fog.",
+        "Sunshine belongs to the later part of the day."
+      ]
+    },
+    "context": "Esta mañana había niebla en el valle. Al mediodía salió el sol y ya se veía la montaña.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-weather-forecast-b",
+    "familyId": "es-weather-forecast",
+    "topicId": "weather",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What changed because of the wind?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The meal moved indoors"
+      },
+      {
+        "id": "o2",
+        "text": "The meal was cancelled"
+      },
+      {
+        "id": "o3",
+        "text": "The family ate in the garden"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The meal moved indoors",
+      "steps": [
+        "The table moved to the kitchen.",
+        "The text changes the location, not the existence of the meal."
+      ]
+    },
+    "context": "Pensábamos comer en el jardín. Como hacía mucho viento, pusimos la mesa en la cocina.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-weather-change-a",
+    "familyId": "es-weather-change",
+    "topicId": "weather",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What happened on the excursion?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It stayed dry despite the forecast"
+      },
+      {
+        "id": "o2",
+        "text": "It rained throughout"
+      },
+      {
+        "id": "o3",
+        "text": "The trip was cancelled before departure"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It stayed dry despite the forecast",
+      "steps": [
+        "The forecast predicted rain.",
+        "No rain actually fell during the trip."
+      ]
+    },
+    "context": "El pronóstico decía que llovería, pero no cayó ninguna gota durante nuestra excursión.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-weather-change-b",
+    "familyId": "es-weather-change",
+    "topicId": "weather",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where are the photos saved?",
+    "options": [{"id":"answer","text":"carpeta","lang":"es"},{"id":"distractor-1","text":"correo","lang":"es"},{"id":"distractor-2","text":"galería en línea","lang":"es"},{"id":"distractor-3","text":"mensaje de texto","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "carpeta",
+      "steps": [
+        "The photos are stored in a folder.",
+        "Sending them to Marta is a future action."
+      ]
+    },
+    "context": "Guardé las fotos en una carpeta del ordenador. Las enviaré a Marta esta noche; todavía no las ha recibido.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-technology-detail-a",
+    "familyId": "es-technology-detail",
+    "topicId": "technology",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which method will deliver the link?",
+    "options": [{"id":"answer","text":"correo","lang":"es"},{"id":"distractor-1","text":"mensaje de texto","lang":"es"},{"id":"distractor-2","text":"llamada","lang":"es"},{"id":"distractor-3","text":"carta","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "correo",
+      "steps": [
+        "The teacher will send it by email.",
+        "The text explicitly rejects a text message."
+      ]
+    },
+    "context": "Para entrar en la reunión necesitas un enlace. La profesora lo enviará por correo, no por mensaje de texto.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-technology-detail-b",
+    "familyId": "es-technology-detail",
+    "topicId": "technology",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why did the speaker choose the article?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To avoid disturbing other passengers"
+      },
+      {
+        "id": "o2",
+        "text": "Because the phone had no screen"
+      },
+      {
+        "id": "o3",
+        "text": "Because the article was shorter"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To avoid disturbing other passengers",
+      "steps": [
+        "Without headphones, the video could disturb others.",
+        "No comparison of length is given."
+      ]
+    },
+    "context": "Quería ver el vídeo en el autobús, pero no tenía auriculares. Decidí leer el artículo para no molestar a los demás.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-technology-reason-a",
+    "familyId": "es-technology-reason",
+    "topicId": "technology",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What helped the battery last longer?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Closing unused applications"
+      },
+      {
+        "id": "o2",
+        "text": "Buying a new phone"
+      },
+      {
+        "id": "o3",
+        "text": "Increasing the screen brightness"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Closing unused applications",
+      "steps": [
+        "The stated change was closing unused applications.",
+        "The passage does not mention a new device."
+      ]
+    },
+    "context": "La batería del móvil se agotaba muy rápido. Cerré las aplicaciones que no usaba y duró más tiempo.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-technology-reason-b",
+    "familyId": "es-technology-reason",
+    "topicId": "technology",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where will the music class take place?",
+    "options": [{"id":"answer","text":"biblioteca","lang":"es"},{"id":"distractor-1","text":"aula dos","lang":"es"},{"id":"distractor-2","text":"auditorio","lang":"es"},{"id":"distractor-3","text":"gimnasio","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "biblioteca",
+      "steps": [
+        "The class moves to the library.",
+        "Classroom two is the previous location."
+      ]
+    },
+    "context": "La clase de música cambia del aula dos a la biblioteca. La profesora necesita el piano que está allí.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-education-details-a",
+    "familyId": "es-education-details",
+    "topicId": "education",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day is the history exam?",
+    "options": [{"id":"answer","text":"viernes","lang":"es"},{"id":"distractor-1","text":"jueves","lang":"es"},{"id":"distractor-2","text":"lunes","lang":"es"},{"id":"distractor-3","text":"miércoles","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "viernes",
+      "steps": [
+        "The exam is on Friday.",
+        "Thursday is for questions and preparation."
+      ]
+    },
+    "context": "El examen de historia será el viernes. El jueves tendremos una sesión para resolver dudas.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-education-details-b",
+    "familyId": "es-education-details",
+    "topicId": "education",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What motivates the subject choice?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Learning to create websites"
+      },
+      {
+        "id": "o2",
+        "text": "Learning to make phone calls"
+      },
+      {
+        "id": "o3",
+        "text": "Avoiding all computer use"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Learning to create websites",
+      "steps": [
+        "The stated goal is building websites.",
+        "Everyday phone use is contrasted with learning to program."
+      ]
+    },
+    "context": "Elegí informática porque quiero aprender a crear páginas web. Ya uso el móvil todos los días, pero eso no me enseña a programar.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-education-motivation-a",
+    "familyId": "es-education-motivation",
+    "topicId": "education",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why has the opinion changed?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Personal letters make the past easier to understand"
+      },
+      {
+        "id": "o2",
+        "text": "The lessons no longer discuss the past"
+      },
+      {
+        "id": "o3",
+        "text": "All homework has been removed"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Personal letters make the past easier to understand",
+      "steps": [
+        "The letters help the student understand people’s lives.",
+        "The passage does not say that homework changed."
+      ]
+    },
+    "context": "Antes no me gustaba la historia. Ahora la profesora usa cartas de personas de la época y entiendo mejor sus vidas.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-education-motivation-b",
+    "familyId": "es-education-motivation",
+    "topicId": "education",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What is prepared in the morning?",
+    "options": [{"id":"answer","text":"pan","lang":"es"},{"id":"distractor-1","text":"pasteles","lang":"es"},{"id":"distractor-2","text":"bocadillos","lang":"es"},{"id":"distractor-3","text":"café","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "pan",
+      "steps": [
+        "The first task is preparing bread.",
+        "Serving customers happens later."
+      ]
+    },
+    "context": "Trabajo en una panadería. Por la mañana preparo pan y por la tarde atiendo a los clientes.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-work-task-a",
+    "familyId": "es-work-task",
+    "topicId": "work",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where did the writer help?",
+    "options": [{"id":"answer","text":"recepción","lang":"es"},{"id":"distractor-1","text":"salas","lang":"es"},{"id":"distractor-2","text":"cafetería","lang":"es"},{"id":"distractor-3","text":"entrada","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "recepción",
+      "steps": [
+        "The writer helped at reception.",
+        "Cleaning the rooms is explicitly excluded."
+      ]
+    },
+    "context": "En las prácticas del museo, ordené folletos y ayudé en la recepción. No tuve que limpiar las salas.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-work-task-b",
+    "familyId": "es-work-task",
+    "topicId": "work",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two stated requirements.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Speak English"
+      },
+      {
+        "id": "o2",
+        "text": "Start at eight"
+      },
+      {
+        "id": "o3",
+        "text": "Have previous work experience"
+      },
+      {
+        "id": "o4",
+        "text": "Work every Sunday"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Speak English; Start at eight",
+      "steps": [
+        "English and the early start are required.",
+        "Previous experience is explicitly unnecessary."
+      ]
+    },
+    "context": "Buscamos ayudante para los sábados. Debe hablar inglés y poder empezar a las ocho. No se necesita experiencia.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-work-requirements-a",
+    "familyId": "es-work-requirements",
+    "topicId": "work",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two stated requirements.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Use a computer"
+      },
+      {
+        "id": "o2",
+        "text": "Be available on Fridays"
+      },
+      {
+        "id": "o3",
+        "text": "Bring a personal printer"
+      },
+      {
+        "id": "o4",
+        "text": "Already have the library training"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Use a computer; Be available on Fridays",
+      "steps": [
+        "Computer use and Friday availability are specified.",
+        "The library will provide training."
+      ]
+    },
+    "context": "La biblioteca necesita voluntarios que sepan usar un ordenador y estén libres los viernes. La formación se dará allí.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-work-requirements-b",
+    "familyId": "es-work-requirements",
+    "topicId": "work",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which profession does the speaker want?",
+    "options": [{"id":"answer","text":"veterinaria","lang":"es"},{"id":"distractor-1","text":"granjera","lang":"es"},{"id":"distractor-2","text":"profesora","lang":"es"},{"id":"distractor-3","text":"enfermera","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "veterinaria",
+      "steps": [
+        "The ambition follows me gustaría ser.",
+        "Working on a farm is a planned experience, not the named profession."
+      ]
+    },
+    "context": "Me gustaría ser veterinaria porque me interesan los animales. Este verano ayudaré en una granja.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-career-plans-goal-a",
+    "familyId": "es-career-plans-goal",
+    "topicId": "career-plans",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which profession does the speaker want?",
+    "options": [{"id":"answer","text":"cocinero","lang":"es"},{"id":"distractor-1","text":"camarero","lang":"es"},{"id":"distractor-2","text":"panadero","lang":"es"},{"id":"distractor-3","text":"repartidor","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "cocinero",
+      "steps": [
+        "The speaker names the desired job directly.",
+        "The course is preparation for that job."
+      ]
+    },
+    "context": "Quiero trabajar como cocinero. Primero haré un curso y después buscaré un puesto en un restaurante.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-career-plans-goal-b",
+    "familyId": "es-career-plans-goal",
+    "topicId": "career-plans",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why will the writer prepare drawings?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To support a course application"
+      },
+      {
+        "id": "o2",
+        "text": "To avoid applying for a course"
+      },
+      {
+        "id": "o3",
+        "text": "To prove that the course is finished"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To support a course application",
+      "steps": [
+        "The drawings will accompany the application.",
+        "The course has not yet been taken."
+      ]
+    },
+    "context": "Me interesa el diseño. Voy a preparar una colección de dibujos para presentarla cuando solicite el curso.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-career-plans-step-a",
+    "familyId": "es-career-plans-step",
+    "topicId": "career-plans",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does the writer plan to do first?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Learn about different jobs"
+      },
+      {
+        "id": "o2",
+        "text": "Accept a job already offered"
+      },
+      {
+        "id": "o3",
+        "text": "Stop considering alternatives"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Learn about different jobs",
+      "steps": [
+        "The writer is undecided and will gather information.",
+        "There is no stated job offer."
+      ]
+    },
+    "context": "Todavía no sé qué profesión elegir. Hablaré con personas de varios trabajos antes de decidir.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-career-plans-step-b",
+    "familyId": "es-career-plans-step",
+    "topicId": "career-plans",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What should each family bring?",
+    "options": [{"id":"answer","text":"plato","lang":"es"},{"id":"distractor-1","text":"mesa","lang":"es"},{"id":"distractor-2","text":"silla","lang":"es"},{"id":"distractor-3","text":"bebida","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "plato",
+      "steps": [
+        "Families are asked to bring a dish.",
+        "The association provides the tables."
+      ]
+    },
+    "context": "La fiesta del barrio será en la plaza. Cada familia debe traer un plato para compartir; la asociación pondrá las mesas.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-festivals-customs-details-a",
+    "familyId": "es-festivals-customs-details",
+    "topicId": "festivals-customs",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which event takes place first?",
+    "options": [{"id":"answer","text":"concierto","lang":"es"},{"id":"distractor-1","text":"cena","lang":"es"},{"id":"distractor-2","text":"juegos","lang":"es"},{"id":"distractor-3","text":"desfile","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "concierto",
+      "steps": [
+        "Primero marks the concert as the first event.",
+        "The dinner comes afterwards."
+      ]
+    },
+    "context": "Primero habrá un concierto y después una cena. Los juegos para niños se harán al final de la tarde.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-festivals-customs-details-b",
+    "familyId": "es-festivals-customs-details",
+    "topicId": "festivals-customs",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why did the location change this year?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The living room was being painted"
+      },
+      {
+        "id": "o2",
+        "text": "The family had moved to another country"
+      },
+      {
+        "id": "o3",
+        "text": "The park was the usual location"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The living room was being painted",
+      "steps": [
+        "The painting work explains the change.",
+        "The usual location is home, not the park."
+      ]
+    },
+    "context": "Siempre celebramos el cumpleaños en casa. Este año fuimos al parque porque estaban pintando el salón.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-festivals-customs-change-a",
+    "familyId": "es-festivals-customs-change",
+    "topicId": "festivals-customs",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What is valued about the new custom?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Spending time making decorations together"
+      },
+      {
+        "id": "o2",
+        "text": "Buying more decorations"
+      },
+      {
+        "id": "o3",
+        "text": "Finishing as quickly as possible"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Spending time making decorations together",
+      "steps": [
+        "The shared family afternoon is the stated benefit.",
+        "The passage does not make speed the goal."
+      ]
+    },
+    "context": "Antes comprábamos todos los adornos. Ahora los hacemos juntos y lo que más nos gusta es pasar esa tarde en familia.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-festivals-customs-change-b",
+    "familyId": "es-festivals-customs-change",
+    "topicId": "festivals-customs",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Where were new words recorded?",
+    "options": [{"id":"answer","text":"libreta","lang":"es"},{"id":"distractor-1","text":"libro de texto","lang":"es"},{"id":"distractor-2","text":"teléfono","lang":"es"},{"id":"distractor-3","text":"pizarra","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "libreta",
+      "steps": [
+        "The new words were written in a notebook.",
+        "The evening sentence describes later review."
+      ]
+    },
+    "context": "En el intercambio, anoté palabras nuevas en una libreta. Por la noche las repasaba con mi familia anfitriona.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-languages-exchange-details-a",
+    "familyId": "es-languages-exchange-details",
+    "topicId": "languages-exchange",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day did the visitor see the school?",
+    "options": [{"id":"answer","text":"martes","lang":"es"},{"id":"distractor-1","text":"lunes","lang":"es"},{"id":"distractor-2","text":"miércoles","lang":"es"},{"id":"distractor-3","text":"jueves","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "martes",
+      "steps": [
+        "The school visit is assigned to Tuesday.",
+        "The house and market visits belong to other days."
+      ]
+    },
+    "context": "La familia me mostró la casa el lunes. El martes conocí el instituto y el miércoles fui al mercado.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-languages-exchange-details-b",
+    "familyId": "es-languages-exchange-details",
+    "topicId": "languages-exchange",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What shows progress?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Ordering food independently"
+      },
+      {
+        "id": "o2",
+        "text": "Translating every sentence forever"
+      },
+      {
+        "id": "o3",
+        "text": "Avoiding all conversation"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Ordering food independently",
+      "steps": [
+        "The later ability is ordering without help.",
+        "The text contrasts that with the initial need to translate."
+      ]
+    },
+    "context": "Al principio necesitaba traducir cada frase. Al final podía pedir la comida sin ayuda.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-languages-exchange-progress-a",
+    "familyId": "es-languages-exchange-progress",
+    "topicId": "languages-exchange",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What was requested?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Slower speech"
+      },
+      {
+        "id": "o2",
+        "text": "A written translation of every word"
+      },
+      {
+        "id": "o3",
+        "text": "A different language course"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Slower speech",
+      "steps": [
+        "The problem is speaking speed.",
+        "The request is to reduce that speed, not translate everything."
+      ]
+    },
+    "context": "Entendía las palabras, pero la familia hablaba muy deprisa. Les pedí que redujeran la velocidad.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-languages-exchange-progress-b",
+    "familyId": "es-languages-exchange-progress",
+    "topicId": "languages-exchange",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "On which day will they arrive?",
+    "options": [{"id":"answer","text":"domingo","lang":"es"},{"id":"distractor-1","text":"sábado","lang":"es"},{"id":"distractor-2","text":"viernes","lang":"es"},{"id":"distractor-3","text":"lunes","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "domingo",
+      "steps": [
+        "The new arrival day replaces Saturday.",
+        "The hotel booking remains available."
+      ]
+    },
+    "context": "Llegaremos el domingo en lugar del sábado. El hotel ha confirmado que conservará nuestra habitación.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-travel-booking-a",
+    "familyId": "es-travel-booking",
+    "topicId": "travel",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which transport will replace the train?",
+    "options": [{"id":"answer","text":"autobús","lang":"es"},{"id":"distractor-1","text":"tren","lang":"es"},{"id":"distractor-2","text":"avión","lang":"es"},{"id":"distractor-3","text":"taxi","lang":"es"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "autobús",
+      "steps": [
+        "The replacement service is a bus.",
+        "It leaves from the same station without an extra charge."
+      ]
+    },
+    "context": "El tren no circula mañana. La compañía ofrece un autobús desde la misma estación sin coste adicional.",
+    "contextLang": "es",
+    "answerLang": "es",
+    "id": "es-travel-booking-b",
+    "familyId": "es-travel-booking",
+    "topicId": "travel",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What is the new plan for the museum?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Visit it on Monday"
+      },
+      {
+        "id": "o2",
+        "text": "Visit it that same morning"
+      },
+      {
+        "id": "o3",
+        "text": "Never visit it at all"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Visit it on Monday",
+      "steps": [
+        "The museum visit is postponed to Monday.",
+        "The garden fills the morning slot instead."
+      ]
+    },
+    "context": "El museo cerrará antes de lo previsto. Visitaremos el jardín por la mañana y dejaremos el museo para el lunes.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-travel-consequence-a",
+    "familyId": "es-travel-consequence",
+    "topicId": "travel",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why was a room with a kitchen chosen?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "To prepare breakfast without going out early"
+      },
+      {
+        "id": "o2",
+        "text": "To eat every meal in a restaurant"
+      },
+      {
+        "id": "o3",
+        "text": "To avoid booking accommodation"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "To prepare breakfast without going out early",
+      "steps": [
+        "The kitchen makes breakfast preparation possible.",
+        "The stated benefit is avoiding an early café search."
+      ]
+    },
+    "context": "Reservamos una habitación con cocina para preparar el desayuno. Así no tendremos que buscar una cafetería temprano.",
+    "contextLang": "es",
+    "answerLang": "en",
+    "id": "es-travel-consequence-b",
+    "familyId": "es-travel-consequence",
+    "topicId": "travel",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "es-original"
+  }
+]

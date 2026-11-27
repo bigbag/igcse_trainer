@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 278" role="img" aria-labelledby="title desc">
+  <title id="title">Male reproductive organs</title><desc id="desc">A side-view reproductive anatomy diagram. A points inside the oval in the lower pouch. B points to the pouch. C follows a tube from the oval up around the bladder. D points to a gland below the bladder. E points to a canal from the bladder through the external organ F.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M153 38 Q169 24 192 34 Q225 44 218 77 Q214 96 188 104 Q161 100 153 84 Q144 65 153 38Z" stroke-dasharray="5 4"/>
+    <ellipse cx="187" cy="121" rx="23" ry="16" fill="currentColor" fill-opacity=".16"/>
+    <path d="M178 137 Q173 159 214 166 L304 168 Q326 171 326 184 Q326 200 304 203 L230 201 Q197 196 181 181 Q168 168 169 148"/>
+    <path d="M188 103 L187 129 Q183 158 215 182 L324 185" stroke-width="3"/>
+    <path d="M168 178 Q123 184 119 217 Q116 250 149 255 Q185 258 192 227 Q195 210 184 194"/>
+    <ellipse cx="156" cy="225" rx="17" ry="21"/>
+    <path d="M145 208 C122 195 112 122 116 66 C121 29 144 20 176 23 Q240 20 239 74 Q234 97 204 114"/>
+    <path d="M77 232 L146 226 M84 258 L121 244 M78 88 L115 88 M248 125 H207 M273 225 L264 185 M346 155 L312 171" stroke-width="1.5"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="17" text-anchor="middle">
+    <text x="65" y="237">A</text><text x="72" y="263">B</text><text x="67" y="93">C</text><text x="260" y="130">D</text><text x="278" y="241">E</text><text x="355" y="153">F</text><text x="188" y="65" font-size="13">Bladder</text>
+  </g>
+</svg>

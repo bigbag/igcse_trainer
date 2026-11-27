@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 686 272" role="img" aria-labelledby="title">
+<title id="title">Rooted tree model: outgroup O, then a clade containing A, B and C, with B and C as sister lineages</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 137H121M121 54V193M121 54H566M121 193H236M236 112V218M236 112H566M236 218H379M379 168V244M379 168H566M379 244H566" fill="none" stroke="#344f65" stroke-width="3"/>
+<ellipse cx="121" cy="137" rx="5" ry="5" fill="#94ab9d" stroke="#17283b"/>
+<ellipse cx="236" cy="193" rx="5" ry="5" fill="#94ab9d" stroke="#17283b"/>
+<ellipse cx="379" cy="218" rx="5" ry="5" fill="#94ab9d" stroke="#17283b"/>
+<text x="43" y="125" >Root</text>
+<text x="585" y="59" >O (outgroup)</text>
+<text x="590" y="117" >Plant A</text>
+<text x="590" y="173" >Plant B</text>
+<text x="590" y="249" >Plant C</text>
+<text x="393" y="217" font-size="13">Most recent B–C node</text>
+<text x="324" y="262" font-size="13">Branch lengths are not time-scaled.</text>
+</g>
+</svg>

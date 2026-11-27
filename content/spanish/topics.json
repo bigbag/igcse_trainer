@@ -1,0 +1,256 @@
+[
+  {"id":"noun-phrases","title":"Grammar: noun phrases and agreement","objectiveIds":["0530-g-nouns","0530-g-articles","0530-g-adjectives","0530-W4"],"levelIds":["standard"],"lessonSource":"lessons/noun-phrases.md","assessment":"direct"},
+  {"id":"pronouns-and-questions","title":"Grammar: pronouns, questions and indefinite words","objectiveIds":["0530-g-pronouns","0530-g-indefinites","0530-g-interrogatives","0530-W4"],"levelIds":["standard"],"lessonSource":"lessons/pronouns-and-questions.md","assessment":"direct"},
+  {"id":"comparison-and-quantity","title":"Grammar: description, comparison and quantity","objectiveIds":["0530-g-adverbs","0530-g-comparison","0530-g-quantities","0530-W4"],"levelIds":["standard"],"lessonSource":"lessons/comparison-and-quantity.md","assessment":"direct"},
+  {"id":"verb-foundations","title":"Grammar: verb forms, negation and common patterns","objectiveIds":["0530-g-verb-forms","0530-g-negatives","0530-g-verb-patterns","0530-W4"],"levelIds":["standard"],"lessonSource":"lessons/verb-foundations.md","assessment":"direct"},
+  {"id":"tense-and-voice","title":"Grammar: time, aspect and passive forms","objectiveIds":["0530-g-nonpast","0530-g-past","0530-g-passive","0530-W4"],"levelIds":["standard"],"lessonSource":"lessons/tense-and-voice.md","assessment":"direct"},
+  {"id":"mood-and-connections","title":"Grammar: requests, subordination and prepositions","objectiveIds":["0530-g-commands","0530-g-subjunctive","0530-g-prepositions","0530-g-conjunctions","0530-W4"],"levelIds":["standard"],"lessonSource":"lessons/mood-and-connections.md","assessment":"direct"},
+  {"id":"everyday-activities","title":"Area A · Time, meals, health and transport","objectiveIds":["0530-topic-a"],"levelIds":["standard"],"lessonSource":"lessons/everyday-activities.md","assessment":"direct"},
+  {"id":"personal-social-life","title":"Area B · Family, home, clothing and leisure","objectiveIds":["0530-topic-b"],"levelIds":["standard"],"lessonSource":"lessons/personal-social-life.md","assessment":"direct"},
+  {"id":"world-around-us","title":"Area C · Places, environment, technology and services","objectiveIds":["0530-topic-c","0530-vocabulary-inference"],"levelIds":["standard"],"lessonSource":"lessons/world-around-us.md","assessment":"direct"},
+  {"id":"education-and-work","title":"Area D · Education, training and employment","objectiveIds":["0530-topic-d"],"levelIds":["standard"],"lessonSource":"lessons/education-and-work.md","assessment":"direct"},
+  {"id":"international-world","title":"Area E · Languages, countries and cultures","objectiveIds":["0530-topic-e"],"levelIds":["standard"],"lessonSource":"lessons/international-world.md","assessment":"direct"},
+  {"id":"paper-2-signs-and-pictures","title":"Paper 2 · Statements, pictures and notices","objectiveIds":["0530-p2-pictures","0530-p2-signs","0530-R1","0530-R4"],"levelIds":["standard"],"lessonSource":"lessons/paper-2-signs-and-pictures.md","assessment":"direct"},
+  {"id":"paper-2-factual-texts","title":"Paper 2 · Factual texts and short answers","objectiveIds":["0530-p2-facts","0530-p2-messages","0530-R2","0530-R4"],"levelIds":["standard"],"lessonSource":"lessons/paper-2-factual-texts.md","assessment":"direct","selfChecks":[{"source":"lessons/reading-message-model.md","objectiveIds":["0530-p2-messages"],"levelIds":["standard"]}]},
+  {"id":"paper-2-listings-and-articles","title":"Paper 2 · Matching, articles and authentic reading","objectiveIds":["0530-p2-match","0530-p2-article","0530-R2","0530-R3","0530-R4"],"levelIds":["standard"],"lessonSource":"lessons/paper-2-listings-and-articles.md","assessment":"direct","selfChecks":[{"source":"lessons/article-reading-model.md","objectiveIds":["0530-p2-article"],"levelIds":["standard"]}]},
+  {"id":"paper-1-listening","title":"Paper 1 · Partner read-aloud practice","objectiveIds":["0530-L1","0530-L2","0530-L3","0530-L4","0530-p1-short","0530-p1-factual","0530-p1-match","0530-p1-dialogue","0530-p1-long","0530-p1-multi"],"levelIds":["standard"],"lessonSource":"lessons/paper-1-listening.md","assessment":"support-only","selfChecks":[{"source":"lessons/listening-learner-set-a.md","objectiveIds":["0530-L1","0530-L2","0530-L3","0530-L4","0530-p1-short","0530-p1-factual","0530-p1-match","0530-p1-dialogue","0530-p1-long","0530-p1-multi"],"levelIds":["standard"]},{"source":"lessons/listening-learner-set-b.md","objectiveIds":["0530-L1","0530-L2","0530-L3","0530-L4","0530-p1-short","0530-p1-factual","0530-p1-match","0530-p1-dialogue","0530-p1-long","0530-p1-multi"],"levelIds":["standard"]}]},
+  {"id":"listening-partner-scripts","title":"Partner only · Read-aloud scripts","objectiveIds":["0530-L1","0530-L2","0530-L3","0530-L4","0530-p1-short","0530-p1-factual","0530-p1-match","0530-p1-dialogue","0530-p1-long","0530-p1-multi"],"levelIds":["standard"],"lessonSource":"lessons/listening-partner-scripts.md","assessment":"support-only"},
+  {
+    "id": "grammar",
+    "title": "Grammar: meaning, tense and agreement",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/grammar.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "reading",
+    "title": "Reading: details, purpose and notices",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4",
+      "0530-R3",
+      "0530-R2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/reading.md",
+    "assessment": "direct"
+  },
+  {"id":"writing","title":"Paper 4 · Forms, directed and extended writing","objectiveIds":["0530-W1","0530-W4","0530-W2","0530-W3","0530-p4-form","0530-p4-directed","0530-p4-extended"],"levelIds":["standard"],"lessonSource":"lessons/writing.md","assessment":"direct","selfChecks":[{"source":"lessons/writing-form-self-check.md","objectiveIds":["0530-p4-form"],"levelIds":["standard"]},{"source":"lessons/writing-directed-self-check.md","objectiveIds":["0530-W2","0530-p4-directed"],"levelIds":["standard"]},{"source":"lessons/writing-extended-self-check.md","objectiveIds":["0530-W3","0530-p4-extended"],"levelIds":["standard"]}]},
+  {"id":"speaking","title":"Paper 3 · Role play and topic conversations","objectiveIds":["0530-S1","0530-S2","0530-S3","0530-S4","0530-S5","0530-p3-role-play","0530-p3-conversation"],"levelIds":["standard"],"lessonSource":"lessons/speaking.md","assessment":"support-only","selfChecks":[{"source":"lessons/speaking-situations-a.md","objectiveIds":["0530-S1","0530-S2","0530-S3","0530-S4","0530-S5","0530-p3-role-play","0530-p3-conversation"],"levelIds":["standard"]},{"source":"lessons/speaking-situations-b.md","objectiveIds":["0530-S1","0530-S2","0530-S3","0530-S4","0530-S5","0530-p3-role-play","0530-p3-conversation"],"levelIds":["standard"]}]},
+  {
+    "id": "transport",
+    "title": "Transport",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/transport.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "food",
+    "title": "Food and meals",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/food.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "health-routine",
+    "title": "Health and daily routine",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-W4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/health-routine.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "home",
+    "title": "Home and neighbourhood",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/home.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "friendships",
+    "title": "Friends and relationships",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/friendships.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "sport-leisure",
+    "title": "Sport and leisure",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/sport-leisure.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "shopping",
+    "title": "Shopping and services",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/shopping.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "environment",
+    "title": "Environment",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/environment.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "weather",
+    "title": "Weather and climate",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/weather.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "technology",
+    "title": "Technology and communication",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/technology.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "education",
+    "title": "Education",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/education.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "work",
+    "title": "Work and experience",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/work.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "career-plans",
+    "title": "Career plans",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/career-plans.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "festivals-customs",
+    "title": "Festivals and customs",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/festivals-customs.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "languages-exchange",
+    "title": "Languages and exchange visits",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/languages-exchange.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "travel",
+    "title": "Travel and arrangements",
+    "objectiveIds": [
+      "0530-R4",
+      "0530-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/travel.md",
+    "assessment": "direct"
+  }
+]

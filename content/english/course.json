@@ -1,0 +1,189 @@
+{
+  "course": {
+    "id": "english",
+    "title": "First Language English",
+    "board": "Cambridge International",
+    "syllabusCode": "0500",
+    "examYear": 2027,
+    "syllabusUrl": "https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf",
+    "levels": [
+      {
+        "id": "standard",
+        "title": "Standard"
+      }
+    ],
+    "defaultLevelId": "standard"
+  },
+  "objectives": [
+    {
+      "id": "0500-R1",
+      "title": "Understand explicit meanings",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective R1; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-R2",
+      "title": "Understand implicit meanings and attitudes",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective R2; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-R3",
+      "title": "Analyse and evaluate ideas using textual support",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective R3; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-R4",
+      "title": "Understand how writers achieve effects",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective R4; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-R5",
+      "title": "Select information for a specific purpose",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective R5; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W1",
+      "title": "Produce original writing that expresses experience and ideas",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective W1; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W2",
+      "title": "Organise extended writing for deliberate effect",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective W2; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W3",
+      "title": "Use varied vocabulary and sentence structures in original writing",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective W3; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W4",
+      "title": "Produce writing suited to purpose and audience",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective W4; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W5",
+      "title": "Sustain accurate spelling, punctuation and grammar in original writing",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective W5; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W4-recognition",
+      "title": "Recognise suitable audience and purpose choices (supporting W4)",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), supporting recognition or editing linked to W4; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-W5-editing",
+      "title": "Correct bounded grammar and punctuation errors (supporting W5)",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0500 (2027–2029), supporting recognition or editing linked to W5; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-SL1",
+      "title": "Express experience and ideas in speech",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective SL1; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-SL2",
+      "title": "Organise spoken ideas for effect",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective SL2; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-SL3",
+      "title": "Communicate fluently in speech",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective SL3; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-SL4",
+      "title": "Use suitable spoken register",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective SL4; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {
+      "id": "0500-SL5",
+      "title": "Listen and respond in conversation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0500 (2027–2029), assessment objective SL5; https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf"
+    },
+    {"id":"0500-read-genres","title":"Read diverse fiction, literature and nonfiction","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0500 (2027–2029), Subject content, page 11"},
+    {"id":"0500-read-perspective","title":"Identify and explain perspective, opinion and bias","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0500 (2027–2029), Subject content, page 11"},
+    {"id":"0500-p1-comprehension","title":"Answer short comprehension questions with relevant evidence","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0500 (2027–2029), Paper 1 question 1, page 13"},
+    {"id":"0500-p1-summary","title":"Write a selective summary of up to 120 words","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Paper 1 question 2(a), page 14"},
+    {"id":"0500-p1-attitudes","title":"Explain attitudes and opinions in a short response","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0500 (2027–2029), Paper 1 question 2(b), page 14"},
+    {"id":"0500-p1-language-short","title":"Explain meaning and effects in short answers","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0500 (2027–2029), Paper 1 question 3, page 14"},
+    {"id":"0500-p1-language-extended","title":"Write a 200–250 word analysis of writer’s effects","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Paper 1 question 3, page 14"},
+    {"id":"0500-p1-extended","title":"Write a 250–300 word extended response to reading","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Paper 1 question 4, page 15"},
+    {"id":"0500-p2-evaluate","title":"Analyse and evaluate one or two source texts","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0500 (2027–2029), Paper 2 question 1(a), page 16"},
+    {"id":"0500-p2-directed","title":"Write a 250–350 word response that uses and evaluates sources","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Paper 2 question 1(b), page 16"},
+    {"id":"0500-p2-describe","title":"Write a 350–450 word descriptive composition","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Paper 2 section B, page 17"},
+    {"id":"0500-p2-narrate","title":"Write a 350–450 word narrative composition","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Paper 2 section B, page 17"},
+    {"id":"0500-c3-directed","title":"Plan, draft and revise directed writing for a portfolio","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Component 3 assignment 1, pages 18–22"},
+    {"id":"0500-c3-describe","title":"Plan, draft and revise a descriptive portfolio assignment","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Component 3 assignment 2, pages 18–23"},
+    {"id":"0500-c3-narrate","title":"Plan, draft and revise a narrative portfolio assignment","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Component 3 assignment 3, pages 18–24"},
+    {"id":"0500-c4-talk","title":"Give a focused individual talk","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Component 4 part 1, pages 29–31"},
+    {"id":"0500-c4-conversation","title":"Understand and respond to unprepared follow-up questions","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0500 (2027–2029), Component 4 part 2, pages 29–33"}
+  ]
+}

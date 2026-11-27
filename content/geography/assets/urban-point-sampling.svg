@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 194" role="img" aria-labelledby="title description">
+  <title id="title">Simulated aerial point samples of the same plot</title>
+  <desc id="description">Two plans have 20 matching points each. Six points are inside the vegetation boundary in the earlier plan and twelve in the later plan.</desc>
+  <g fill="none" stroke="#52645c" stroke-width="1.5">
+    <rect x="12" y="32" width="158" height="128" rx="4"/><rect x="190" y="32" width="158" height="128" rx="4"/>
+  </g>
+  <g fill="#dceadb" stroke="#356447" stroke-width="2">
+    <path d="M24 44 H80 V120 H24 Z"/>
+    <path d="M202 44 H310 V95 H255 V148 H202 Z"/>
+  </g>
+  <g fill="none" stroke="#20332e" stroke-width="6" stroke-linecap="round">
+    <path id="points" d="M35 55h0.01 M62 55h0.01 M89 55h0.01 M116 55h0.01 M143 55h0.01 M35 82h0.01 M62 82h0.01 M89 82h0.01 M116 82h0.01 M143 82h0.01 M35 109h0.01 M62 109h0.01 M89 109h0.01 M116 109h0.01 M143 109h0.01 M35 136h0.01 M62 136h0.01 M89 136h0.01 M116 136h0.01 M143 136h0.01"/>
+    <use href="#points" x="178"/>
+  </g>
+  <g fill="#20332e" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="91" y="21">Earlier view</text><text x="269" y="21">Later view</text>
+    <text x="180" y="184">Outlined area = vegetation</text>
+  </g>
+</svg>

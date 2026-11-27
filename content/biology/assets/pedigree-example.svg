@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 247" role="img" aria-labelledby="title">
+<title id="title">Pedigree for an autosomal recessive feature. Parents 1 and 2 are unaffected, child 3 is affected.</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M203 56H312M267 56V98M139 98H402M139 98v35M267 98v35M402 98v35" fill="none" stroke="#17283b" stroke-width="1.5"/>
+<rect x="168" y="40" width="35" height="32" rx="0" fill="#f8f6e9" stroke="#17283b"/>
+<ellipse cx="328" cy="56" rx="18" ry="17" fill="#f8f6e9" stroke="#17283b"/>
+<rect x="122" y="133" width="34" height="33" rx="0" fill="#526783" stroke="#17283b"/>
+<ellipse cx="267" cy="149" rx="17" ry="17" fill="#f8f6e9" stroke="#17283b"/>
+<rect x="385" y="133" width="34" height="33" rx="0" fill="#f8f6e9" stroke="#17283b"/>
+<text x="180" y="25" >1</text>
+<text x="323" y="25" >2</text>
+<text x="133" y="194" >3</text>
+<text x="261" y="194" >4</text>
+<text x="395" y="194" >5</text>
+<rect x="97" y="215" width="16" height="16" rx="0" fill="#526783" stroke="#17283b"/>
+<text x="123" y="229" >Affected</text>
+<ellipse cx="296" cy="223" rx="9" ry="9" fill="#f8f6e9" stroke="#17283b"/>
+<text x="313" y="229" >Unaffected</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 318" role="img" aria-labelledby="title">
+<title id="title">A section of the eye shows its cornea, pupil, lens, retina, optic nerve, blind spot and fovea</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M177 74Q231 29 345 43Q460 69 471 140Q479 205 436 243Q375 283 258 273Q207 261 177 221Q132 190 132 150Q134 101 177 74Z" fill="#f1d8d4" stroke="#17283b" stroke-width="3"/>
+<path d="M179 81Q143 105 143 150Q142 194 181 215Q162 188 163 151Q163 113 179 81Z" fill="#cae9ee" stroke="#3c6778" stroke-width="2"/>
+<path d="M186 89Q212 107 210 132L206 139M188 208Q210 192 210 166L206 159" fill="none" stroke="#526b8d" stroke-width="9"/>
+<ellipse cx="243" cy="150" rx="21" ry="48" fill="#fcf9d8" stroke="#17283b"/>
+<path d="M225 109L210 90M255 109L270 88M226 188L212 203M255 188L273 203" fill="none" stroke="#78516f" stroke-width="2"/>
+<path d="M199 88h22M259 91h21M194 208h29M259 209h22" fill="none" stroke="#a05c8a" stroke-width="8"/>
+<path d="M284 56Q440 52 457 139Q467 188 433 225Q389 267 282 261" fill="none" stroke="#8e355d" stroke-width="4"/>
+<path d="M439 215Q477 208 501 225L522 248L509 265L486 249Q465 237 430 239Z" fill="#dccd9d" stroke="#17283b" stroke-width="2"/>
+<ellipse cx="454" cy="152" rx="4" ry="4" fill="#735271" stroke="#17283b"/>
+<ellipse cx="439" cy="226" rx="4" ry="4" fill="#735271" stroke="#17283b"/>
+<text x="67" y="123" >A</text>
+<path d="M83 116L151 116" stroke="#17283b" fill="none"/>
+<text x="50" y="154" >B</text>
+<path d="M65 149L202 149" stroke="#17283b" fill="none"/>
+<text x="70" y="191" >Iris</text>
+<path d="M98 188L202 180" stroke="#17283b" fill="none"/>
+<path d="M335 117L259 134" stroke="#17283b" fill="none"/><text x="340" y="122" >Lens</text>
+<path d="M527 58L411 83" stroke="#17283b" fill="none"/><text x="532" y="63" >Retina</text>
+<path d="M530 144L455 152" stroke="#17283b" fill="none"/><text x="535" y="149" >D</text>
+<path d="M531 192L439 226" stroke="#17283b" fill="none"/><text x="536" y="197" >C</text>
+<path d="M550 265L504 246" stroke="#17283b" fill="none"/><text x="555" y="270" >Optic nerve</text>
+<text x="71" y="293" font-size="13">Front</text>
+<text x="474" y="293" font-size="13">Back</text>
+</g>
+</svg>

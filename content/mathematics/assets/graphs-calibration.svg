@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title">
+<title id="title">Straight line through the origin and (5, 10)</title>
+<rect width="420" height="300" fill="white"/>
+<g stroke="#d5dce3" stroke-width="1">
+<path d="M60 240H360 M60 200H360 M60 160H360 M60 120H360 M60 80H360 M60 40H360"/>
+<path d="M60 40V240 M120 40V240 M180 40V240 M240 40V240 M300 40V240 M360 40V240"/>
+</g>
+<path d="M60 40V240H360" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M60 240L360 40" fill="none" stroke="#145bb5" stroke-width="3"/>
+<g fill="#111" font-family="sans-serif" font-size="16" text-anchor="middle">
+<text x="60" y="262">0</text><text x="120" y="262">1</text><text x="180" y="262">2</text><text x="240" y="262">3</text><text x="300" y="262">4</text><text x="360" y="262">5</text>
+<text x="40" y="245">0</text><text x="40" y="205">2</text><text x="40" y="165">4</text><text x="40" y="125">6</text><text x="40" y="85">8</text><text x="40" y="45">10</text>
+<text x="210" y="288">horizontal reading</text><text transform="translate(16 140) rotate(-90)">vertical reading</text>
+</g>
+</svg>

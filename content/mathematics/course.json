@@ -1,0 +1,988 @@
+{
+  "course": {
+    "id": "mathematics",
+    "title": "Mathematics",
+    "board": "Pearson Edexcel",
+    "syllabusCode": "4MA1",
+    "examYear": 2027,
+    "syllabusUrl": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf",
+    "levels": [
+      {
+        "id": "foundation",
+        "title": "Foundation"
+      },
+      {
+        "id": "higher",
+        "title": "Higher"
+      }
+    ],
+    "defaultLevelId": "foundation"
+  },
+  "objectives": [
+    {
+      "id": "4MA1-F-6.3C",
+      "title": "Calculate theoretical probabilities",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 6.3C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-6.3J",
+      "title": "Calculate expected frequencies",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 6.3J; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-6.3C",
+      "title": "Calculate simple conditional probabilities",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 6.3C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.2A",
+      "title": "Evaluate expressions by substitution",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.2A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.4A",
+      "title": "Solve linear equations",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.4A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.1C",
+      "title": "Use the angle sum of a triangle",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.1C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.8A",
+      "title": "Use Pythagoras in two dimensions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.8A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-6.2B",
+      "title": "Calculate statistical measures from discrete data",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 6.2B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.4F",
+      "title": "Calculate average speed, distance and time",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.4F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.6F",
+      "title": "Use reverse percentages",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.6F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.10C",
+      "title": "Calculate with time, money and currency conversions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.10C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.8C",
+      "title": "Identify upper and lower bounds",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.8C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-1.8A",
+      "title": "Calculate with upper and lower bounds",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 1.8A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.1C",
+      "title": "Use linear nth-term expressions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 3.1C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.1B",
+      "title": "Identify a sequence rule",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 3.1B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-3.2B",
+      "title": "Use function notation",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 3.2B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-3.2D",
+      "title": "Evaluate composite functions and reverse function rules",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 3.2D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.5E",
+      "title": "Use Venn diagrams to represent sets",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 1.5E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.5B",
+      "title": "Use union, intersection and set membership notation",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.5B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.5D",
+      "title": "Use union and complement notation",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.5D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.1H",
+      "title": "Identify prime factors, common factors and common multiples",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.1H; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.4E",
+      "title": "Find the highest common factor and the lowest common multiple",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.4E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.9A",
+      "title": "Interpret and calculate with standard form",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.9A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.7B",
+      "title": "Divide a quantity in a ratio",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.7B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.7E",
+      "title": "Solve ratio and map-scale problems",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.7E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.8C",
+      "title": "Solve linear inequalities and draw the number-line solution",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 2.8C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.3H",
+      "title": "Identify gradient and intercept from a line equation",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 3.3H; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.3E",
+      "title": "Find midpoint coordinates",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 3.3E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.7A",
+      "title": "Solve monic quadratics by factorisation",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.7A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.2E",
+      "title": "Expand two simple linear expressions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.2E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.6B",
+      "title": "Use chord and tangent properties",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.6B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-4.6C",
+      "title": "Use angle properties of circles",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 4.6C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.9D",
+      "title": "Calculate areas of trapezia and parallelograms",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.9D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.10E",
+      "title": "Calculate volumes of prisms and cylinders",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.10E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.8B",
+      "title": "Use trigonometric ratios in right triangles",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.8B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-5.1D",
+      "title": "Add and subtract vectors",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 5.1D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-5.1E",
+      "title": "Calculate vector magnitude",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 5.1E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-5.2E",
+      "title": "Reflect a shape and find a mirror line",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 5.2E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-5.2H",
+      "title": "Use column vectors for translations",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 5.2H; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-6.1A",
+      "title": "Construct and interpret histograms with unequal class intervals",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Higher 6.1A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.7D",
+      "title": "Calculate quantities in direct proportion",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.7D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.7C",
+      "title": "Use proportional scaling",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.7C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-2.5A",
+      "title": "Set up and solve inverse proportion models",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 2.5A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.4D",
+      "title": "Interpret angles and three-figure bearings",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.4D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.6B",
+      "title": "Calculate percentages of quantities and comparisons",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.6B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.6D",
+      "title": "Calculate percentages of quantities and comparisons",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.6D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.6E",
+      "title": "Apply percentage increases and decreases",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.6E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.6G",
+      "title": "Calculate compound interest and depreciation",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.6G; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-3.4B",
+      "title": "Differentiate integer powers and find gradients",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 3.4B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-3.4C",
+      "title": "Differentiate integer powers and find gradients",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 3.4C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-3.4E",
+      "title": "Apply differentiation to displacement and velocity",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 3.4E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.2F",
+      "title": "Add and subtract fractions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.2F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.2I",
+      "title": "Multiply and divide fractions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.2I; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.4B",
+      "title": "Calculate powers and roots",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.4B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.4C",
+      "title": "Use integer index laws",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.4C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-1.4B",
+      "title": "Simplify surds",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 1.4B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.9A",
+      "title": "Convert area and volume units",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.9A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.10F",
+      "title": "Convert area and volume units",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.10F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.11B",
+      "title": "Use maps and scale drawings",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.11B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.2B",
+      "title": "Collect like terms",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.2B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.2D",
+      "title": "Factorise by taking out common factors",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.2D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.2F",
+      "title": "Factorise monic quadratic expressions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.2F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.3A",
+      "title": "Interpret distance-time and speed-time graphs",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 3.3A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.3I",
+      "title": "Recognise, generate points for and draw linear and quadratic graphs",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 3.3I; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-3.3G",
+      "title": "Find gradients of perpendicular lines",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 3.3G; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-5.2B",
+      "title": "Rotate a shape about a given centre",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 5.2B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-5.2L",
+      "title": "Enlarge points and shapes by positive scale factors",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 5.2L; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.4D",
+      "title": "Express integers as products of prime powers",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.4D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-6.3D",
+      "title": "Find probabilities from a Venn diagram",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 6.3D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.11A",
+      "title": "Use a calculator with brackets and powers",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.11A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.8B",
+      "title": "Round to decimal places or significant figures",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.8B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.1D",
+      "title": "Use index laws to combine powers",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.1D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-1.4C",
+      "title": "Evaluate fractional and negative powers",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 1.4C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-3.3F",
+      "title": "Draw and interpret straight-line graphs including currency conversions",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4MA1, Foundation 3.3F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.6A",
+      "title": "Solve simultaneous linear equations",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.6A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.10A",
+      "title": "Solve multi-step percentage and money problems",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.10A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.9C",
+      "title": "Find areas of composite shapes",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 4.9C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-1.3D",
+      "title": "Convert terminating decimals to fractions or percentages",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 1.3D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-2.3F",
+      "title": "Change the subject of a formula when it appears once",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Foundation 2.3F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-H-4.11B",
+      "title": "Use the cubic length-scale factor for similar volumes",
+      "levelIds": [
+        "higher"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4MA1, Higher 4.11B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-F-4.5B",
+      "title": "Construct accurate triangles and other shapes with instruments",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Pearson 4MA1, Foundation 4.5B; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {
+      "id": "4MA1-AO1-reasoning",
+      "title": "Produce complete written mathematical arguments and working",
+      "levelIds": [
+        "foundation",
+        "higher"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Pearson 4MA1, AO1 and mathematical reasoning requirements; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"
+    },
+    {"id":"4MA1-F-4.8C","title":"Use trigonometry to solve two-dimensional problems","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Foundation 4.8C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-F-4.9E","title":"Calculate areas and circumferences of circles and semicircles","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Foundation 4.9E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-F-4.10C","title":"Calculate surface areas of solids with rectangular and triangular faces","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Foundation 4.10C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-F-4.10D","title":"Calculate the surface area of a cylinder","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Foundation 4.10D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-4.8C","title":"Use sine and cosine rules for any triangle","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Higher 4.8C; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-4.8D","title":"Use Pythagoras in three dimensions","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Higher 4.8D; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-4.8E","title":"Find a triangle area using two sides and the included angle","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Higher 4.8E; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-4.8F","title":"Find angles between lines and planes in three dimensions","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Higher 4.8F; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-4.9A","title":"Calculate arc lengths and sector areas","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Higher 4.9A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-4.10A","title":"Calculate surface areas and volumes of cones and spheres","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Higher 4.10A; https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf"},
+    {"id":"4MA1-H-6.1B","title":"Construct cumulative frequency diagrams from tables","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.1B, page 39"},
+    {"id":"4MA1-H-6.1C","title":"Use cumulative frequency diagrams","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.1C, page 39"},
+    {"id":"4MA1-H-6.2A","title":"Estimate the median from a cumulative frequency diagram","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.2A, page 39"},
+    {"id":"4MA1-H-6.2D","title":"Estimate the interquartile range from a cumulative frequency diagram","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.2D, page 39"},
+    {"id":"4MA1-F-1.1A","title":"Signed integers","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1A, page 11"},
+    {"id":"4MA1-F-1.1B","title":"Place value in integers","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1B, page 11"},
+    {"id":"4MA1-F-1.1C","title":"Signed numbers in context","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1C, page 11"},
+    {"id":"4MA1-F-1.1D","title":"Ordering integers","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1D, page 11"},
+    {"id":"4MA1-F-1.1E","title":"Integer arithmetic","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1E, page 11"},
+    {"id":"4MA1-F-1.1F","title":"Order of operations","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1F, page 11"},
+    {"id":"4MA1-F-1.1G","title":"Number properties and terminology","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.1G, page 11"},
+    {"id":"4MA1-F-1.2A","title":"Equivalent fractions and simplification","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2A, page 11"},
+    {"id":"4MA1-F-1.2B","title":"Improper fractions and mixed numbers","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2B, page 11"},
+    {"id":"4MA1-F-1.2C","title":"Common denominators","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2C, page 11"},
+    {"id":"4MA1-F-1.2D","title":"Ordering fractions and fractions of quantities","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2D, page 11"},
+    {"id":"4MA1-F-1.2E","title":"Writing one number as a fraction of another","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2E, page 11"},
+    {"id":"4MA1-F-1.2G","title":"Converting fractions to decimals or percentages","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2G, page 11"},
+    {"id":"4MA1-F-1.2H","title":"Unit fractions and multiplicative inverses","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.2H, page 11"},
+    {"id":"4MA1-F-1.3A","title":"Decimal notation","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.3A, page 12"},
+    {"id":"4MA1-F-1.3B","title":"Decimal place value","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.3B, page 12"},
+    {"id":"4MA1-F-1.3C","title":"Ordering decimals","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.3C, page 12"},
+    {"id":"4MA1-F-1.3E","title":"Terminating decimals as exact fractions","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.3E, page 12"},
+    {"id":"4MA1-F-1.4A","title":"Square and cube numbers","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.4A, page 12"},
+    {"id":"4MA1-F-1.5A","title":"Sets and membership","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.5A, page 12"},
+    {"id":"4MA1-F-1.5C","title":"The universal set and the empty set","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.5C, page 12"},
+    {"id":"4MA1-F-1.6A","title":"Meaning of percentages","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.6A, page 13"},
+    {"id":"4MA1-F-1.6C","title":"Fractions, decimals and percentages","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.6C, page 13"},
+    {"id":"4MA1-F-1.7A","title":"Ratio notation and simplification","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.7A, page 13"},
+    {"id":"4MA1-F-1.8A","title":"Rounding to a power of ten","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.8A, page 13"},
+    {"id":"4MA1-F-1.8D","title":"Estimating calculations","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.8D, page 13"},
+    {"id":"4MA1-F-1.10B","title":"Standard units in calculations","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 1.10B, page 14"},
+    {"id":"4MA1-F-2.1A","title":"Symbols for numbers","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.1A, page 15"},
+    {"id":"4MA1-F-2.1B","title":"Interpreting algebraic expressions","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.1B, page 15"},
+    {"id":"4MA1-F-2.1C","title":"Positive and negative indices","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.1C, page 15"},
+    {"id":"4MA1-F-2.2C","title":"Expanding a single bracket","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.2C, page 15"},
+    {"id":"4MA1-F-2.3A","title":"Unknowns and variables","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.3A, page 15"},
+    {"id":"4MA1-F-2.3B","title":"Writing algebraic products and fractions","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.3B, page 15"},
+    {"id":"4MA1-F-2.3C","title":"Substituting integers, decimals and fractions","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.3C, page 15"},
+    {"id":"4MA1-F-2.3D","title":"Using formulae in context","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.3D, page 15"},
+    {"id":"4MA1-F-2.3E","title":"Building formulae from a situation","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.3E, page 15"},
+    {"id":"4MA1-F-2.4B","title":"Forming linear equations from a problem","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.4B, page 16"},
+    {"id":"4MA1-F-2.8A","title":"Inequality symbols and compound inequalities","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.8A, page 16"},
+    {"id":"4MA1-F-2.8B","title":"Open and closed endpoints on number lines","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.8B, page 16"},
+    {"id":"4MA1-F-2.8D","title":"Shade regions defined by linear inequalities","levelIds":["foundation","higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.8D, page 16"},
+    {"id":"4MA1-F-2.8E","title":"Regions described by linear inequalities","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 2.8E, page 16"},
+    {"id":"4MA1-F-3.1A","title":"Term-to-term and position-to-term rules","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 3.1A, page 17"},
+    {"id":"4MA1-F-3.3B","title":"Coordinate axes and notation","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 3.3B, page 17"},
+    {"id":"4MA1-F-3.3C","title":"Plotting points in four quadrants","levelIds":["foundation","higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Foundation 3.3C, page 17"},
+    {"id":"4MA1-F-3.3D","title":"Determine coordinates from geometric information","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 3.3D, page 17"},
+    {"id":"4MA1-F-3.3G","title":"Gradient from a graph","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 3.3G, page 17"},
+    {"id":"4MA1-F-4.1A","title":"Recognising types of angles","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.1A, page 19"},
+    {"id":"4MA1-F-4.1B","title":"Angles at intersections and parallel lines","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.1B, page 19"},
+    {"id":"4MA1-F-4.1D","title":"Types of triangles","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.1D, page 19"},
+    {"id":"4MA1-F-4.2A","title":"Names of polygons","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2A, page 19"},
+    {"id":"4MA1-F-4.2B","title":"Recognising quadrilaterals","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2B, page 19"},
+    {"id":"4MA1-F-4.2C","title":"Properties of special quadrilaterals","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2C, page 19"},
+    {"id":"4MA1-F-4.2D","title":"Regular polygons","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2D, page 19"},
+    {"id":"4MA1-F-4.2E","title":"Interior and exterior angle sums","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2E, page 19"},
+    {"id":"4MA1-F-4.2F","title":"Congruent shapes","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2F, page 19"},
+    {"id":"4MA1-F-4.2G","title":"Congruence and equal measurements","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.2G, page 19"},
+    {"id":"4MA1-F-4.3A","title":"Line and rotational symmetry","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.3A, page 20"},
+    {"id":"4MA1-F-4.4A","title":"Reading scales on measuring instruments","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.4A, page 20"},
+    {"id":"4MA1-F-4.4B","title":"Calculating elapsed time","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.4B, page 20"},
+    {"id":"4MA1-F-4.4C","title":"Estimating measurements","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.4C, page 20"},
+    {"id":"4MA1-F-4.4E","title":"Measuring angles with a protractor","levelIds":["foundation","higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.4E, page 20"},
+    {"id":"4MA1-F-4.4G","title":"Compound measures including density and pressure","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.4G, page 20"},
+    {"id":"4MA1-F-4.5A","title":"Measuring and drawing lines to the nearest millimetre","levelIds":["foundation","higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.5A, page 20"},
+    {"id":"4MA1-F-4.5C","title":"Interpreting scale drawings","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.5C, page 20"},
+    {"id":"4MA1-F-4.5D","title":"Constructing perpendicular and angle bisectors","levelIds":["foundation","higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.5D, page 20"},
+    {"id":"4MA1-F-4.6A","title":"Parts of a circle","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.6A, page 20"},
+    {"id":"4MA1-F-4.7A","title":"Justifying steps in geometry calculations","levelIds":["foundation","higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.7A, page 21"},
+    {"id":"4MA1-F-4.9B","title":"Perimeters made of straight segments","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.9B, page 21"},
+    {"id":"4MA1-F-4.10A","title":"Names and properties of solids","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.10A, page 21"},
+    {"id":"4MA1-F-4.10B","title":"Faces, edges and vertices","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.10B, page 21"},
+    {"id":"4MA1-F-4.11A","title":"Similar figures and scale factors","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 4.11A, page 22"},
+    {"id":"4MA1-F-5.2A","title":"Specifying rotations","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2A, page 23"},
+    {"id":"4MA1-F-5.2C","title":"The sign of a rotation angle","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2C, page 23"},
+    {"id":"4MA1-F-5.2D","title":"Specifying a reflection line","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2D, page 23"},
+    {"id":"4MA1-F-5.2F","title":"Specifying translations","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2F, page 23"},
+    {"id":"4MA1-F-5.2G","title":"Translating on a grid","levelIds":["foundation","higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2G, page 23"},
+    {"id":"4MA1-F-5.2I","title":"Properties preserved by rigid motions","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2I, page 23"},
+    {"id":"4MA1-F-5.2J","title":"Specifying an enlargement","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2J, page 23"},
+    {"id":"4MA1-F-5.2K","title":"Properties preserved by enlargement","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2K, page 23"},
+    {"id":"4MA1-F-5.2M","title":"Identifying and describing transformations","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 5.2M, page 23"},
+    {"id":"4MA1-F-6.1A","title":"Displaying data in charts and diagrams","levelIds":["foundation","higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.1A, page 24"},
+    {"id":"4MA1-F-6.1B","title":"Organising data in frequency tables","levelIds":["foundation","higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.1B, page 24"},
+    {"id":"4MA1-F-6.1C","title":"Reading statistical diagrams","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.1C, page 24"},
+    {"id":"4MA1-F-6.2A","title":"Choosing a suitable average","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.2A, page 24"},
+    {"id":"4MA1-F-6.2C","title":"Estimating means from grouped data","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.2C, page 24"},
+    {"id":"4MA1-F-6.2D","title":"The modal class","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.2D, page 24"},
+    {"id":"4MA1-F-6.3A","title":"Events and outcomes","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3A, page 24"},
+    {"id":"4MA1-F-6.3B","title":"The probability scale","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3B, page 24"},
+    {"id":"4MA1-F-6.3E","title":"Sample spaces","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3E, page 24"},
+    {"id":"4MA1-F-6.3F","title":"Listing possible outcomes","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3F, page 24"},
+    {"id":"4MA1-F-6.3G","title":"Relative frequency as an estimate of probability","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3G, page 24"},
+    {"id":"4MA1-F-6.3H","title":"Complementary events","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3H, page 24"},
+    {"id":"4MA1-F-6.3I","title":"Addition rule for mutually exclusive events","levelIds":["foundation","higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Foundation 6.3I, page 25"},
+    {"id":"4MA1-H-1.3A","title":"Converting recurring decimals to fractions","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.3A, page 29"},
+    {"id":"4MA1-H-1.4A","title":"Exact irrational roots","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.4A, page 29"},
+    {"id":"4MA1-H-1.5A","title":"Sets defined algebraically","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.5A, page 29"},
+    {"id":"4MA1-H-1.5B","title":"Venn diagrams with several sets","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.5B, page 29"},
+    {"id":"4MA1-H-1.5C","title":"The number of elements in a set","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.5C, page 29"},
+    {"id":"4MA1-H-1.5D","title":"Using sets to solve problems","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.5D, page 29"},
+    {"id":"4MA1-H-1.6A","title":"Repeated percentage changes","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.6A, page 29"},
+    {"id":"4MA1-H-1.6B","title":"Compound interest problems","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.6B, page 29"},
+    {"id":"4MA1-H-1.9A","title":"Standard form in context","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 1.9A, page 30"},
+    {"id":"4MA1-H-2.1A","title":"Fractional, negative and zero indices","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.1A, page 31"},
+    {"id":"4MA1-H-2.2A","title":"Expanding multiple brackets","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.2A, page 31"},
+    {"id":"4MA1-H-2.2B","title":"Factorising general quadratic expressions","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.2B, page 31"},
+    {"id":"4MA1-H-2.2C","title":"Algebraic fractions","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.2C, page 31"},
+    {"id":"4MA1-H-2.2D","title":"Completing the square","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.2D, page 31"},
+    {"id":"4MA1-H-2.2E","title":"Constructing algebraic proofs","levelIds":["higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.2E, page 31"},
+    {"id":"4MA1-H-2.3A","title":"Changing the subject in harder formulae","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.3A, page 31"},
+    {"id":"4MA1-H-2.6A","title":"Solving more complex simultaneous linear equations","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.6A, page 32"},
+    {"id":"4MA1-H-2.6B","title":"Interpreting a simultaneous solution graphically","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.6B, page 32"},
+    {"id":"4MA1-H-2.7A","title":"Solving general quadratics by factorisation","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.7A, page 32"},
+    {"id":"4MA1-H-2.7B","title":"Using the quadratic formula","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.7B, page 32"},
+    {"id":"4MA1-H-2.7C","title":"Building and solving quadratics in context","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.7C, page 32"},
+    {"id":"4MA1-H-2.7D","title":"Solving linear–quadratic simultaneous systems","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.7D, page 32"},
+    {"id":"4MA1-H-2.8A","title":"Solving and graphing quadratic inequalities","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.8A, page 32"},
+    {"id":"4MA1-H-2.8B","title":"Identify and shade regions with multiple linear constraints","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 2.8B, page 32"},
+    {"id":"4MA1-H-3.1A","title":"First term and common difference","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.1A, page 33"},
+    {"id":"4MA1-H-3.1B","title":"The general term of an arithmetic sequence","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.1B, page 33"},
+    {"id":"4MA1-H-3.1C","title":"The sum of an arithmetic series","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.1C, page 33"},
+    {"id":"4MA1-H-3.2A","title":"Functions as one-output mappings","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.2A, page 33"},
+    {"id":"4MA1-H-3.2C","title":"Domain and range","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.2C, page 33"},
+    {"id":"4MA1-H-3.3A","title":"Graphs of polynomial, reciprocal and trigonometric functions","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.3A, page 33"},
+    {"id":"4MA1-H-3.3B","title":"Apply transformations to function graphs","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.3B, page 34"},
+    {"id":"4MA1-H-3.3C","title":"Describing transformations of graphs","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.3C, page 34"},
+    {"id":"4MA1-H-3.3D","title":"Draw tangents and estimate gradients on curves","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.3D, page 34"},
+    {"id":"4MA1-H-3.3E","title":"Solutions from graph intersections","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.3E, page 34"},
+    {"id":"4MA1-H-3.3F","title":"Gradient from two coordinates","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.3F, page 34"},
+    {"id":"4MA1-H-3.4A","title":"Rates of change","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.4A, page 34"},
+    {"id":"4MA1-H-3.4D","title":"Classifying turning points","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 3.4D, page 34"},
+    {"id":"4MA1-H-4.6A","title":"Intersecting chord theorems","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.6A, page 36"},
+    {"id":"4MA1-H-4.6B","title":"Cyclic quadrilaterals","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.6B, page 36"},
+    {"id":"4MA1-H-4.7A","title":"Using geometrical results to justify answers","levelIds":["higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.7A, page 36"},
+    {"id":"4MA1-H-4.8A","title":"Trigonometric ratios beyond acute angles","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.8A, page 36"},
+    {"id":"4MA1-H-4.8B","title":"Elevation and depression","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.8B, page 36"},
+    {"id":"4MA1-H-4.11A","title":"Area scale factors","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.11A, page 37"},
+    {"id":"4MA1-H-4.11C","title":"Combining length, area and volume scale factors","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 4.11C, page 37"},
+    {"id":"4MA1-H-5.1A","title":"Magnitude and direction","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 5.1A, page 38"},
+    {"id":"4MA1-H-5.1B","title":"Vector notation","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 5.1B, page 38"},
+    {"id":"4MA1-H-5.1C","title":"Multiplying vectors by scalars","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 5.1C, page 38"},
+    {"id":"4MA1-H-5.1F","title":"Resultant vectors","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 5.1F, page 38"},
+    {"id":"4MA1-H-5.1G","title":"Using vectors in geometrical proofs","levelIds":["higher"],"assessment":"support-only","sourceReference":"Pearson 4MA1, Issue 2, Higher 5.1G, page 38"},
+    {"id":"4MA1-H-6.2B","title":"Measures of spread","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.2B, page 39"},
+    {"id":"4MA1-H-6.2C","title":"Finding quartiles and interquartile range in ordered data","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.2C, page 39"},
+    {"id":"4MA1-H-6.3A","title":"Drawing and using probability trees","levelIds":["higher"],"assessment":"both","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.3A, page 39"},
+    {"id":"4MA1-H-6.3B","title":"Independent events and combined probabilities","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.3B, page 39"},
+    {"id":"4MA1-H-6.3D","title":"Probability with and without replacement","levelIds":["higher"],"assessment":"direct","sourceReference":"Pearson 4MA1, Issue 2, Higher 6.3D, page 39"}
+  ]
+}

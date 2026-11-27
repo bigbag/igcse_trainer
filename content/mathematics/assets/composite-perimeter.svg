@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 236" role="img" aria-labelledby="title desc">
+  <title id="title">Outer perimeter of a rectangle and triangle</title>
+  <desc id="desc">An 8 cm by 5 cm rectangle shares its top side with an isosceles triangle. Both sloping triangle sides are 5 cm. The common edge is dashed and is not on the outer boundary.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M54 191V91L134 31L214 91V191Z"/><path d="M54 91H214" stroke-dasharray="5 4"/></g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="86.00" y="48.00">5 cm</text><text x="198.00" y="48.00">5 cm</text><text x="34.00" y="145.00">5 cm</text><text x="237.00" y="145.00">5 cm</text><text x="134.00" y="216.00">8 cm</text><text x="135.00" y="114.00">Shared edge</text></g>
+</svg>

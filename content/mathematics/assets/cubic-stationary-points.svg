@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 244" role="img" aria-labelledby="title">
+  <title id="title">Graph of y = x³ − 3x</title>
+  <path d="M40 40V200 M100 40V200 M220 40V200 M280 40V200 M40 40H280 M40 80H280 M40 160H280 M40 200H280" fill="none" stroke="currentColor" opacity=".2"/>
+  <path d="M34 120H288 M160 34V208 M40 116v8 M100 116v8 M220 116v8 M280 116v8 M156 40h8 M156 80h8 M156 160h8 M156 200h8" fill="none" stroke="currentColor"/>
+  <path d="M40 160C80 40 120 80 160 120S240 200 280 80" fill="none" stroke="#245d4b" stroke-width="3"/>
+  <g fill="currentColor" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">
+    <text x="160" y="22">y = x³ − 3x</text>
+    <text x="40" y="140">−2</text><text x="100" y="140">−1</text><text x="148" y="140">0</text><text x="220" y="140">1</text><text x="280" y="140">2</text><text x="300" y="125">x</text>
+    <text x="148" y="45">4</text><text x="148" y="85">2</text><text x="145" y="165">−2</text><text x="145" y="205">−4</text><text x="171" y="40">y</text>
+  </g>
+</svg>

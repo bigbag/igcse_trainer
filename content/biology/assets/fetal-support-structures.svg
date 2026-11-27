@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 654 318" role="img" aria-labelledby="title">
+<title id="title">Fetal support structures inside the uterus in a simplified non-scale section</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M173 56Q233 14 336 31Q427 45 453 111Q478 190 418 245Q377 279 346 263L328 300H270L255 264Q185 257 146 208Q97 149 118 104Q138 73 173 56Z" fill="#efd2cd" stroke="#763a49" stroke-width="4"/>
+<path d="M181 71Q244 34 332 47Q399 54 434 116Q459 180 402 232Q371 260 331 248L313 262H277L268 245Q204 245 157 195Q123 148 139 111Q151 86 181 71Z" fill="#cde8ec" stroke="#457c8d" stroke-width="3"/>
+<path d="M157 93Q169 68 218 60Q221 75 212 93Q189 132 147 137Q145 114 157 93Z" fill="#bb6981" stroke="#763a49" stroke-width="2"/>
+<path d="M191 108Q238 108 230 155Q222 183 248 195Q267 205 296 179" fill="none" stroke="#a96d81" stroke-width="11"/>
+<path d="M191 108Q238 108 230 155Q222 183 248 195Q267 205 296 179" fill="none" stroke="#e4a6af" stroke-width="4"/>
+<ellipse cx="320" cy="112" rx="38" ry="32" fill="#e9b59c" stroke="#17283b"/>
+<path d="M327 140Q381 143 384 180Q384 218 345 231Q321 235 312 217Q304 204 321 196L333 184Q307 187 296 178Q283 163 304 145Z" fill="#e9b59c" stroke="#7b524d" stroke-width="2"/>
+<path d="M344 164Q355 173 331 187M353 202Q332 204 321 217M298 141l10 4" fill="none" stroke="#7b524d" stroke-width="2"/>
+<text x="66" y="77" >P</text>
+<path d="M80 70L175 84" stroke="#17283b" fill="none"/>
+<text x="67" y="186" >Q</text>
+<path d="M80 180L230 161" stroke="#17283b" fill="none"/>
+<path d="M489 71L391 68" stroke="#17283b" fill="none"/><text x="494" y="76" >R</text>
+<path d="M489 167L412 161" stroke="#17283b" fill="none"/><text x="494" y="172" >S</text>
+<path d="M489 239L422 242" stroke="#17283b" fill="none"/><text x="494" y="244" >Uterus wall</text>
+<text x="245" y="310" font-size="13">Schematic, not to scale.</text>
+</g>
+</svg>

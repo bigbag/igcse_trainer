@@ -1,0 +1,27 @@
+# Coastal environments
+
+## Processes and landforms
+
+Constructive waves have strong swash and weaker backwash, so tend to deposit; destructive waves have strong backwash and erode. Hydraulic action compresses air in cracks; abrasion scrapes rock, attrition rounds fragments and solution dissolves soluble rock. Longshore drift moves sediment when swash approaches obliquely and gravity draws backwash straight down the beach. Deposition occurs where wave energy falls. Freeze–thaw is mechanical weathering; carbonation dissolves limestone chemically; roots widen cracks biologically. Sliding moves material along a planar surface; rotational slumping moves saturated material along a curved surface.
+
+![Diagram of longshore drift](assets/physical-longshore-drift.svg)
+
+Resistance and rock structure shape the coast. Softer rock erodes faster to form bays between resistant headlands. Waves exploit joints to form caves, then arches; roof collapse leaves stacks, which erode into stumps. Waves undercut a cliff to form a notch; collapse and retreat leave a wave-cut platform. Sediment accumulation makes a beach. Drift deposits a spit where the coast changes direction; a bar joins two headlands. Vegetation binds sediment; buildings and defences alter supply. Rising relative sea level can drown low land, while falling relative sea level exposes former shorelines.
+
+## Coastal ecosystems
+
+Warm, clear, shallow tropical seas support coral reefs; mangroves occupy sheltered tropical intertidal coasts. Sand dunes form behind sandy beaches where wind moves dry sand and plants trap it. Salt marshes develop in sheltered temperate intertidal mud. At the Sundarbans on the Bangladesh–India delta, tidal salt water, soft sediment and monsoon freshwater create changing salinity. Mangrove trees tolerate salt and waterlogged soil; their roots shelter fish and stabilise sediment. Cyclones, sea-level rise, shrimp farming, industrial pollution, upstream water changes and tree cutting threaten this ecosystem. Tourist trampling can damage dunes and coral; agricultural nutrients can promote algal growth and harm reefs. Effects vary by place and scale. UNESCO describes the Bangladesh Sundarbans as a large mangrove forest ([UNESCO](https://whc.unesco.org/en/list/798/)).
+
+## Management and conflict
+
+A storm surge raises sea level through low pressure and onshore winds; a tsunami is a series of waves often caused by seabed displacement. Climate change raises mean sea level and can worsen coastal flooding. Forecasts, warnings, evacuation education, elevated buildings and planning outside flood zones reduce risk. Tourism operators may want beaches and buildings; conservation groups may prefer dunes or marshes. Fishers, residents and developers can disagree about costs and access.
+
+Hard engineering includes sea walls that reflect waves, sloping revetments that absorb energy, rock riprap, wire gabions filled with stone, and groynes that trap longshore sediment. Groynes can starve downdrift beaches. Soft approaches include beach replenishment, cliff regrading, ecosystem rehabilitation and revegetation. Managed retreat allows selected land to flood and can create salt marsh; it may require compensation. A shoreline management plan considers sediment cells, long-term costs and options such as holding the line or allowing change.
+
+### Comparing management
+
+At Holderness on England's east coast, glacial sediment erodes rapidly. Defences at Mappleton protect roads and buildings, but interrupt sediment supply and can increase erosion farther south. In Bangladesh's Sundarbans and adjacent delta, mangrove conservation, embankments and cyclone shelters reduce exposure; embankments require maintenance, and mangroves cannot prevent every flood. The UK can concentrate expensive hard defences on valuable assets; Bangladesh must protect dispersed low-lying communities with constrained resources. Both involve trade-offs among property, sediment and ecosystems. Sources: [Environment Agency, Holderness shoreline plan](https://environment.data.gov.uk/shoreline-planning/subsection/SMP3/2) and [UNESCO Sundarbans](https://whc.unesco.org/en/list/798/).
+
+The Holderness shoreline extends from Sewerby to Easington in Yorkshire. The Environment Agency's shoreline plan describes silts and clays and average erosion of about 1–4.5 m per year across the cliffs. Mappleton's defences protect local assets, but trapping sediment changes supply to beaches farther south. Holding every frontage would be expensive and would interfere with sediment transport. Shoreline plans therefore consider different policies by location; published actions depend on funding and approval. [Environment Agency, Holderness Cliffs](https://environment.data.gov.uk/shoreline-planning/subsection/SMP3/2).
+
+In coastal Bangladesh, Cyclone Sidr in 2007 exposed the limits of embankments and shelter access. A subsequent [World Bank-supported recovery programme](https://documents1.worldbank.org/curated/en/557161497909303836/pdf/ISR-Disclosable-P111272-06-19-2017-1497909286054.pdf) addressed cyclone protection and recovery. Raised shelters and evacuation can protect people without preventing fields from flooding; embankments can protect cropland but need inspection and repairs after storm damage. Mangrove rehabilitation can provide habitat and reduce wave energy, but a young or narrow belt cannot guarantee protection from a major surge. Both Holderness and Bangladesh must choose who receives protection and how much maintenance they can fund.

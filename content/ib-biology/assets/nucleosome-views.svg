@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 735 245" role="img" aria-labelledby="title">
+<title id="title">Two schematic views of DNA wrapped around an eight-histone core</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="24" >View across the core</text>
+<text x="415" y="24" >View from an end</text>
+<ellipse cx="153" cy="101" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="174" cy="88" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="197" cy="91" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="218" cy="107" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="145" cy="130" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="172" cy="125" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="197" cy="126" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="221" cy="133" rx="16" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<path d="M33 76h70q35 0 123 68q36 28 25 38q-85 24-130-33q-34-41 25-66q54-30 104 7q9 15-15 24q-50 15-88-10L76 162" fill="none" stroke="#9c566c" stroke-width="4"/>
+<ellipse cx="114" cy="130" rx="11" ry="19" fill="#79a283" stroke="#17283b"/>
+<ellipse cx="501" cy="104" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="526" cy="91" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="553" cy="94" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="576" cy="107" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="497" cy="134" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="525" cy="128" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="551" cy="130" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<ellipse cx="578" cy="135" rx="17" ry="14" fill="#a8bdce" stroke="#17283b"/>
+<path d="M421 138l50 9q87 43 126-8q18-29-22-55q-103-48-115 28q-5 39 86 45l122 13" fill="none" stroke="#9c566c" stroke-width="4"/>
+<ellipse cx="506" cy="152" rx="21" ry="8" fill="#79a283" stroke="#17283b"/>
+<text x="8" y="204" >Linker histone</text>
+<path d="M116 189L114 149" stroke="#17283b" fill="none"/>
+<text x="185" y="221" >DNA around the core</text>
+<path d="M234 205L227 173" stroke="#17283b" fill="none"/>
+<text x="539" y="215" >Core: eight histones</text>
+<path d="M583 199L555 136" stroke="#17283b" fill="none"/>
+</g>
+</svg>

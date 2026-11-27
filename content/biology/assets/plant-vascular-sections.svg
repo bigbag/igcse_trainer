@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 253" role="img" aria-labelledby="title">
+<title id="title">Location of xylem and phloem in cross sections of a typical non-woody dicot root, stem and leaf</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="122" cy="105" rx="83" ry="76" fill="#e0eedb" stroke="#17283b"/>
+<ellipse cx="122" cy="105" rx="47" ry="43" fill="#f4efd6" stroke="#17283b"/>
+<path d="M122 65l9 26 29 13-29 10-9 30-10-29-29-11 29-11z" fill="#6b9bb5" stroke="#17283b"/>
+<ellipse cx="141" cy="87" rx="5" ry="5" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="102" cy="87" rx="5" ry="5" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="101" cy="123" rx="5" ry="5" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="140" cy="123" rx="5" ry="5" fill="#dbb575" stroke="#17283b"/>
+<path d="M204 56L127 83" stroke="#17283b" fill="none"/><text x="209" y="61" >A</text>
+<ellipse cx="331" cy="105" rx="83" ry="76" fill="#e0eedb" stroke="#17283b"/>
+<ellipse cx="386" cy="105" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="403" cy="105" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="369.8908729652601" cy="139.2239682094289" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="381.91168824543144" cy="149.80228565597966" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="331" cy="153.4" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="331" cy="168.36" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="292.1091270347399" cy="139.2239682094289" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="280.08831175456856" cy="149.80228565597966" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="276" cy="105" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="259" cy="105.00000000000001" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="292.10912703473986" cy="70.7760317905711" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="280.08831175456856" cy="60.19771434402035" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="331" cy="56.6" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="331" cy="41.64" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<ellipse cx="369.8908729652601" cy="70.7760317905711" rx="9" ry="7" fill="#6b9bb5" stroke="#17283b"/><ellipse cx="381.9116882454314" cy="60.19771434402033" rx="8" ry="6" fill="#dbb575" stroke="#17283b"/>
+<path d="M407 54L376 71" stroke="#17283b" fill="none"/><text x="412" y="59" >B</text>
+<rect x="498" y="59" width="147" height="90" rx="16" fill="#e0eedb" stroke="#17283b"/>
+<ellipse cx="572" cy="105" rx="47" ry="31" fill="#f2f1e6" stroke="#17283b"/>
+<ellipse cx="572" cy="92" rx="33" ry="10" fill="#6b9bb5" stroke="#17283b"/>
+<ellipse cx="572" cy="116" rx="33" ry="9" fill="#dbb575" stroke="#17283b"/>
+<text x="122" y="204" text-anchor="middle">Root</text>
+<text x="331" y="204" text-anchor="middle">Stem</text>
+<text x="572" y="204" text-anchor="middle">Leaf vein</text>
+<rect x="178" y="223" width="20" height="15" rx="3" fill="#6b9bb5" stroke="#17283b"/>
+<text x="207" y="236" >Xylem</text>
+<rect x="340" y="223" width="20" height="15" rx="3" fill="#dbb575" stroke="#17283b"/>
+<text x="370" y="236" >Phloem</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Diagonals in a cuboid</title>
+  <desc id="desc">Cuboid with a dashed base diagonal and a solid space diagonal.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M45 84 H215 V199 H45 Z M45 84 L103 40 H273 V155 L215 199 M215 84 L273 40"/>
+    <path d="M45 199 L103 155 H273 M103 155 V40 M45 199 L273 155" stroke-dasharray="6 5"/>
+    <path d="M45 199 L273 40" stroke-width="4"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="110" y="219">Base</text><text x="293" y="104">Height</text>
+  </g>
+</svg>

@@ -1,0 +1,838 @@
+{
+  "course": {
+    "id": "geography",
+    "title": "Pearson Edexcel International GCSE Geography",
+    "board": "Pearson Edexcel",
+    "syllabusCode": "4XGE1",
+    "examYear": 2027,
+    "syllabusUrl": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Geography/2023/specification-and-sample-assessments/international-gcse-in-geography-modular-specification.pdf",
+    "levels": [
+      {
+        "id": "standard",
+        "title": "Standard"
+      }
+    ],
+    "defaultLevelId": "standard"
+  },
+  "objectives": [
+    {
+      "id": "geography-1-1-1a",
+      "title": "1.1a: Describe two transfers and two stores in the global water cycle.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.1a"
+    },
+    {
+      "id": "geography-1-1-1b",
+      "title": "1.1b: Explain the difference between a watershed and a tributary.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.1b"
+    },
+    {
+      "id": "geography-1-1-1c",
+      "title": "1.1c: Explain how a dam and urbanisation can alter a river regime and storm hydrograph.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.1c"
+    },
+    {
+      "id": "geography-1-1-2a",
+      "title": "1.2a: Explain how slope and geology influence river erosion and sediment transport.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.2a"
+    },
+    {
+      "id": "geography-1-1-2b",
+      "title": "1.2b: Describe two downstream changes along the River Tees and explain one.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.2b"
+    },
+    {
+      "id": "geography-1-1-2c",
+      "title": "1.2c: Explain how a waterfall retreats and a meander becomes an oxbow lake.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.2c"
+    },
+    {
+      "id": "geography-1-1-3a",
+      "title": "1.3a: Explain two uses of water and why shortages can increase.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.3a"
+    },
+    {
+      "id": "geography-1-1-3b",
+      "title": "1.3b: Explain two causes of poor water quality and how clean water is supplied.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.3b"
+    },
+    {
+      "id": "geography-1-1-3c",
+      "title": "1.3c: Explain two causes of river flooding and compare flood management in London and Bangladesh.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 1.3c"
+    },
+    {
+      "id": "geography-1-2-1a",
+      "title": "2.1a: Explain longshore drift and distinguish slumping from sliding.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.1a"
+    },
+    {
+      "id": "geography-1-2-1b",
+      "title": "2.1b: Explain how geology and vegetation affect coastal change.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.1b"
+    },
+    {
+      "id": "geography-1-2-1c",
+      "title": "2.1c: Explain formation of a stack and a spit.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.1c"
+    },
+    {
+      "id": "geography-1-2-2a",
+      "title": "2.2a: Compare the locations and features of coral reefs and salt marshes.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.2a"
+    },
+    {
+      "id": "geography-1-2-2b",
+      "title": "2.2b: Explain one abiotic and one biotic feature of the Sundarbans.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.2b"
+    },
+    {
+      "id": "geography-1-2-2c",
+      "title": "2.2c: Explain two human threats to coastal ecosystems.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.2c"
+    },
+    {
+      "id": "geography-1-2-3a",
+      "title": "2.3a: Explain a conflict over coastal management.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.3a"
+    },
+    {
+      "id": "geography-1-2-3b",
+      "title": "2.3b: Explain a storm surge and two ways to reduce flood risk.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.3b"
+    },
+    {
+      "id": "geography-1-2-3c",
+      "title": "2.3c: Compare a groyne and beach replenishment, including a disadvantage of each.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 2.3c"
+    },
+    {
+      "id": "geography-1-3-1a",
+      "title": "3.1a: Compare the distribution and measurement of earthquakes and tropical cyclones.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.1a"
+    },
+    {
+      "id": "geography-1-3-1b",
+      "title": "3.1b: Explain why warm water and weak wind shear favour a tropical cyclone.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.1b"
+    },
+    {
+      "id": "geography-1-3-1c",
+      "title": "3.1c: Explain hazards at destructive and conservative plate boundaries.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.1c"
+    },
+    {
+      "id": "geography-1-3-2a",
+      "title": "3.2a: Explain two reasons people live in hazard zones.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.2a"
+    },
+    {
+      "id": "geography-1-3-2b",
+      "title": "3.2b: Explain two reasons for unequal vulnerability to hazards.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.2b"
+    },
+    {
+      "id": "geography-1-3-2c",
+      "title": "3.2c: Compare short- and long-term impacts of an earthquake, volcano and tropical cyclone.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.2c"
+    },
+    {
+      "id": "geography-1-3-3a",
+      "title": "3.3a: Explain earthquake early warning and one use of GIS in preparation.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.3a"
+    },
+    {
+      "id": "geography-1-3-3b",
+      "title": "3.3b: Compare immediate earthquake relief in Japan and Haiti.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.3b"
+    },
+    {
+      "id": "geography-1-3-3c",
+      "title": "3.3c: Explain how hazard maps and safer rebuilding reduce future earthquake risk.",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 3.3c"
+    },
+    {
+      "id": "geography-1-river-fieldwork",
+      "title": "River fieldwork",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 Section B and Appendices 4–6"
+    },
+    {
+      "id": "geography-1-coastal-fieldwork",
+      "title": "Coastal fieldwork",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 Section B and Appendices 4–6"
+    },
+    {
+      "id": "geography-1-hazardous-fieldwork",
+      "title": "Hazardous fieldwork",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 Section B and Appendices 4–6"
+    },
+    {
+      "id": "geography-1-physical-geographical-skills",
+      "title": "Physical geographical skills",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 1 Section B and Appendices 4–6"
+    },
+    {
+      "id": "geography-2-4-1a",
+      "title": "Classify employment sectors and explain patterns",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.1a"
+    },
+    {
+      "id": "geography-2-4-1b",
+      "title": "Explain location factors across sectors",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.1b"
+    },
+    {
+      "id": "geography-2-4-1c",
+      "title": "Explain causes of sector employment change",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.1c"
+    },
+    {
+      "id": "geography-2-4-2a",
+      "title": "Assess sector shifts in contrasting countries",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.2a"
+    },
+    {
+      "id": "geography-2-4-2b",
+      "title": "Explain informal employment in a named megacity",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.2b"
+    },
+    {
+      "id": "geography-2-4-2c",
+      "title": "Compare population-resource theories",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.2c"
+    },
+    {
+      "id": "geography-2-4-3a",
+      "title": "Explain patterns in energy demand and production",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.3a"
+    },
+    {
+      "id": "geography-2-4-3b",
+      "title": "Assess renewable and non-renewable energy sources",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.3b"
+    },
+    {
+      "id": "geography-2-4-3c",
+      "title": "Explain sustainable energy management",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 4.3c"
+    },
+    {
+      "id": "geography-2-5-1a",
+      "title": "Locate and describe world biomes",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.1a"
+    },
+    {
+      "id": "geography-2-5-1b",
+      "title": "Explain ecosystem goods and services",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.1b"
+    },
+    {
+      "id": "geography-2-5-1c",
+      "title": "Explain farming systems and ecosystem change",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.1c"
+    },
+    {
+      "id": "geography-2-5-2a",
+      "title": "Describe rural environment characteristics",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.2a"
+    },
+    {
+      "id": "geography-2-5-2b",
+      "title": "Explain rural change in a developed country",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.2b"
+    },
+    {
+      "id": "geography-2-5-2c",
+      "title": "Explain rural change in a developing or emerging country",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.2c"
+    },
+    {
+      "id": "geography-2-5-3a",
+      "title": "Explain farm diversification",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.3a"
+    },
+    {
+      "id": "geography-2-5-3b",
+      "title": "Evaluate sustainable rural living strategies",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.3b"
+    },
+    {
+      "id": "geography-2-5-3c",
+      "title": "Explain stakeholder roles in rural management",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 5.3c"
+    },
+    {
+      "id": "geography-2-6-1a",
+      "title": "Explain urbanisation trends and related processes",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.1a"
+    },
+    {
+      "id": "geography-2-6-1b",
+      "title": "Explain urbanisation rates and megacities",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.1b"
+    },
+    {
+      "id": "geography-2-6-1c",
+      "title": "Explain problems of rapid urbanisation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.1c"
+    },
+    {
+      "id": "geography-2-6-2a",
+      "title": "Explain factors shaping urban land use",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.2a"
+    },
+    {
+      "id": "geography-2-6-2b",
+      "title": "Explain urban challenges in a developed country",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.2b"
+    },
+    {
+      "id": "geography-2-6-2c",
+      "title": "Explain urban challenges in a developing or emerging country",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.2c"
+    },
+    {
+      "id": "geography-2-6-3a",
+      "title": "Assess rural-urban fringe development",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.3a"
+    },
+    {
+      "id": "geography-2-6-3b",
+      "title": "Evaluate sustainable urban strategies",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.3b"
+    },
+    {
+      "id": "geography-2-6-3c",
+      "title": "Explain stakeholder roles in urban management",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, topic 6.3c"
+    },
+    {
+      "id": "geography-2-human-energy-enquiry",
+      "title": "Energy fieldwork",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 2 fieldwork and Appendices 4–6"
+    },
+    {
+      "id": "geography-2-human-rural-enquiry",
+      "title": "Rural fieldwork",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 2 fieldwork and Appendices 4–6"
+    },
+    {
+      "id": "geography-2-human-urban-enquiry",
+      "title": "Urban fieldwork",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 2 fieldwork and Appendices 4–6"
+    },
+    {
+      "id": "geography-2-human-skills",
+      "title": "Human geographical skills",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "both",
+      "sourceReference": "Pearson 4XGE1 Issue 1, Unit 2 fieldwork and Appendices 4–6"
+    },
+    {
+      "id": "geography-2-7-1a",
+      "title": "Fragile environments and distribution",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.1a"
+    },
+    {
+      "id": "geography-2-7-1b",
+      "title": "Causes of desertification and deforestation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.1b"
+    },
+    {
+      "id": "geography-2-7-1c",
+      "title": "Natural and human climate change",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.1c"
+    },
+    {
+      "id": "geography-2-7-2a",
+      "title": "Impacts of desertification",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.2a"
+    },
+    {
+      "id": "geography-2-7-2b",
+      "title": "Impacts of deforestation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.2b"
+    },
+    {
+      "id": "geography-2-7-2c",
+      "title": "Impacts of climate change",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.2c"
+    },
+    {
+      "id": "geography-2-7-3a",
+      "title": "Water shortage technology",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.3a"
+    },
+    {
+      "id": "geography-2-7-3b",
+      "title": "Sustainable rainforest management",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.3b"
+    },
+    {
+      "id": "geography-2-7-3c",
+      "title": "Responses to climate change",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 7.3c"
+    },
+    {
+      "id": "geography-2-8-1a",
+      "title": "Growth of global production",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.1a"
+    },
+    {
+      "id": "geography-2-8-1b",
+      "title": "Global institutions and TNCs",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.1b"
+    },
+    {
+      "id": "geography-2-8-1c",
+      "title": "Push and pull factors",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.1c"
+    },
+    {
+      "id": "geography-2-8-2a",
+      "title": "Effects of globalisation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.2a"
+    },
+    {
+      "id": "geography-2-8-2b",
+      "title": "Effects of migration",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.2b"
+    },
+    {
+      "id": "geography-2-8-2c",
+      "title": "Tourism impacts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.2c"
+    },
+    {
+      "id": "geography-2-8-3a",
+      "title": "Geopolitical relationships",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.3a"
+    },
+    {
+      "id": "geography-2-8-3b",
+      "title": "Managing long-term migration",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.3b"
+    },
+    {
+      "id": "geography-2-8-3c",
+      "title": "Sustainable tourism approaches",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 8.3c"
+    },
+    {
+      "id": "geography-2-9-1a",
+      "title": "Defining development and welfare",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.1a"
+    },
+    {
+      "id": "geography-2-9-1b",
+      "title": "Factors affecting welfare",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.1b"
+    },
+    {
+      "id": "geography-2-9-1c",
+      "title": "Measuring development",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.1c"
+    },
+    {
+      "id": "geography-2-9-2a",
+      "title": "Uneven development patterns",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.2a"
+    },
+    {
+      "id": "geography-2-9-2b",
+      "title": "Welfare within a named country",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.2b"
+    },
+    {
+      "id": "geography-2-9-2c",
+      "title": "Demographic differences",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.2c"
+    },
+    {
+      "id": "geography-2-9-3a",
+      "title": "International strategies",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.3a"
+    },
+    {
+      "id": "geography-2-9-3b",
+      "title": "Views on the development gap",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.3b"
+    },
+    {
+      "id": "geography-2-9-3c",
+      "title": "Top-down and bottom-up projects",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Pearson 4XGE1 Issue 1, 9.3c"
+    },
+    {
+      "id": "geography-1-paper",
+      "title": "Apply physical geography in a written paper",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Pearson Edexcel International GCSE Geography (Modular), Issue 1, Unit 1 assessment information"
+    },
+    {
+      "id": "geography-2-paper",
+      "title": "Apply human geography in a written paper",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Pearson Edexcel International GCSE Geography (Modular), Issue 1, Unit 2 assessment information"
+    }
+  ]
+}

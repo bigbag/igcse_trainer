@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" role="img" aria-labelledby="title">
+<title id="title">Synthetic grayscale cell-image panels for practising structural recognition, not actual micrographs</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="16" y="34" width="231" height="234" rx="8" fill="#e6e8e8" stroke="#17283b"/>
+<rect x="268" y="34" width="232" height="234" rx="8" fill="#e6e8e8" stroke="#17283b"/>
+<rect x="520" y="34" width="224" height="234" rx="8" fill="#e6e8e8" stroke="#17283b"/>
+<text x="24" y="24" >Panel P</text>
+<text x="275" y="24" >Panel Q</text>
+<text x="528" y="24" >Panel R</text>
+<rect x="49" y="109" width="166" height="88" rx="43" fill="#8e9195" stroke="#17283b"/>
+<rect x="58" y="120" width="148" height="66" rx="31" fill="#c4c6c7" stroke="#17283b"/>
+<path d="M92 150q-5-27 22-19q15 18 38 9q22 16-5 30q-31 11-55-20Z" fill="#b1b4b4" stroke="#8c9195" stroke-width="1"/>
+<ellipse cx="87" cy="134" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<ellipse cx="99" cy="166" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<ellipse cx="132" cy="133" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<ellipse cx="175" cy="145" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<ellipse cx="185" cy="160" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<ellipse cx="147" cy="168" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<ellipse cx="105" cy="169" rx="2.7" ry="2.7" fill="#72767a" stroke="#17283b"/>
+<path d="M278 106Q330 55 425 74Q494 91 480 221Q419 260 320 231Q279 230 282 174Z" fill="#b7bbbd" stroke="#5d6468" stroke-width="2"/>
+<ellipse cx="333" cy="143" rx="37" ry="43" fill="#858b8f" stroke="#17283b"/>
+<ellipse cx="339" cy="141" rx="13" ry="14" fill="#60666d" stroke="#17283b"/>
+<ellipse cx="421" cy="186" rx="34" ry="20" fill="#d5d7d9" stroke="#17283b"/>
+<path d="M392 184q10-15 19 2t16 0t20 0" fill="none" stroke="#6a7176" stroke-width="2.8"/>
+<path d="M386 119q30 10 64-6m-60 14q32 12 58-6m-57 13q30 12 56-6" fill="none" stroke="#696f73" stroke-width="2.6"/>
+<ellipse cx="458" cy="118" rx="4" ry="4" fill="#8d969a" stroke="#17283b"/>
+<ellipse cx="462" cy="134" rx="4" ry="4" fill="#8d969a" stroke="#17283b"/>
+<ellipse cx="449" cy="145" rx="4" ry="4" fill="#8d969a" stroke="#17283b"/>
+<path d="M289 100l-4-11m19 1-3-13m16 7-4-14m20 10-3-12m20 9-2-11" fill="none" stroke="#6c7377" stroke-width="4"/>
+<rect x="543" y="65" width="181" height="176" rx="11" fill="#82898d" stroke="#17283b"/>
+<rect x="553" y="74" width="162" height="157" rx="9" fill="#bbc0c1" stroke="#17283b"/>
+<rect x="590" y="105" width="100" height="98" rx="9" fill="#e0e3e3" stroke="#17283b"/>
+<ellipse cx="571" cy="149" rx="13" ry="30" fill="#6f8288" stroke="#17283b"/>
+<path d="M564 130h13m-12 5h11m-12 16h12m-10 5h9" fill="none" stroke="#495e66" stroke-width="2.5"/>
+<ellipse cx="571" cy="193" rx="11" ry="18" fill="#8c9699" stroke="#17283b"/>
+<path d="M71 245L103 245" stroke="#17283b" fill="none"/><path d="M71 241L71 249" stroke="#17283b" fill="none"/><path d="M103 241L103 249" stroke="#17283b" fill="none"/><text x="110" y="249" font-size="13">1 µm</text>
+<path d="M331 245L374 245" stroke="#17283b" fill="none"/><path d="M331 241L331 249" stroke="#17283b" fill="none"/><path d="M374 241L374 249" stroke="#17283b" fill="none"/><text x="381" y="249" font-size="13">2 µm</text>
+<path d="M590 249L639 249" stroke="#17283b" fill="none"/><path d="M590 245L590 253" stroke="#17283b" fill="none"/><path d="M639 245L639 253" stroke="#17283b" fill="none"/><text x="646" y="253" font-size="13">5 µm</text>
+<text x="457" y="216" >X</text>
+<path d="M449 207L437 194" stroke="#17283b" fill="none"/>
+<text x="463" y="93" >Y</text>
+<path d="M457 98L439 116" stroke="#17283b" fill="none"/>
+<text x="726" y="87" >Z</text>
+<path d="M727 93L722 93" stroke="#17283b" fill="none"/>
+<text x="19" y="300" font-size="13">Original schematic panels. Contrast and boundaries imitate views used for structure identification.</text>
+</g>
+</svg>

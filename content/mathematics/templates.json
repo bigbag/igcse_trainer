@@ -1,0 +1,191 @@
+[
+  {
+    "familyId": "math-algebra-brackets",
+    "topicId": "algebra",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "sourceId": "math-original",
+    "kind": "linear-brackets",
+    "cases": [
+      {
+        "factor": 2,
+        "offset": 1,
+        "rightHandSide": 7,
+        "id": "math-algebra-brackets-a"
+      },
+      {
+        "factor": 3,
+        "offset": -2,
+        "rightHandSide": 15,
+        "id": "math-algebra-brackets-b"
+      },
+      {
+        "factor": 4,
+        "offset": 3,
+        "rightHandSide": 22,
+        "id": "math-algebra-brackets-c"
+      }
+    ]
+  },
+  {
+    "familyId": "math-geometry-pythagoras",
+    "topicId": "geometry",
+    "objectiveIds": [
+      "4MA1-F-4.8A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "sourceId": "math-original",
+    "kind": "right-triangle",
+    "cases": [
+      {
+        "legA": 6,
+        "legB": 8,
+        "id": "math-geometry-pythagoras-a"
+      },
+      {
+        "legA": 5,
+        "legB": 12,
+        "id": "math-geometry-pythagoras-b"
+      },
+      {
+        "legA": 8,
+        "legB": 15,
+        "id": "math-geometry-pythagoras-c"
+      }
+    ]
+  },
+  {
+    "familyId": "math-statistics-missing-value",
+    "topicId": "statistics",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "sourceId": "math-original",
+    "kind": "missing-mean",
+    "cases": [
+      {
+        "mean": 12,
+        "count": 5,
+        "knownSum": 47,
+        "id": "math-statistics-missing-value-a"
+      },
+      {
+        "mean": 8,
+        "count": 4,
+        "knownSum": 23,
+        "id": "math-statistics-missing-value-b"
+      },
+      {
+        "mean": 15,
+        "count": 6,
+        "knownSum": 72,
+        "id": "math-statistics-missing-value-c"
+      }
+    ]
+  },
+  {
+    "familyId": "math-rates-speed",
+    "topicId": "rates",
+    "objectiveIds": [
+      "4MA1-F-4.4F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "sourceId": "math-original",
+    "kind": "rate",
+    "cases": [
+      {
+        "distanceKm": 90,
+        "timeMinutes": 75,
+        "id": "math-rates-speed-a"
+      },
+      {
+        "distanceKm": 120,
+        "timeMinutes": 90,
+        "id": "math-rates-speed-b"
+      },
+      {
+        "distanceKm": 150,
+        "timeMinutes": 100,
+        "id": "math-rates-speed-c"
+      }
+    ]
+  },
+  {
+    "familyId": "math-finance-reverse",
+    "topicId": "finance",
+    "objectiveIds": [
+      "4MA1-F-1.6F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "sourceId": "math-original",
+    "kind": "reverse-percentage",
+    "cases": [
+      {
+        "reducedPrice": 72,
+        "discountPercent": 20,
+        "id": "math-finance-reverse-a"
+      },
+      {
+        "reducedPrice": 84,
+        "discountPercent": 30,
+        "id": "math-finance-reverse-b"
+      },
+      {
+        "reducedPrice": 100,
+        "discountPercent": 15,
+        "id": "math-finance-reverse-c"
+      }
+    ]
+  },
+  {
+    "familyId": "math-sequences-term",
+    "topicId": "sequences",
+    "objectiveIds": [
+      "4MA1-F-3.1C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "sourceId": "math-original",
+    "kind": "arithmetic-sequence",
+    "cases": [
+      {
+        "firstTerm": 4,
+        "difference": 3,
+        "termNumber": 12,
+        "id": "math-sequences-term-a"
+      },
+      {
+        "firstTerm": 30,
+        "difference": -2,
+        "termNumber": 8,
+        "id": "math-sequences-term-b"
+      },
+      {
+        "firstTerm": -5,
+        "difference": 4,
+        "termNumber": 10,
+        "id": "math-sequences-term-c"
+      }
+    ]
+  }
+]

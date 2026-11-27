@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 235" role="img" aria-labelledby="title">
+<title id="title">Simulated spirogram</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="13" y="16" >Volume (L)</text><path d="M76 26L76 189" stroke="#17283b" fill="none"/><path d="M76 189L653 189" stroke="#17283b" fill="none"/><path d="M76 30L640 30" stroke="#9facb9" stroke-dasharray="5 5" fill="none"/><path d="M76 109L640 109" stroke="#9facb9" stroke-dasharray="5 5" fill="none"/><path d="M76 128L640 128" stroke="#9facb9" stroke-dasharray="5 5" fill="none"/><path d="M76 180L640 180" stroke="#9facb9" stroke-dasharray="5 5" fill="none"/><text x="38" y="35" >5.0</text><text x="38" y="114" >3.0</text><text x="38" y="133" >2.5</text><text x="38" y="185" >1.2</text><path d="M79 128Q102 92 125 128Q148 92 171 128Q194 92 217 128Q240 92 263 128C292 125 304 30 352 30C402 30 427 180 484 180C559 180 543 104 590 110Q616 110 640 128" fill="none" stroke="#255278" stroke-width="3"/><text x="88" y="217" >Quiet breathing</text><text x="303" y="217" >Maximum breath in and out</text><text x="563" y="217" >Time →</text>
+</g>
+</svg>

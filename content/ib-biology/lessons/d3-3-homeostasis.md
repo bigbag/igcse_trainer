@@ -1,0 +1,21 @@
+# Homeostasis
+
+Homeostasis keeps variables such as temperature, blood pH, glucose and osmotic concentration within functional limits despite changing inputs. A sensor detects a change, a control system coordinates and an effector acts. In negative feedback, the response opposes the initial change whether the variable has risen or fallen. Feedback need not produce exactly a fixed value at all times. Positive feedback instead reinforces change and is not generally used to stabilise a variable.
+
+## Blood glucose and temperature
+
+Pancreatic beta cells release insulin when glucose rises. Blood carries the hormone to target tissues. In appropriate cells it promotes uptake and can support glycogen formation, reducing blood glucose. When glucose is low, pancreatic alpha cells secrete glucagon; liver glycogen breakdown and glucose production can help raise blood glucose. The return toward the operating range reduces the stimulus. Insulin and glucagon do not act in identical tissues or with identical effects.
+
+In type 1 diabetes an autoimmune process destroys many insulin-producing beta cells; insulin replacement is usually required. In type 2 diabetes tissues respond less effectively to insulin and beta-cell function can also decline. Risk depends on multiple factors, including family history, activity and age. Some type 2 risk can be reduced by population-level and individual measures such as support for activity and healthy food; treatment can include monitoring, nutrition, activity and medicines under medical guidance. Type 1 is not explained by a person's food choices. This lesson does not give clinical instructions.
+
+Peripheral sensors detect skin temperature and the hypothalamus integrates this input with central conditions. If too warm, skin vessels tend to dilate and sweating can increase cooling by evaporation. If too cold, vasoconstriction reduces heat loss, muscles can shiver and brown adipose tissue can release heat through uncoupled respiration. A hypothalamus–pituitary–thyroid pathway can alter metabolic heat production through thyroid hormones such as thyroxine, rather than acting as the fastest response to every change. Hair erection can trap an insulating layer in furry mammals; it has limited effect in humans. Behaviour such as moving to shade or adding clothing also affects heat exchange.
+
+## Higher level: renal control and distribution of blood
+
+Osmoregulation stabilises osmotic concentration, expressed in units such as osmol L⁻¹. Excretion removes metabolic wastes. The kidney does both. Blood pressure at the glomerulus drives ultrafiltration into Bowman's capsule. Water and small dissolved substances enter the filtrate; blood cells and most large proteins stay in blood. The proximal tubule reabsorbs water and useful solutes, such as glucose and ions under typical conditions. Unwanted solutes and regulated excess water can leave in urine. Filtrate early in the nephron is not identical to finished urine.
+
+![Model nephron with filtration, proximal reabsorption, ascending ion transport and collecting-duct water reabsorption.](assets/nephron-and-adh.svg)
+
+Active transport of salts from parts of the ascending limb helps create a concentrated medulla. That limb is relatively impermeable to water. The gradient supports water reabsorption from collecting ducts. If blood osmotic concentration rises, hypothalamic osmoreceptors help increase release of antidiuretic hormone (ADH) from the posterior pituitary. ADH promotes insertion of aquaporins into collecting-duct cell membranes, increasing water reabsorption and usually producing smaller volumes of more concentrated urine. When ADH falls, fewer channels remain at the surface. The response opposes loss of body water.
+
+At wakeful rest, gut and kidneys receive a substantial share of blood, the brain maintains supply and skeletal muscles use less than during hard exercise. In vigorous activity cardiac output increases and a much larger share goes to active muscle. Gut and kidney shares can fall, while brain flow is comparatively maintained. During sleep total demand and circulation differ from vigorous activity, with low resting muscle demand and ongoing brain and organ perfusion. A percentage share can fall even while absolute flow changes less if total output increases. Do not infer medical status from the example.

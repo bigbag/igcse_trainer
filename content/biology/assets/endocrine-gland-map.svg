@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 665 271" role="img" aria-labelledby="title">
+<title id="title">Two schematic body outlines show adrenal glands, pancreas, testes and ovaries</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M115 25v20q-3 13-39 18q-34 3-43 40l31 7l16-29l-1 86q1 27-10 50h139q-11-25-10-50l-1-86l16 29l31-7q-8-37-43-40q-34-5-39-18V25Z" fill="#edf0e8" stroke="#657181" stroke-width="1.6"/>
+<path d="M399 25v20q-3 13-39 18q-34 3-43 40l31 7l16-29l-1 86q1 27-10 50h139q-11-25-10-50l-1-86l16 29l31-7q-8-37-43-40q-34-5-39-18V25Z" fill="#edf0e8" stroke="#657181" stroke-width="1.6"/>
+<ellipse cx="96" cy="113" rx="16" ry="21" fill="#c5908c" stroke="#17283b"/><ellipse cx="164" cy="113" rx="16" ry="21" fill="#c5908c" stroke="#17283b"/><path d="M82 99q11-22 28-12l4 12z" fill="#e1b776" stroke="#17283b" stroke-width="1.5"/><path d="M150 99q11-22 28-12l3 12z" fill="#e1b776" stroke="#17283b" stroke-width="1.5"/><path d="M101 121q32-14 66 0q-25 17-61 13z" fill="#d6a16b" stroke="#17283b" stroke-width="1.5"/>
+<ellipse cx="380" cy="113" rx="16" ry="21" fill="#c5908c" stroke="#17283b"/><ellipse cx="448" cy="113" rx="16" ry="21" fill="#c5908c" stroke="#17283b"/><path d="M366 99q11-22 28-12l4 12z" fill="#e1b776" stroke="#17283b" stroke-width="1.5"/><path d="M434 99q11-22 28-12l3 12z" fill="#e1b776" stroke="#17283b" stroke-width="1.5"/><path d="M385 121q32-14 66 0q-25 17-61 13z" fill="#d6a16b" stroke="#17283b" stroke-width="1.5"/>
+<ellipse cx="120" cy="191" rx="10" ry="14" fill="#c591ab" stroke="#17283b"/>
+<ellipse cx="144" cy="191" rx="10" ry="14" fill="#c591ab" stroke="#17283b"/>
+<ellipse cx="380" cy="178" rx="11" ry="7" fill="#c591ab" stroke="#17283b"/>
+<ellipse cx="446" cy="178" rx="11" ry="7" fill="#c591ab" stroke="#17283b"/>
+<path d="M392 178q20 14 42 0M414 179v23" fill="none" stroke="#ad7893" stroke-width="3"/>
+<path d="M220 81L170 91" stroke="#17283b" fill="none"/><text x="225" y="86" >A</text>
+<path d="M224 121L151 126" stroke="#17283b" fill="none"/><text x="229" y="126" >B</text>
+<path d="M212 182L153 192" stroke="#17283b" fill="none"/><text x="217" y="187" >C</text>
+<path d="M504 169L456 177" stroke="#17283b" fill="none"/><text x="509" y="174" >D</text>
+<text x="55" y="249" >Typical male anatomy</text>
+<text x="359" y="249" >Typical female anatomy</text>
+</g>
+</svg>

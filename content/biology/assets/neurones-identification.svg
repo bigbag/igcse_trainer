@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" role="img" aria-labelledby="title">
+<title id="title">Three numbered neurone forms</title>
+<g fill="none" stroke="#17283b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 75L190 75 M190 75L260 75 M260 75L505 75 M505 75l40 -25 M505 75l40 25 M60 75L35 55 M60 75L35 95 M190 75L190 53"/><circle cx="190" cy="35" r="18" fill="#f5d6ae"/><circle cx="190" cy="35" r="5"/>
+<path d="M70 170L115 170 M70 170L45 150 M70 170L45 190 M115 170L155 170 M195 170L235 170 M235 170L260 150 M235 170L260 190"/><circle cx="175" cy="170" r="20" fill="#f5d6ae"/><circle cx="175" cy="170" r="6"/>
+<path d="M90 275L65 250 M90 275L60 275 M90 275L65 300 M130 275L530 275 M530 275L565 250 M530 275L565 300"/><circle cx="110" cy="275" r="20" fill="#f5d6ae"/><circle cx="110" cy="275" r="6"/>
+</g><g font-family="system-ui,sans-serif" font-size="22" fill="#17283b"><text x="12" y="35">1</text><text x="12" y="145">2</text><text x="12" y="250">3</text></g></svg>

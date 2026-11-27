@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 615 251" role="img" aria-labelledby="title">
+<title id="title">A simplified grass floret with dangling anthers and exposed feathery stigmas</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M277 219Q233 201 235 117Q262 144 278 181Q293 145 313 119Q320 188 277 219Z" fill="#e5deb0" stroke="#70613d" stroke-width="2"/>
+<path d="M277 222v-60m1 8q-62-54-66-89m65 84q55-48 70-89" fill="none" stroke="#70613d" stroke-width="3"/>
+<path d="M212 79q-18 -5 -31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M207 88q-18 -5 -31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M202 97q-18 -5 -31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M197 106q-18 -5 -31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M192 115q-18 -5 -31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M187 124q-18 -5 -31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/>
+<path d="M347 77q18 -5 31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M352 86q18 -5 31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M357 95q18 -5 31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M362 104q18 -5 31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M367 113q18 -5 31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/><path d="M372 122q18 -5 31 -20" fill="none" stroke="#8e6a81" stroke-width="2"/>
+<path d="M272 170q-89-5-98 24m102-20q96-45 107-4" fill="none" stroke="#827145" stroke-width="2"/>
+<ellipse cx="173" cy="202" rx="8" ry="14" fill="#c5965e" stroke="#17283b"/>
+<ellipse cx="385" cy="176" rx="8" ry="14" fill="#c5965e" stroke="#17283b"/>
+<text x="11" y="64" >Feathery stigma</text>
+<path d="M137 63L205 86" stroke="#17283b" fill="none"/>
+<text x="418" y="181" >Exposed anther</text>
+<path d="M414 176L394 176" stroke="#17283b" fill="none"/>
+<text x="313" y="223" >Small bracts</text>
+<path d="M307 219L291 209" stroke="#17283b" fill="none"/>
+</g>
+</svg>

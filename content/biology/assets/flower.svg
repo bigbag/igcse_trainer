@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Longitudinal section of a flower</title>
+  <desc id="desc">A points to the tip of the central structure, B to an oval on a thin stalk, C to the enlarged base of the central structure, and D to a small oval inside it.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M160 205 V174 M144 174 C117 161 131 138 152 127 V68 M176 174 C203 161 189 138 168 127 V68 M144 174 H176 M152 68 C134 64 134 48 144 49 C152 40 168 40 176 49 C186 48 186 64 168 68 Z"/>
+    <path d="M136 155 C89 158 59 104 66 71 C94 77 119 102 136 132 M184 155 C231 158 261 104 254 71 C226 77 201 102 184 132 M141 168 Q115 177 89 154 Q116 157 132 150 M179 168 Q205 177 231 154 Q204 157 188 150"/>
+    <path d="M138 149 Q120 121 112 99 M182 149 Q200 121 208 99"/>
+    <ellipse cx="110" cy="88" rx="10" ry="12"/><ellipse cx="210" cy="88" rx="10" ry="12"/>
+    <ellipse cx="152" cy="150" rx="5" ry="7"/><ellipse cx="168" cy="150" rx="5" ry="7"/>
+    <path d="M160 43 V28 H208 M100 88 H39 M187 164 H270 M152 157 L114 194 H69"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="219" y="33">A</text><text x="28" y="93">B</text><text x="281" y="169">C</text><text x="57" y="199">D</text>
+  </g>
+</svg>

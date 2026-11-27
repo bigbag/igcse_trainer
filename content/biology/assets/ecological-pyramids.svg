@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 241" role="img" aria-labelledby="title">
+<title id="title">Pyramids of number, dry biomass and energy flow for a tree food chain</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b">
+<text x="12" y="26" >Numbers</text>
+<text x="235" y="26" >Dry biomass (kg)</text>
+<text x="462" y="26" >Energy (kJ / m² / year)</text>
+<rect x="96.71666666666667" y="161" width="2.5666666666666664" height="25" rx="0" fill="#9cba8b"/><text x="195" y="179" text-anchor="middle">1</text><rect x="21" y="115" width="154" height="25" rx="0" fill="#dbb57e"/><text x="195" y="133" text-anchor="middle">60</text><rect x="87.73333333333333" y="69" width="20.53333333333333" height="25" rx="0" fill="#c499ab"/><text x="195" y="87" text-anchor="middle">8</text>
+<rect x="252" y="161" width="154" height="25" rx="0" fill="#9cba8b"/><text x="426" y="179" text-anchor="middle">450</text><rect x="327.97333333333336" y="115" width="2.0533333333333337" height="25" rx="0" fill="#dbb57e"/><text x="426" y="133" text-anchor="middle">6</text><rect x="328.7946666667" y="69" width="0.4106666667" height="25" rx="0" fill="#c499ab"/><text x="426" y="87" text-anchor="middle">1.2</text>
+<rect x="486" y="161" width="154" height="25" rx="0" fill="#9cba8b"/><text x="672" y="179" text-anchor="middle">12 500</text><rect x="556.224" y="115" width="13.552" height="25" rx="0" fill="#dbb57e"/><text x="672" y="133" text-anchor="middle">1 100</text><rect x="561.8912" y="69" width="2.2176" height="25" rx="0" fill="#c499ab"/><text x="672" y="87" text-anchor="middle">180</text>
+<text x="15" y="225" font-size="14">Bar order: producer at base → herbivorous insects → insect-eating birds.</text>
+</g>
+</svg>

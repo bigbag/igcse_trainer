@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Triangle ABC</title>
+  <desc id="desc">Triangle ABC. Side a is opposite A, side b opposite B, and side c opposite C.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M98 36 L36 188 H282 Z"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="94" y="25">A</text><text x="25" y="204">B</text><text x="295" y="204">C</text><text x="159" y="211">a</text><text x="207" y="107">b</text><text x="55" y="106">c</text>
+  </g>
+</svg>

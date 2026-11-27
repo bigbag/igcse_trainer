@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 290" role="img" aria-labelledby="title desc">
+  <title id="title">Region with three straight boundaries</title>
+  <desc id="desc">A shaded triangle on coordinate axes has vertices at (0, 1), (0, 5) and (4, 1). A solid horizontal boundary is labelled y = 1. A solid sloping boundary is labelled x + y = 5. The third boundary is the vertical axis.</desc>
+  <g fill="none" stroke="currentColor">
+    <path d="M60 84H300 M60 124H300 M60 164H300 M60 204H300 M60 244H300 M100 44V244 M140 44V244 M180 44V244 M220 44V244 M260 44V244" opacity=".18"/>
+    <path d="M60 204V44L220 204Z" fill="currentColor" opacity=".19"/>
+    <path d="M60 24V244H320 M55 204H300 M60 44L260 244" stroke-width="2"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle">
+    <text x="49" y="263">0</text><text x="100" y="263">1</text><text x="140" y="263">2</text><text x="180" y="263">3</text><text x="220" y="263">4</text><text x="260" y="263">5</text><text x="314" y="266">x</text>
+    <text x="39" y="209">1</text><text x="39" y="169">2</text><text x="39" y="129">3</text><text x="39" y="89">4</text><text x="39" y="49">5</text><text x="43" y="27">y</text>
+    <text x="282" y="195">y = 1</text><text x="197" y="130">x + y = 5</text>
+  </g>
+</svg>

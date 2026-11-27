@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.superpowers/
+tmp/
+public/data/
+/.generated/
+.env
+.env.*

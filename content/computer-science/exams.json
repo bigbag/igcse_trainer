@@ -1,0 +1,169 @@
+[
+  {
+    "id": "cs-paper-1",
+    "title": "Paper 1: Computer Systems — timed practice",
+    "levelId": "standard",
+    "durationMinutes": 30,
+    "paperTopicId": "paper-1",
+    "sections": [
+      {
+        "title": "Data representation",
+        "count": 4,
+        "familyIds": [
+          "cs-binary-data",
+          "cs-bases",
+          "cs-convert",
+          "cs-hex-use",
+          "cs-add",
+          "cs-overflow",
+          "cs-shift",
+          "cs-twos-complement",
+          "cs-text",
+          "cs-sampling",
+          "cs-image",
+          "cs-units",
+          "cs-size",
+          "cs-compression-purpose",
+          "cs-compression-method"
+        ]
+      },
+      {
+        "title": "Data transmission",
+        "count": 4,
+        "familyIds": [
+          "cs-packetisation",
+          "cs-packet-parts",
+          "cs-routing",
+          "cs-transmission-types",
+          "cs-usb",
+          "cs-errors",
+          "cs-error-checks",
+          "cs-check-digit",
+          "cs-arq",
+          "cs-encryption-purpose",
+          "cs-encryption-keys"
+        ]
+      },
+      {
+        "title": "Hardware",
+        "count": 4,
+        "familyIds": [
+          "cs-systems-3-1-1a",
+          "cs-systems-3-1-1b",
+          "cs-systems-3-1-2a",
+          "cs-systems-3-1-3",
+          "cs-systems-3-1-4",
+          "cs-systems-3-1-5",
+          "cs-systems-3-2-1",
+          "cs-systems-3-2-2",
+          "cs-systems-3-2-3a",
+          "cs-systems-3-2-3b",
+          "cs-systems-3-3-1",
+          "cs-systems-3-3-2",
+          "cs-systems-3-3-3",
+          "cs-systems-3-3-4",
+          "cs-systems-3-3-5",
+          "cs-systems-3-4-1",
+          "cs-systems-3-4-2",
+          "cs-systems-3-4-3a",
+          "cs-systems-3-4-3b",
+          "cs-systems-3-4-4"
+        ]
+      },
+      {
+        "title": "Software",
+        "count": 3,
+        "familyIds": [
+          "cs-systems-4-1-1",
+          "cs-systems-4-1-2",
+          "cs-systems-4-1-3",
+          "cs-systems-4-1-4",
+          "cs-systems-4-2-2",
+          "cs-systems-4-2-3",
+          "cs-systems-4-2-5"
+        ]
+      },
+      {
+        "title": "The internet and its uses",
+        "count": 3,
+        "familyIds": [
+          "cs-networks-web",
+          "cs-networks-url",
+          "cs-networks-http",
+          "cs-networks-browser",
+          "cs-networks-cookies",
+          "cs-networks-currency",
+          "cs-networks-blockchain",
+          "cs-networks-threat"
+        ]
+      },
+      {
+        "title": "Automated and emerging technologies",
+        "count": 2,
+        "familyIds": [
+          "cs-networks-automation",
+          "cs-networks-robotics",
+          "cs-networks-robot",
+          "cs-networks-ai-meaning",
+          "cs-networks-ai-process"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cs-paper-2",
+    "title": "Paper 2: Algorithms, Programming and Logic — timed practice",
+    "levelId": "standard",
+    "durationMinutes": 30,
+    "paperTopicId": "paper-2",
+    "sections": [
+      {
+        "title": "Algorithm design",
+        "count": 6,
+        "familyIds": [
+          "cs-system-subsystems",
+          "cs-validation-checks",
+          "cs-verification",
+          "cs-test-data",
+          "cs-trace-total",
+          "cs-trace-count"
+        ]
+      },
+      {
+        "title": "Programming",
+        "count": 9,
+        "familyIds": [
+          "cs-program-types",
+          "cs-string-functions",
+          "cs-operators",
+          "cs-subroutines",
+          "cs-variable-scope",
+          "cs-library-routines",
+          "cs-round-precision",
+          "cs-array-index",
+          "cs-files-purpose",
+          "cs-div-integer",
+          "cs-random-range"
+        ]
+      },
+      {
+        "title": "Databases",
+        "count": 2,
+        "familyIds": [
+          "cs-database-types",
+          "cs-primary-key"
+        ]
+      },
+      {
+        "title": "Boolean logic",
+        "count": 3,
+        "familyIds": [
+          "cs-gate-symbols",
+          "cs-gate-truth",
+          "cs-truth-table",
+          "cs-gate-nor"
+        ]
+      }
+    ]
+  }
+]

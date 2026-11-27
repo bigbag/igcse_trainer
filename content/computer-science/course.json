@@ -1,0 +1,1090 @@
+{
+  "course": {
+    "id": "computer-science",
+    "title": "Cambridge IGCSE Computer Science",
+    "board": "Cambridge International",
+    "syllabusCode": "0478",
+    "examYear": 2027,
+    "syllabusUrl": "https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf",
+    "levels": [
+      {
+        "id": "standard",
+        "title": "Standard"
+      }
+    ],
+    "defaultLevelId": "standard"
+  },
+  "objectives": [
+    {
+      "id": "0478-1.1.1",
+      "title": "Binary representation of all data",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.2a",
+      "title": "Denary, binary and hexadecimal bases",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.2a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.2b",
+      "title": "Conversions between positive denary, binary and hexadecimal integers up to 16 bits",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.2b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.3",
+      "title": "Uses and benefits of hexadecimal",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.4a",
+      "title": "Adding positive 8-bit integers",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.4a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.4b",
+      "title": "Overflow",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.4b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.5",
+      "title": "Logical shifts and effects",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.5; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.1.6",
+      "title": "8-bit two's complement conversions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.1.6; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.2.1",
+      "title": "Text, ASCII and Unicode",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.2.2",
+      "title": "Sound sampling, sample rate and resolution",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.2.3",
+      "title": "Image pixels, resolution and colour depth",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.2.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.3.1",
+      "title": "Storage units bit through EiB",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.3.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.3.2",
+      "title": "Image and sound file-size calculations using 1024",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.3.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.3.3",
+      "title": "Purpose and benefits of compression",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.3.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-1.3.4",
+      "title": "Lossy and lossless compression including RLE",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 1.3.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.1.1a",
+      "title": "Packetisation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.1.1a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.1.1b",
+      "title": "Packet header, payload and trailer",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.1.1b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.1.1c",
+      "title": "Packet switching, routing and reassembly",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.1.1c; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.1.2a",
+      "title": "Serial, parallel, simplex, half-duplex and full-duplex",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.1.2a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.1.2b",
+      "title": "Evaluate transmission methods for a context",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.1.2b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.1.3",
+      "title": "USB use, benefits and drawbacks",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.1.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.2.1",
+      "title": "Transmission error causes",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.2.2",
+      "title": "Parity byte and block, checksum and echo checks",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.2.3",
+      "title": "Check digits, ISBN and barcodes",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.2.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.2.4",
+      "title": "ARQ, acknowledgements and timeouts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.2.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.3.1",
+      "title": "Encryption purpose",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.3.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-2.3.2",
+      "title": "Symmetric and asymmetric encryption, public and private keys",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 2.3.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.1a",
+      "title": "CPU role",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.1a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.1b",
+      "title": "Microprocessor",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.1b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.2a",
+      "title": "Von Neumann CPU units, registers and buses",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.2a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.2b",
+      "title": "Describe fetch–decode–execute and component roles",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.2b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.3",
+      "title": "Cores, cache, clock and performance",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.4",
+      "title": "Instruction set",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.1.5",
+      "title": "Embedded systems",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.1.5; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.2.1",
+      "title": "Input devices and operation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.2.2",
+      "title": "Output devices and operation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.2.3a",
+      "title": "Sensor purpose",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.2.3a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.2.3b",
+      "title": "Sensor data and suitability",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.2.3b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.3.1",
+      "title": "Primary storage, RAM and ROM",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.3.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.3.2",
+      "title": "Secondary storage",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.3.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.3.3",
+      "title": "Magnetic, optical and solid-state storage",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.3.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.3.4",
+      "title": "Virtual memory",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.3.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.3.5",
+      "title": "Cloud storage",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.3.5; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.3.6",
+      "title": "Evaluate cloud and local storage",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.3.6; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.4.1",
+      "title": "NIC",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.4.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.4.2",
+      "title": "MAC address and structure",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.4.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.4.3a",
+      "title": "IP addresses, static and dynamic",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.4.3a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.4.3b",
+      "title": "IPv4 and IPv6",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.4.3b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-3.4.4",
+      "title": "Router",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 3.4.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.1.1",
+      "title": "System and application software",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.1.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.1.2",
+      "title": "Operating system functions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.1.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.1.3",
+      "title": "Hardware, firmware, operating system and application",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.1.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.1.4",
+      "title": "Interrupts and interrupt service routines",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.1.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.2.1",
+      "title": "Evaluate high- and low-level languages",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.2.2",
+      "title": "Assembly and assembler",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.2.3",
+      "title": "Compiler and interpreter operation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.2.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.2.4",
+      "title": "Evaluate compiler and interpreter",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.2.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-4.2.5",
+      "title": "IDE functions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 4.2.5; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.1.1",
+      "title": "Internet and web",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.1.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.1.2",
+      "title": "URL",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.1.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.1.3",
+      "title": "HTTP and HTTPS",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.1.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.1.4",
+      "title": "Browser functions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.1.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.1.5",
+      "title": "Describe retrieval of a web page using DNS and HTML",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.1.5; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.1.6",
+      "title": "Session and persistent cookies",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.1.6; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.2.1",
+      "title": "Digital currency",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.2.2",
+      "title": "Blockchain transaction ledger",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.3.1",
+      "title": "Recognise security threats and their aims; defensive treatment only",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.3.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-5.3.2",
+      "title": "Explain defensive controls in context",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 5.3.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.1.1",
+      "title": "Sensors, microprocessor and actuators in an automated system",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.1.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.1.2",
+      "title": "Evaluate automated systems in context",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.1.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.2.1",
+      "title": "Robotics meaning",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.2.2",
+      "title": "Robot characteristics",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.2.3",
+      "title": "Evaluate robot roles and consequences",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.2.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.3.1",
+      "title": "Meaning of artificial intelligence",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.3.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.3.2",
+      "title": "AI data, rules, reasoning and possible adaptation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.3.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-6.3.3",
+      "title": "Explain expert system components and machine learning operation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 6.3.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.1",
+      "title": "Development life cycle: analysis, design, coding and testing",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.2a",
+      "title": "Systems and subsystems",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.2a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.2b",
+      "title": "Decompose inputs, processes, outputs and storage",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.2b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.2c",
+      "title": "Construct structure diagrams, flowcharts and pseudocode",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.2c; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.3",
+      "title": "Explain an algorithm's purpose and processes",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.4",
+      "title": "Linear search, bubble sort, totals, counts, extrema and averages",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.5a",
+      "title": "Validation including range, length, type, presence, format and check digit",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.5a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.5b",
+      "title": "Verification by visual check and double entry",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.5b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.6",
+      "title": "Normal, abnormal, extreme and boundary test data",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.6; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.7",
+      "title": "Trace tables, variables, outputs and prompts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.7; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.8",
+      "title": "Identify and correct algorithm errors",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.8; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-7.9",
+      "title": "Write and amend algorithms, flowcharts and pseudocode",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 7.9; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.1",
+      "title": "Declare and use variables and constants",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.2",
+      "title": "Integer, real, char, string and Boolean",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.3",
+      "title": "Input and output",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.4a",
+      "title": "Sequence",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.4a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.4b",
+      "title": "IF and CASE selection",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.4b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.4c",
+      "title": "Count-controlled, pre-condition and post-condition iteration",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.4c; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.4d",
+      "title": "Totalling and counting",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.4d; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.4e",
+      "title": "LENGTH, SUBSTRING, UCASE and LCASE",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.4e; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.4f",
+      "title": "Arithmetic, relational and logical operators",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.4f; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.5",
+      "title": "Nested selection and iteration, at most three levels",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.5; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.6a",
+      "title": "Procedures, functions and parameters",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.6a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.6b",
+      "title": "Define and use procedures and functions with up to three parameters",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.6b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.6c",
+      "title": "Local and global variables",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.6c; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.7",
+      "title": "MOD, DIV, ROUND(expression, places) and RANDOM(); version 6 uses decimal places",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.7; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.1.8",
+      "title": "Maintainability, identifiers, comments and subroutines",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.1.8; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.2.1",
+      "title": "Declare and use 1D and 2D arrays",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.2.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.2.2",
+      "title": "Indexes in arrays",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.2.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.2.3",
+      "title": "Read and write arrays using nested iteration",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.2.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.3.1",
+      "title": "Purpose of files",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.3.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-8.3.2",
+      "title": "Open, close, read and write files",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 8.3.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-9.1",
+      "title": "Define a single-table database with fields, records and validation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 9.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-9.2",
+      "title": "Database data types",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 9.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-9.3",
+      "title": "Primary key",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 9.3; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-9.4",
+      "title": "Read, understand and complete single-table SQL including SELECT, WHERE, ORDER BY, SUM and COUNT",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 9.4; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-10.1",
+      "title": "Standard logic gate symbols",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 10.1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-10.2",
+      "title": "NOT, AND, OR, NAND, NOR and XOR truth functions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 10.2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-10.3a",
+      "title": "Draw unsimplified circuits from statement, expression or truth table",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 10.3a; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-10.3b",
+      "title": "Complete truth tables from statement, expression or circuit",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 10.3b; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-10.3c",
+      "title": "Write expressions from statement, circuit or truth table",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, 10.3c; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-paper-1",
+      "title": "Original 75-mark compulsory written paper",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, paper-1; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0478-paper-2",
+      "title": "Original 75-mark compulsory written paper and 15-mark scenario",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge IGCSE Computer Science 0478, 2026–2028 version 6, paper-2; https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf"
+    }
+  ]
+}

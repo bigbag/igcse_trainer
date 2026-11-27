@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 319" role="img" aria-labelledby="title">
+<title id="title">Unscaled models of a Gram-positive prokaryote and a typical animal eukaryotic cell</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="84" y="27" >Prokaryotic cell</text>
+<text x="419" y="27" >Eukaryotic animal cell</text>
+<rect x="53" y="89" width="258" height="109" rx="56" fill="#bdd2b2" stroke="#17283b"/>
+<rect x="63" y="98" width="239" height="91" rx="46" fill="#e9efe1" stroke="#17283b"/>
+<path d="M101 152q-13-36 30-33q23 2 21 14q-8 23 19 19q16-2 20 8q-7 19-36 13q-31-20-54-21Z" fill="none" stroke="#675282" stroke-width="2.8"/>
+<ellipse cx="103" cy="122" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="157" cy="119" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="207" cy="132" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="213" cy="155" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="225" cy="143" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="232" cy="167" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="252" cy="137" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="278" cy="142" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="91" cy="155" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<ellipse cx="114" cy="181" rx="2.2" ry="2.2" fill="#375375" stroke="#17283b"/>
+<path d="M397 113Q441 54 520 81Q604 64 652 137Q691 202 640 248Q570 288 477 261Q389 260 382 195Q367 149 397 113Z" fill="#e7eef4" stroke="#17283b" stroke-width="2"/>
+<ellipse cx="478" cy="156" rx="51" ry="48" fill="#d4cae7" stroke="#17283b"/>
+<ellipse cx="478" cy="156" rx="45" ry="42" fill="#ede5f2" stroke="#17283b"/>
+<ellipse cx="470" cy="146" rx="11" ry="10" fill="#9d82b3" stroke="#17283b"/>
+<ellipse cx="454" cy="115" rx="2.8" ry="2.8" fill="#705b89" stroke="#17283b"/>
+<ellipse cx="507" cy="125" rx="2.8" ry="2.8" fill="#705b89" stroke="#17283b"/>
+<ellipse cx="524" cy="157" rx="2.8" ry="2.8" fill="#705b89" stroke="#17283b"/>
+<ellipse cx="445" cy="185" rx="2.8" ry="2.8" fill="#705b89" stroke="#17283b"/>
+<ellipse cx="585" cy="204" rx="38" ry="19" fill="#f0d9b9" stroke="#17283b"/>
+<path d="M556 205q6-14 16 0t16 0t16 0t9 0" fill="none" stroke="#9a6e53" stroke-width="2"/>
+<path d="M536 113q30 10 59-8m-56 17q32 12 62-5m-63 15q30 13 67-6m-66 17q28 9 62-6" fill="none" stroke="#817398" stroke-width="2.7"/>
+<ellipse cx="547" cy="116" rx="1.7" ry="1.7" fill="#68607d" stroke="#17283b"/>
+<ellipse cx="560" cy="120" rx="1.7" ry="1.7" fill="#68607d" stroke="#17283b"/>
+<ellipse cx="573" cy="112" rx="1.7" ry="1.7" fill="#68607d" stroke="#17283b"/>
+<ellipse cx="568" cy="136" rx="1.7" ry="1.7" fill="#68607d" stroke="#17283b"/>
+<ellipse cx="593" cy="128" rx="1.7" ry="1.7" fill="#68607d" stroke="#17283b"/>
+<path d="M603 151q17-2 29-13m-29 21q20-1 32-13m-26 22q18-1 28-12" fill="none" stroke="#709082" stroke-width="2.8"/>
+<ellipse cx="646" cy="137" rx="4.5" ry="4.5" fill="#759083" stroke="#17283b"/>
+<ellipse cx="645" cy="164" rx="4.5" ry="4.5" fill="#759083" stroke="#17283b"/>
+<path d="M217 67L177 89" stroke="#17283b" fill="none"/><text x="222" y="72" >Thick wall</text>
+<text x="9" y="221" >Cell membrane</text>
+<path d="M125 214L87 171" stroke="#17283b" fill="none"/>
+<text x="14" y="255" >DNA in nucleoid</text>
+<path d="M136 242L133 154" stroke="#17283b" fill="none"/>
+<text x="188" y="240" >70S ribosomes</text>
+<path d="M240 226L231 171" stroke="#17283b" fill="none"/>
+<text x="332" y="79" >Nucleus</text>
+<path d="M391 75L439 126" stroke="#17283b" fill="none"/>
+<path d="M616 77L595 120" stroke="#17283b" fill="none"/><text x="621" y="82" >Rough ER</text>
+<path d="M664 122L638 147" stroke="#17283b" fill="none"/><text x="669" y="127" >Golgi</text>
+<path d="M625 270L601 219" stroke="#17283b" fill="none"/><text x="630" y="275" >Mitochondrion</text>
+<text x="375" y="288" font-size="13">Separate membrane-bound compartments</text>
+</g>
+</svg>

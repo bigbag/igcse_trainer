@@ -1,0 +1,266 @@
+[
+  {
+    "id": "biology-core-practice",
+    "title": "Biology Core — Paper 1-style mock",
+    "levelId": "core",
+    "durationMinutes": 45,
+    "sections": [
+      {
+        "title": "Cells and biological processes",
+        "familyIds": [
+          "bio-shared-features",
+          "bio-species-and-offspring",
+          "bio-vertebrate-group-features",
+          "bio-plant-animal-structures",
+          "bio-compare-cell-diagram-labels",
+          "bio-diffusion-variable-data",
+          "bio-new-cells-from-division",
+          "bio-water-as-solvent",
+          "bio-read-five-food-tests",
+          "bio-elements-in-food-molecules",
+          "bio-reaction-rate-and-life",
+          "bio-enzymes-in-metabolism",
+          "bio-follow-two-way-keys",
+          "bio-plant-tissue-mass-trend",
+          "bio-turgor-support",
+          "bio-catalyst-definition",
+          "bio-osmosis-in-living-cells"
+        ],
+        "count": 10
+      },
+      {
+        "title": "Plants and human systems",
+        "familyIds": [
+          "bio-label-dicot-leaf",
+          "bio-indicator-light-dark",
+          "bio-photosynthesis-controls",
+          "bio-stain-traces-water-path",
+          "bio-trace-the-water-path",
+          "bio-balanced-diet-context",
+          "bio-digestive-organs-diagram",
+          "bio-physical-digestion-without-molecular-change",
+          "bio-circulation-blood",
+          "bio-measure-pulse-before-and-after-movement",
+          "bio-heart-section-wall-and-septum",
+          "bio-breathing-system-labels",
+          "bio-anaerobic-respiration-definition",
+          "bio-limewater-compare-air",
+          "bio-kidneys-path",
+          "bio-public-health-barriers",
+          "bio-bakers-yeast-temperature-data"
+        ],
+        "count": 10
+      },
+      {
+        "title": "Coordination, reproduction and inheritance",
+        "familyIds": [
+          "bio-rapid-automatic-reflex",
+          "bio-identify-eye-features",
+          "bio-locate-hormone-glands",
+          "bio-homeostasis-and-internal-stability",
+          "bio-directional-light-reaction",
+          "bio-tropism-controls-and-measurement",
+          "bio-drug-definition-and-body-reactions",
+          "bio-sexual-reproduction-and-combinations",
+          "bio-wind-flower-anthers-and-stigmas",
+          "bio-germination-variables-and-controls",
+          "bio-fetal-support-diagram",
+          "bio-ovaries-and-uterus-during-cycle",
+          "bio-chromosomes-genes-and-alleles",
+          "bio-genotype-and-phenotype",
+          "bio-autosomal-pedigree-interpretation",
+          "bio-continuous-variation-data",
+          "bio-human-selection-of-parents",
+          "bio-adaptive-feature-in-context"
+        ],
+        "count": 10
+      },
+      {
+        "title": "Ecology and biotechnology",
+        "familyIds": [
+          "bio-energy-flow-in-chains",
+          "bio-build-a-food-chain",
+          "bio-overharvest-and-introduced-species",
+          "bio-ecological-pyramid-bar-widths",
+          "bio-biomass-versus-counts",
+          "bio-read-population-growth-phases",
+          "bio-quantitative-population-graph-reading",
+          "bio-compare-ways-to-improve-yields",
+          "bio-monoculture-benefits-and-risks",
+          "bio-intensive-livestock-tradeoffs",
+          "bio-biodiversity-species-count",
+          "bio-deforestation-consequences",
+          "bio-non-biodegradable-plastic-impacts",
+          "bio-methane-and-carbon-dioxide",
+          "bio-endangerment-and-extinction-risks",
+          "bio-enzyme-detergent-fair-comparison",
+          "bio-genetic-modification-definition",
+          "bio-uses-of-genetically-modified-organisms"
+        ],
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "biology-extended-practice",
+    "title": "Biology Extended — Paper 2-style mock",
+    "levelId": "extended",
+    "durationMinutes": 45,
+    "sections": [
+      {
+        "title": "Cells and biological processes",
+        "familyIds": [
+          "bio-shared-features",
+          "bio-species-and-offspring",
+          "bio-vertebrate-group-features",
+          "bio-plant-animal-structures",
+          "bio-compare-cell-diagram-labels",
+          "bio-diffusion-variable-data",
+          "bio-new-cells-from-division",
+          "bio-water-as-solvent",
+          "bio-read-five-food-tests",
+          "bio-elements-in-food-molecules",
+          "bio-reaction-rate-and-life",
+          "bio-enzymes-in-metabolism",
+          "bio-follow-two-way-keys",
+          "bio-plant-tissue-mass-trend",
+          "bio-turgor-support",
+          "bio-catalyst-definition",
+          "bio-osmosis-in-living-cells"
+        ],
+        "count": 6
+      },
+      {
+        "title": "Cells and biological processes — Supplement",
+        "familyIds": [
+          "bio-recognise-five-kingdoms",
+          "bio-sequence-similarity-and-ancestry",
+          "bio-fern-monocot-dicot",
+          "bio-plasmolysis-and-flaccidity",
+          "bio-water-potential-and-uptake",
+          "bio-dna-pairing-and-structure",
+          "bio-enzyme-temperature-mechanism",
+          "bio-enzyme-ph-mechanism"
+        ],
+        "count": 4
+      },
+      {
+        "title": "Plants and human systems",
+        "familyIds": [
+          "bio-label-dicot-leaf",
+          "bio-indicator-light-dark",
+          "bio-photosynthesis-controls",
+          "bio-stain-traces-water-path",
+          "bio-trace-the-water-path",
+          "bio-balanced-diet-context",
+          "bio-digestive-organs-diagram",
+          "bio-physical-digestion-without-molecular-change",
+          "bio-circulation-blood",
+          "bio-measure-pulse-before-and-after-movement",
+          "bio-heart-section-wall-and-septum",
+          "bio-breathing-system-labels",
+          "bio-anaerobic-respiration-definition",
+          "bio-limewater-compare-air",
+          "bio-kidneys-path",
+          "bio-public-health-barriers",
+          "bio-bakers-yeast-temperature-data"
+        ],
+        "count": 6
+      },
+      {
+        "title": "Plants and human systems — Supplement",
+        "familyIds": [
+          "bio-photosynthesis-limiting-factor",
+          "bio-xylem-tube-adaptations",
+          "bio-seasonal-source-sink-switch",
+          "bio-villus-structure-diagram",
+          "bio-atrioventricular-and-semilunar-valves",
+          "bio-antigens-and-binding-specificity",
+          "bio-volume-pressure-and-ventilation",
+          "bio-filter-reabsorb-and-form-urine",
+          "bio-balance-yeast-fermentation",
+          "bio-lactic-acid-and-oxygen-debt"
+        ],
+        "count": 4
+      },
+      {
+        "title": "Coordination, reproduction and inheritance",
+        "familyIds": [
+          "bio-rapid-automatic-reflex",
+          "bio-identify-eye-features",
+          "bio-locate-hormone-glands",
+          "bio-homeostasis-and-internal-stability",
+          "bio-directional-light-reaction",
+          "bio-tropism-controls-and-measurement",
+          "bio-drug-definition-and-body-reactions",
+          "bio-sexual-reproduction-and-combinations",
+          "bio-wind-flower-anthers-and-stigmas",
+          "bio-germination-variables-and-controls",
+          "bio-fetal-support-diagram",
+          "bio-ovaries-and-uterus-during-cycle",
+          "bio-chromosomes-genes-and-alleles",
+          "bio-genotype-and-phenotype",
+          "bio-autosomal-pedigree-interpretation",
+          "bio-continuous-variation-data",
+          "bio-human-selection-of-parents",
+          "bio-adaptive-feature-in-context"
+        ],
+        "count": 6
+      },
+      {
+        "title": "Coordination, reproduction and inheritance — Supplement",
+        "familyIds": [
+          "bio-directional-chemical-synapse",
+          "bio-accommodation-near-and-distant",
+          "bio-insulin-glucagon-liver-storage",
+          "bio-auxin-in-shoots",
+          "bio-maternal-fetal-exchange-directions",
+          "bio-mitosis-copy-and-separate",
+          "bio-meiosis-produces-haploid-gametes",
+          "bio-codominant-and-x-linked-crosses",
+          "bio-hydrophytes-and-xerophytes",
+          "bio-compare-natural-and-human-selection"
+        ],
+        "count": 4
+      },
+      {
+        "title": "Ecology and biotechnology",
+        "familyIds": [
+          "bio-energy-flow-in-chains",
+          "bio-build-a-food-chain",
+          "bio-overharvest-and-introduced-species",
+          "bio-ecological-pyramid-bar-widths",
+          "bio-biomass-versus-counts",
+          "bio-read-population-growth-phases",
+          "bio-quantitative-population-graph-reading",
+          "bio-compare-ways-to-improve-yields",
+          "bio-monoculture-benefits-and-risks",
+          "bio-intensive-livestock-tradeoffs",
+          "bio-biodiversity-species-count",
+          "bio-deforestation-consequences",
+          "bio-non-biodegradable-plastic-impacts",
+          "bio-methane-and-carbon-dioxide",
+          "bio-endangerment-and-extinction-risks",
+          "bio-enzyme-detergent-fair-comparison",
+          "bio-genetic-modification-definition",
+          "bio-uses-of-genetically-modified-organisms"
+        ],
+        "count": 6
+      },
+      {
+        "title": "Ecology and biotechnology — Supplement",
+        "familyIds": [
+          "bio-advantages-of-energy-pyramids",
+          "bio-measure-inefficient-energy-transfer",
+          "bio-explain-eutrophication-chain",
+          "bio-fish-stock-management",
+          "bio-small-population-genetic-risks",
+          "bio-assisted-breeding-in-conservation",
+          "bio-lactase-breaks-down-lactose",
+          "bio-evaluate-crop-modification-benefits-and-risks"
+        ],
+        "count": 4
+      }
+    ]
+  }
+]

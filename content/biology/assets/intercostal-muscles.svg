@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 249" role="img" aria-labelledby="title">
+<title id="title">Section between two ribs, with the external layer nearer the body surface</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="33" y="36" >Outside the thorax</text>
+<text x="33" y="228" >Inside the thorax</text>
+<ellipse cx="142" cy="128" rx="50" ry="61" fill="#ecd5ad" stroke="#17283b"/>
+<ellipse cx="390" cy="128" rx="50" ry="61" fill="#ecd5ad" stroke="#17283b"/>
+<text x="129" y="134" >Rib</text>
+<text x="379" y="134" >Rib</text>
+<path d="M171 90L361 89L358 124L176 123Z" fill="#d49392" stroke="#17283b" stroke-width="1.5"/>
+<path d="M177 131H352L361 166H174Z" fill="#bd95bb" stroke="#17283b" stroke-width="1.5"/>
+<path d="M190 95L201 119" stroke="#8e484a" fill="none"/><path d="M199 136L190 161" stroke="#704475" fill="none"/>
+<path d="M211 95L222 119" stroke="#8e484a" fill="none"/><path d="M220 136L211 161" stroke="#704475" fill="none"/>
+<path d="M232 95L243 119" stroke="#8e484a" fill="none"/><path d="M241 136L232 161" stroke="#704475" fill="none"/>
+<path d="M253 95L264 119" stroke="#8e484a" fill="none"/><path d="M262 136L253 161" stroke="#704475" fill="none"/>
+<path d="M274 95L285 119" stroke="#8e484a" fill="none"/><path d="M283 136L274 161" stroke="#704475" fill="none"/>
+<path d="M295 95L306 119" stroke="#8e484a" fill="none"/><path d="M304 136L295 161" stroke="#704475" fill="none"/>
+<path d="M316 95L327 119" stroke="#8e484a" fill="none"/><path d="M325 136L316 161" stroke="#704475" fill="none"/>
+<path d="M337 95L348 119" stroke="#8e484a" fill="none"/><path d="M346 136L337 161" stroke="#704475" fill="none"/>
+<text x="275" y="62" >P</text>
+<path d="M280 67L280 97" stroke="#17283b" fill="none"/>
+<text x="272" y="203" >Q</text>
+<path d="M277 192L277 159" stroke="#17283b" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 245" role="img" aria-labelledby="title desc">
+  <title id="title">Looking up and looking down</title>
+  <desc id="desc">A raised observer T and a lower observer G look at each other along the same sloping line. The horizontal lines at both heights are parallel. The depression angle at T is equal to the elevation angle at G.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.3"><path d="M82 199V65 L348 199H82"/><path d="M82 65H348" stroke-dasharray="4 4"/><path d="M82 186h13v13 M120 65a38 38 0 0 1-4.09 17.08 M305 199a43 43 0 0 1 4.61-19.35" stroke-width="1.55"/></g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="70.00" y="58.00">T</text><text x="362.00" y="205.00">G</text><text x="264.00" y="51.00">Horizontal at T</text><text x="166.00" y="89.00">Depression</text><text x="267.00" y="177.00">Elevation</text><text x="207.00" y="224.00">Horizontal ground</text></g>
+</svg>

@@ -1,0 +1,29 @@
+# Reproduction
+
+Asexual reproduction usually produces descendants genetically similar to a successful parent, unless mutations arise. Sexual reproduction combines meiosis and fusion of gametes. Meiosis reshuffles parental alleles, and fertilisation makes new combinations. Variation can be useful in changing conditions but reproduction may require more time, resources or partners. In humans, numerous small motile sperm travel towards a relatively large egg with more cytoplasm and resources for early development. Reproductive strategies differ among species; these are typical human comparisons.
+
+![Schematic female-typical and male-typical human reproductive tracts with the principal organs and ducts labelled.](assets/reproductive-tracts-model.svg)
+
+Ovaries produce ova and hormones. Oviducts transfer the ovulated cell and are a common site of fertilisation. The muscular uterus surrounds the endometrium, where implantation can begin. The cervix is at the lower uterine opening; the vagina connects that region to the exterior. Testes form sperm and hormones. Sperm mature in the epididymis and travel through the vas deferens. Accessory glands, including seminal vesicles and prostate, contribute fluids, and the urethra carries semen out through the penis. The scrotum supports temperature control around the testes.
+
+## Human cycles, fertilisation and IVF
+
+FSH helps follicles develop. A growing follicle releases oestradiol, which supports growth of the endometrium. Moderate hormone levels can suppress gonadotropin output. Sustained high oestradiol late in the follicular phase can have positive feedback, producing an LH surge and ovulation. The corpus luteum then releases progesterone and oestradiol. Progesterone supports the secretory endometrium and contributes to negative feedback. Without pregnancy, the corpus luteum regresses; falling hormones contribute to menstruation. The stages vary in length. Fixed day numbers are model averages, not individual predictions.
+
+In human fertilisation the sperm and egg membranes fuse. The sperm nucleus contributes chromosomes; sperm tail and mitochondria do not normally persist as inherited structures. The parental pronuclei ultimately lose their nuclear envelopes, and maternal and paternal chromosomes participate in the first mitotic division, forming two diploid daughter nuclei. IVF is a medical procedure in which fertilisation occurs outside the body. Clinical protocols can regulate the natural hormone cycle and use gonadotropins to support multiple mature follicles. The aim is to obtain ova for treatment, not to imitate every normal cycle stage. This lesson does not give a treatment schedule.
+
+## Flowering plants
+
+![An insect-pollinated flower with anther, stigma, ovary, ovule and pollen-tube pathway marked.](assets/flower-pollination-model.svg)
+
+Pollen carries cells that produce or contain the male gametes; the female gamete develops inside an ovule. Pollination is pollen arriving at a stigma. A compatible pollen grain can produce a tube through the style, carrying gametes toward an ovule. Fertilisation forms an embryo; the ovule becomes a seed. A flower can be bisexual and still reproduce sexually because gametes fuse. Petals and nectar attract many insects, anthers produce pollen and stigmas receive it.
+
+Different maturation times, separate male and female flowers, separate plants and transport by animals or wind can promote cross-pollination. In self-incompatibility a genetic recognition response can prevent self pollen from succeeding. This can reduce inbreeding and maintain variation. Seed dispersal moves an already formed seed away from its parent by routes such as wind or animals. In germination, water uptake reactivates the seed, enzymes help mobilise stores, and the embryo grows. Suitable temperature and oxygen usually matter; specific light needs vary. Pollination happens before seed formation, not when a seed sprouts.
+
+## Higher level: development and evidence
+
+At puberty changes in hypothalamic GnRH release drive pituitary LH and FSH output and higher production of sex steroids. During spermatogenesis and oogenesis, germ-cell lineages divide by mitosis, grow, pass through two meiotic divisions and differentiate. A typical male meiosis can yield four sperm precursors. Unequal divisions in oogenesis conserve cytoplasm in one large egg rather than four equal gametes. During fertilisation the acrosome reaction helps a sperm pass the outer coat; the egg's cortical response helps block additional sperm. Following divisions a blastocyst can implant in the endometrium.
+
+Developing placental tissue produces hCG. A pregnancy test uses antibodies that bind hCG; the result indicates the signal in the tested sample, not complete information about pregnancy. Progesterone is supplied first mostly by the corpus luteum, then by the placenta. Placental villi create a large area for exchange of oxygen, nutrients, carbon dioxide and waste without routine direct mixing of blood supplies. This supports prolonged development in the uterus relative to mammals without prolonged placental support. Near human labour, progesterone's restraining influence on uterine contractions is reduced. Oxytocin can amplify the cycle of cervical stretch and contractions until birth; a simple universal drop in measured blood progesterone is not required in humans.
+
+Earlier observational HRT comparisons suggested lower coronary risk among users, but groups can differ in wealth, health care and baseline risk. A [Women’s Health Initiative randomised trial](https://pubmed.ncbi.nlm.nih.gov/12117397/) found a higher coronary risk in the studied combined-treatment group over its follow-up. This demonstrates confounding and the value of allocation; it does not justify treating all regimens, ages and indications as identical.

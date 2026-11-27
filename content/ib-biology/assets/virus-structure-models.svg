@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 227" role="img" aria-labelledby="title">
+<title id="title">Non-cellular particle models comparing a naked capsid with an enveloped particle</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="24" y="31" >Non-enveloped model</text>
+<text x="367" y="31" >Enveloped model</text>
+<path d="M119 67l65 15 20 56-38 42-68-10-31-55Z" fill="#b3c3d5" stroke="#465b73" stroke-width="2.2"/>
+<path d="M103 119q16-28 35-10q-7 21 21 17q7 21-31 19q-24-4-25-26Z" fill="none" stroke="#775587" stroke-width="3.2"/>
+<ellipse cx="464" cy="122" rx="72" ry="68" fill="#e6c3c7" stroke="#17283b"/>
+<ellipse cx="464" cy="122" rx="55" ry="51" fill="#e8dce3" stroke="#17283b"/>
+<path d="M431 94l52-2 32 40-35 31-44-9-19-24Z" fill="#b3c3d5" stroke="#465b73" stroke-width="2.2"/>
+<path d="M441 126q18-25 35-8q-12 13 19 17q0 14-29 11q-18-8-25-20Z" fill="none" stroke="#775587" stroke-width="3.2"/>
+<path d="M207 63L175 83" stroke="#17283b" fill="none"/><text x="212" y="68" >Capsid</text>
+<path d="M210 170L154 141" stroke="#17283b" fill="none"/><text x="215" y="175" >Genome</text>
+<path d="M550 63L513 76" stroke="#17283b" fill="none"/><text x="555" y="68" >Lipid envelope</text>
+<path d="M539 191L483 141" stroke="#17283b" fill="none"/><text x="544" y="196" >Genome inside</text>
+<text x="42" y="213" font-size="14">Neither model contains cytoplasm or a nucleus.</text>
+</g>
+</svg>

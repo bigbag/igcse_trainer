@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 701 346" role="img" aria-labelledby="title">
+<title id="title">Reflex pathway with sensory, relay and motor neurones and chemical transmission at a synapse</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="23" y="66" width="113" height="44" rx="12" fill="#ece0ae" stroke="#17283b"/>
+<text x="80" y="92" text-anchor="middle">Skin receptor</text>
+<rect x="293" y="47" width="115" height="93" rx="18" fill="#e6d4ec" stroke="#17283b"/>
+<text x="350" y="70" text-anchor="middle">Spinal cord</text>
+<rect x="554" y="66" width="121" height="44" rx="12" fill="#edc9c5" stroke="#17283b"/>
+<text x="616" y="93" text-anchor="middle">Muscle</text>
+<path d="M136 88L310 88" stroke="#17283b" fill="none"/><path d="M301.8959760788259 91.91468980700107L310 88L301.8959760788259 84.08531019299893" stroke="#17283b" fill="none"/>
+<path d="M310 88L386 117" stroke="#17283b" fill="none"/><path d="M377.0328561085231 117.76832963599556L386 117L379.824080690801 110.45339624795706" stroke="#17283b" fill="none"/>
+<path d="M386 117L554 90" stroke="#17283b" fill="none"/><path d="M546.6198265756651 95.15102322133578L554 90L545.3774755304788 87.42083894017682" stroke="#17283b" fill="none"/>
+<text x="150" y="70" >Sensory neurone</text>
+<text x="444" y="67" >Motor neurone</text>
+<text x="316" y="133" font-size="13">Relay</text>
+<text x="24" y="179" font-size="17">Enlarged synapse</text>
+<path d="M51 226h121q40-36 100-11q25 15 29 42q-4 27-27 42q-57 23-104-15H52Z" fill="#e7d4e8" stroke="#674e80" stroke-width="2"/>
+<path d="M369 216q35-21 77 10h189v57H446q-39 30-77 8q-17-21-16-37q-1-22 16-38Z" fill="#d4e6eb" stroke="#476a7a" stroke-width="2"/>
+<ellipse cx="232" cy="236" rx="9" ry="9" fill="#8b6b9a" stroke="#17283b"/><ellipse cx="232" cy="236" rx="2" ry="2" fill="#efe5b2" stroke="#17283b"/>
+<ellipse cx="253" cy="263" rx="9" ry="9" fill="#8b6b9a" stroke="#17283b"/><ellipse cx="253" cy="263" rx="2" ry="2" fill="#efe5b2" stroke="#17283b"/>
+<ellipse cx="218" cy="281" rx="9" ry="9" fill="#8b6b9a" stroke="#17283b"/><ellipse cx="218" cy="281" rx="2" ry="2" fill="#efe5b2" stroke="#17283b"/>
+<ellipse cx="277" cy="241" rx="9" ry="9" fill="#8b6b9a" stroke="#17283b"/><ellipse cx="277" cy="241" rx="2" ry="2" fill="#efe5b2" stroke="#17283b"/>
+<ellipse cx="307" cy="243" rx="3" ry="3" fill="#a16d45" stroke="#17283b"/>
+<ellipse cx="323" cy="257" rx="3" ry="3" fill="#a16d45" stroke="#17283b"/>
+<ellipse cx="321" cy="272" rx="3" ry="3" fill="#a16d45" stroke="#17283b"/>
+<ellipse cx="339" cy="246" rx="3" ry="3" fill="#a16d45" stroke="#17283b"/>
+<path d="M356 229q-14 5-7 12m3 12q-13 5-6 12m9 13q-13 5-5 10" fill="none" stroke="#89513d" stroke-width="2"/>
+<path d="M280 195L364 195" stroke="#17283b" fill="none"/><path d="M355.8959760788259 198.91468980700108L364 195L355.8959760788259 191.08531019299892" stroke="#17283b" fill="none"/>
+<text x="282" y="182" font-size="13">Signal direction</text>
+<text x="31" y="323" >X: first neurone</text>
+<text x="508" y="323" >Y: next neurone</text>
+<text x="166" y="335" font-size="13">Vesicles</text>
+<path d="M212 320L226 282" stroke="#17283b" fill="none"/>
+<text x="282" y="334" font-size="13">Synaptic gap</text>
+<path d="M326 320L326 283" stroke="#17283b" fill="none"/>
+<text x="390" y="334" font-size="13">Receptors</text>
+<path d="M395 319L357 281" stroke="#17283b" fill="none"/>
+</g>
+</svg>

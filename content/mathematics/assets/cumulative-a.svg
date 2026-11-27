@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 244" role="img" aria-labelledby="title desc">
+  <title id="title">Cumulative frequency of bus waiting time</title>
+  <desc id="desc">A straight-segment cumulative frequency graph. At times 0, 10, 20, 30, 40, 50 minutes the cumulative frequencies are 0, 5, 15, 25, 35, 40 respectively.</desc>
+  <path d="M60 190H420 M60 152H420 M60 114H420 M60 76H420 M60 38H420 M60 38V190 M132 38V190 M204 38V190 M276 38V190 M348 38V190 M420 38V190" fill="none" stroke="currentColor" opacity=".21"/>
+  <path d="M60 31V190H428" fill="none" stroke="currentColor" stroke-width="2"/>
+  <polyline points="60,190 132,171 204,133 276,95 348,57 420,38" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <circle cx="60" cy="190" r="3.5"/><circle cx="132" cy="171" r="3.5"/><circle cx="204" cy="133" r="3.5"/><circle cx="276" cy="95" r="3.5"/><circle cx="348" cy="57" r="3.5"/><circle cx="420" cy="38" r="3.5"/>
+    <text x="60" y="211">0</text><text x="132" y="211">10</text><text x="204" y="211">20</text><text x="276" y="211">30</text><text x="348" y="211">40</text><text x="420" y="211">50</text>
+    <text x="44" y="195">0</text><text x="44" y="157">10</text><text x="44" y="119">20</text><text x="44" y="81">30</text><text x="44" y="43">40</text>
+    <text x="240" y="234">Time (minutes)</text><text x="120" y="19">Cumulative frequency</text>
+  </g>
+</svg>

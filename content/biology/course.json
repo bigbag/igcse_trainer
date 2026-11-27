@@ -1,0 +1,1214 @@
+{
+  "course": {
+    "id": "biology",
+    "title": "Cambridge IGCSE Biology",
+    "board": "Cambridge International",
+    "syllabusCode": "0610",
+    "examYear": 2027,
+    "syllabusUrl": "https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf",
+    "levels": [
+      {
+        "id": "core",
+        "title": "Core"
+      },
+      {
+        "id": "extended",
+        "title": "Extended"
+      }
+    ],
+    "defaultLevelId": "core"
+  },
+  "objectives": [
+    {
+      "id": "0610-3.2.5",
+      "title": "Investigate and interpret plant mass changes in solutions",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "both",
+      "sourceReference": "Cambridge 0610 (2026–2028), 3.2.5; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-3.1.1",
+      "title": "Distinguish diffusion from active transport",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 3.1.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-3.3.1",
+      "title": "Distinguish diffusion from active transport",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 3.3.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-3.2.7",
+      "title": "Use water potential to identify the direction of osmosis",
+      "levelIds": [
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 3.2.7; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-5.1.5",
+      "title": "Investigate and explain temperature and pH effects on enzyme activity",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "both",
+      "sourceReference": "Cambridge 0610 (2026–2028), 5.1.5; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-5.1.4",
+      "title": "Connect enzyme active-site shape to substrate binding",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 5.1.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-6.1.2",
+      "title": "Identify the inputs and products of photosynthesis",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 6.1.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-8.1.1",
+      "title": "Distinguish the transport functions of xylem and phloem",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 8.1.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.4",
+      "title": "Distinguish homozygous and heterozygous genotypes",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.6",
+      "title": "Distinguish homozygous and heterozygous genotypes",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.6; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.11",
+      "title": "Calculate outcomes of monohybrid crosses",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "both",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.11; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.12",
+      "title": "Construct and interpret Punnett squares",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "both",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.12; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.1.2",
+      "title": "Connect dietary nutrients with their functions and deficiencies",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.1.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.1.3",
+      "title": "Connect dietary nutrients with their functions and deficiencies",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.1.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.3.2",
+      "title": "Identify key hormones and their effects",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.3.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.4.2",
+      "title": "Identify key hormones and their effects",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.4.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.4.1",
+      "title": "Distinguish population, community and ecosystem",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.4.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.4.2",
+      "title": "Distinguish population, community and ecosystem",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.4.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.4.3",
+      "title": "Distinguish population, community and ecosystem",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.4.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-20.4.1",
+      "title": "Identify sustainable use and species conservation",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 20.4.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-20.4.4",
+      "title": "Identify sustainable use and species conservation",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 20.4.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-2.1.3",
+      "title": "Identify cell structures and their functions",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 2.1.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-2.1.4",
+      "title": "Identify cell structures and their functions",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 2.1.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-2.2.1",
+      "title": "Calculate magnification using consistent millimetre units",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 2.2.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-2.2.2",
+      "title": "Calculate magnification using consistent millimetre units",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 2.2.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-2.2.3",
+      "title": "Convert millimetres and micrometres in specimen measurements",
+      "levelIds": [
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 2.2.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-AO3-design",
+      "title": "Identify variables, controls and fair comparisons",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610, AO3; Practical assessment: plan experiments and investigations, page 51; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-AO3-data",
+      "title": "Process measurements and sampling data",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610, AO3; Practical assessment: interpret and evaluate experimental observations and data, page 51; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.4.3",
+      "title": "Match digestive enzymes with their substrates",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.4.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.3.2",
+      "title": "Identify how physical digestion increases enzyme access",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.3.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.3.7",
+      "title": "Emulsification by bile",
+      "levelIds": [
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.3.7; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.5.1",
+      "title": "Identify the main sites of nutrient and water absorption",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.5.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.5.2",
+      "title": "Identify the main sites of nutrient and water absorption",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.5.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-7.2.2",
+      "title": "Distinguish absorption, assimilation and egestion",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 7.2.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-9.3.3",
+      "title": "Identify major vessels of the heart and lungs",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 9.3.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-9.4.3",
+      "title": "Match blood components with their functions",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 9.4.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-11.1.4",
+      "title": "Compare inspired and expired air composition",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 11.1.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-11.1.1",
+      "title": "Connect gas exchange features with their effects",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 11.1.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-6.1.6",
+      "title": "Explain the roles of nitrate and magnesium ions",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 6.1.6; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-8.3.3",
+      "title": "Investigate the effects of temperature and wind speed on transpiration",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "both",
+      "sourceReference": "Cambridge 0610 (2026–2028), 8.3.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-8.3.1",
+      "title": "Identify transpiration and its route out of a leaf",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 8.3.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-8.3.2",
+      "title": "Identify transpiration and its route out of a leaf",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 8.3.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.1.4",
+      "title": "Identify neurones in a reflex pathway",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.1.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.1.5",
+      "title": "Identify neurones in a reflex pathway",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.1.5; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.2.3",
+      "title": "Identify the functions of eye structures",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.2.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.4.8",
+      "title": "Distinguish vasodilation and vasoconstriction",
+      "levelIds": [
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.4.8; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-14.4.7",
+      "title": "Identify heat-loss and heat-production responses",
+      "levelIds": [
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 14.4.7; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-16.3.5",
+      "title": "Distinguish pollination from fertilisation",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 16.3.5; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-16.2.2",
+      "title": "Distinguish pollination from fertilisation",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 16.2.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-16.1.1",
+      "title": "Identify asexual reproduction and its genetic outcome",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 16.1.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-16.1.2",
+      "title": "Identify asexual reproduction and its genetic outcome",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 16.1.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.8",
+      "title": "Apply dominant and recessive allele rules",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.8; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.9",
+      "title": "Apply dominant and recessive allele rules",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.9; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-17.4.13",
+      "title": "Infer an unknown genotype from a test cross",
+      "levelIds": [
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 17.4.13; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-18.3.1",
+      "title": "Identify selection pressures and survival advantages",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 18.3.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-18.1.6",
+      "title": "Distinguish mutation from acquired changes",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 18.1.6; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-18.1.7",
+      "title": "Distinguish mutation from acquired changes",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 18.1.7; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.2.6",
+      "title": "Identify consumer trophic levels",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.2.6; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.2.14",
+      "title": "Identify consumer trophic levels",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.2.14; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.2.4",
+      "title": "Identify producers, consumers and decomposers",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.2.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.2.5",
+      "title": "Identify producers, consumers and decomposers",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.2.5; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.2.9",
+      "title": "Identify producers, consumers and decomposers",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.2.9; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-19.4.4",
+      "title": "Identify factors that limit population growth",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.4.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-20.3.1",
+      "title": "Interpret the effects of sewage and fertiliser pollution",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 20.3.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-13.1.1",
+      "title": "Identify the excretion of carbon dioxide and urea",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 13.1.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-13.1.2",
+      "title": "Identify the excretion of carbon dioxide and urea",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 13.1.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-13.1.3",
+      "title": "Identify the route of urine through the urinary system",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 13.1.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-1.3.2",
+      "title": "Classify arthropods using leg number",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 1.3.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-1.3.3",
+      "title": "Classify arthropods using leg number",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 1.3.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-1.2.4",
+      "title": "Construct and use dichotomous keys",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "both",
+      "sourceReference": "Cambridge 0610 (2026–2028), 1.2.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-4.1.3",
+      "title": "Match food-test reagents and positive results",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 4.1.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-4.1.2",
+      "title": "Identify the small units of biological molecules",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 4.1.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-10.1.4",
+      "title": "Identify physical and chemical body defences",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 10.1.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-10.1.3",
+      "title": "Identify ways to reduce pathogen transmission",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 10.1.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-10.1.5",
+      "title": "Identify ways to reduce pathogen transmission",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 10.1.5; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-12.2.1",
+      "title": "Identify aerobic respiration inputs and products",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 12.2.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-12.2.2",
+      "title": "Identify aerobic respiration inputs and products",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 12.2.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-12.3.3",
+      "title": "Identify anaerobic respiration products in different organisms",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 12.3.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-12.3.4",
+      "title": "Identify anaerobic respiration products in different organisms",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 12.3.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-15.1.2",
+      "title": "Distinguish bacterial from viral antibiotic targets",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 15.1.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-15.1.4",
+      "title": "Distinguish bacterial from viral antibiotic targets",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 15.1.4; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-15.1.3",
+      "title": "Interpret the effect of antibiotic resistance",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 15.1.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-21.2.1",
+      "title": "Identify products used in yeast biotechnology",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 21.2.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-21.2.2",
+      "title": "Identify products used in yeast biotechnology",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 21.2.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-21.2.3",
+      "title": "Identify enzyme uses in fruit juice production",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 21.2.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {
+      "id": "0610-9.2.1",
+      "title": "Identify the chambers and other main structures of the mammalian heart",
+      "levelIds": ["core", "extended"],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 9.2.1, page 24"
+    },
+    {
+      "id": "0610-9.2.8",
+      "title": "Explain relative thicknesses of the heart chamber walls",
+      "levelIds": ["extended"],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 9.2.8, page 24"
+    },
+    {
+      "id": "0610-19.1.1",
+      "title": "Identify the Sun as the principal energy source for biological systems",
+      "levelIds": ["core", "extended"],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.1.1, page 41"
+    },
+    {
+      "id": "0610-19.3.3",
+      "title": "Identify the roles of microorganisms in the nitrogen cycle",
+      "levelIds": ["extended"],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0610 (2026–2028), 19.3.3, page 43"
+    },
+    {
+      "id": "0610-AO3-performance",
+      "title": "Carry out practical work, make observations and produce biological drawings",
+      "levelIds": [
+        "core",
+        "extended"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0610, AO3; Practical assessment, pages 50–51; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"
+    },
+    {"id":"0610-16.3.1","title":"Identify and draw parts of an insect-pollinated flower","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 16.3.1, page 34"},
+    {"id":"0610-16.3.2","title":"State the functions of flower structures","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), 16.3.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"},
+    {"id":"0610-19.2.3","title":"Interpret food webs","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), 19.2.3; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"},
+    {"id":"0610-19.3.1","title":"Describe the carbon cycle","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), 19.3.1; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"},
+    {"id":"0610-19.3.2","title":"Describe the nitrogen cycle","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), 19.3.2; https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf"},
+    {"id":"0610-16.4.1","title":"Identify male reproductive organs and state their functions","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), 16.4.1, page 36"},
+    {"id":"0610-16.4.2","title":"Identify female reproductive organs and state their functions","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), 16.4.2, page 36"},
+    {"id":"0610-1.1.1","title":"Features shared by living organisms","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 1.1.1, page 12"},
+    {"id":"0610-1.2.1","title":"Grouping organisms by shared features","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 1.2.1, page 13"},
+    {"id":"0610-1.2.2","title":"A species and fertile offspring","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 1.2.2, page 13"},
+    {"id":"0610-1.2.3","title":"Two-part scientific names","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 1.2.3, page 13"},
+    {"id":"0610-1.2.5","title":"Classification as evidence of relatedness","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.2.5, page 13"},
+    {"id":"0610-1.2.6","title":"Using DNA evidence in classification","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.2.6, page 13"},
+    {"id":"0610-1.2.7","title":"Comparing sequence similarities and ancestry","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.2.7, page 13"},
+    {"id":"0610-1.3.1","title":"Distinguish animals and plants","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 1.3.1, page 13"},
+    {"id":"0610-1.3.4","title":"Distinguishing the five kingdoms","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.3.4, page 13"},
+    {"id":"0610-1.3.5","title":"Distinguish ferns, monocots and dicots","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.3.5, page 13"},
+    {"id":"0610-1.3.6","title":"Classifying organisms using kingdom and plant features","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.3.6, page 13"},
+    {"id":"0610-1.3.7","title":"Basic parts of a virus","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 1.3.7, page 13"},
+    {"id":"0610-2.1.1","title":"Plant and animal cell structures","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 2.1.1, page 14"},
+    {"id":"0610-2.1.2","title":"Parts of a bacterial cell","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 2.1.2, page 14"},
+    {"id":"0610-2.1.5","title":"New cells from existing cells","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 2.1.5, page 14"},
+    {"id":"0610-2.1.6","title":"Specialised cells and their functions","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 2.1.6, page 14"},
+    {"id":"0610-2.1.7","title":"Cells, tissues, organs and systems","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 2.1.7, page 14"},
+    {"id":"0610-3.1.2","title":"Random movement and diffusion","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.1.2, page 15"},
+    {"id":"0610-3.1.3","title":"Diffusion at cell membranes","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.1.3, page 15"},
+    {"id":"0610-3.1.4","title":"Diffusion in living organisms","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.1.4, page 15"},
+    {"id":"0610-3.1.5","title":"Factors that affect diffusion","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 3.1.5, page 15"},
+    {"id":"0610-3.2.1","title":"Water as a biological solvent","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.2.1, page 15"},
+    {"id":"0610-3.2.2","title":"Water movement across a partially permeable membrane","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.2.2, page 15"},
+    {"id":"0610-3.2.3","title":"Osmosis in living cells","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.2.3, page 15"},
+    {"id":"0610-3.2.4","title":"Modelling osmosis with a membrane","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 3.2.4, page 15"},
+    {"id":"0610-3.2.6","title":"Turgor as plant support","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 3.2.6, page 15"},
+    {"id":"0610-3.2.8","title":"Changes in plant cells during osmosis","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 3.2.8, page 15"},
+    {"id":"0610-3.2.9","title":"Water potential in living organisms","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 3.2.9, page 15"},
+    {"id":"0610-3.3.2","title":"Active uptake by organisms","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 3.3.2, page 16"},
+    {"id":"0610-3.3.3","title":"Carrier proteins and active transport","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 3.3.3, page 16"},
+    {"id":"0610-4.1.1","title":"Elements in biological molecules","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 4.1.1, page 16"},
+    {"id":"0610-4.1.4","title":"DNA structure and base pairing","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 4.1.4, page 16"},
+    {"id":"0610-5.1.1","title":"Catalysts and reaction rates","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 5.1.1, page 17"},
+    {"id":"0610-5.1.2","title":"Enzymes as biological catalysts","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 5.1.2, page 17"},
+    {"id":"0610-5.1.3","title":"Why cells need enzymes","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 5.1.3, page 17"},
+    {"id":"0610-5.1.6","title":"Enzyme–substrate complex","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 5.1.6, page 17"},
+    {"id":"0610-5.1.7","title":"Enzyme specificity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 5.1.7, page 17"},
+    {"id":"0610-5.1.8","title":"Temperature, collisions and denaturation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 5.1.8, page 17"},
+    {"id":"0610-5.1.9","title":"pH and denaturation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 5.1.9, page 17"},
+    {"id":"0610-6.1.1","title":"Plants as makers of carbohydrates","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.1, page 17"},
+    {"id":"0610-6.1.3","title":"Chlorophyll and chloroplasts","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.3, page 17"},
+    {"id":"0610-6.1.4","title":"Energy transfer in photosynthesis","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.4, page 17"},
+    {"id":"0610-6.1.5","title":"Uses of photosynthesis products","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.5, page 18"},
+    {"id":"0610-6.1.7","title":"Evidence for conditions needed in photosynthesis","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.7, page 18"},
+    {"id":"0610-6.1.8","title":"Effects of light, carbon dioxide and temperature","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.8, page 18"},
+    {"id":"0610-6.1.9","title":"Light and carbon dioxide indicators","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 6.1.9, page 18"},
+    {"id":"0610-6.1.10","title":"Balanced photosynthesis equation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 6.1.10, page 17"},
+    {"id":"0610-6.1.11","title":"Limiting factors in photosynthesis","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 6.1.11, page 18"},
+    {"id":"0610-6.2.1","title":"Surface area and thickness of leaves","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.2.1, page 18"},
+    {"id":"0610-6.2.2","title":"Identifying structures in a leaf section","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.2.2, page 18"},
+    {"id":"0610-6.2.3","title":"Leaf adaptations for photosynthesis","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 6.2.3, page 18"},
+    {"id":"0610-7.1.1","title":"A balanced diet","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.1.1, page 19"},
+    {"id":"0610-7.2.1","title":"Organs of the digestive system","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.2.1, page 19"},
+    {"id":"0610-7.3.1","title":"Meaning of physical digestion","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.3.1, page 20"},
+    {"id":"0610-7.3.3","title":"Identifying types of teeth","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.3.3, page 20"},
+    {"id":"0610-7.3.4","title":"Structure of a human tooth","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.3.4, page 20"},
+    {"id":"0610-7.3.5","title":"Roles of different teeth","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.3.5, page 20"},
+    {"id":"0610-7.3.6","title":"Physical digestion in the stomach","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.3.6, page 20"},
+    {"id":"0610-7.4.1","title":"Meaning of chemical digestion","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.4.1, page 21"},
+    {"id":"0610-7.4.2","title":"Why chemical digestion aids absorption","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.4.2, page 21"},
+    {"id":"0610-7.4.4","title":"Sites of digestive enzyme secretion and action","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.4.4, page 21"},
+    {"id":"0610-7.4.5","title":"Roles of stomach acid","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 7.4.5, page 21"},
+    {"id":"0610-7.4.6","title":"Stages of starch digestion","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 7.4.6, page 21"},
+    {"id":"0610-7.4.7","title":"Protein digestion in the gut","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 7.4.7, page 21"},
+    {"id":"0610-7.4.8","title":"Neutralisation by bile","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 7.4.8, page 21"},
+    {"id":"0610-7.5.3","title":"Villi, microvilli and surface area","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 7.5.3, page 21"},
+    {"id":"0610-7.5.4","title":"Structure of a villus","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 7.5.4, page 21"},
+    {"id":"0610-7.5.5","title":"Capillaries and lacteals in absorption","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 7.5.5, page 21"},
+    {"id":"0610-8.1.2","title":"Locations of vascular tissues","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 8.1.2, page 22"},
+    {"id":"0610-8.1.3","title":"Structure and function of xylem","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.1.3, page 22"},
+    {"id":"0610-8.2.1","title":"Root hair cells and absorption","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 8.2.1, page 22"},
+    {"id":"0610-8.2.2","title":"Root hair surface area","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 8.2.2, page 22"},
+    {"id":"0610-8.2.3","title":"Water movement from root to leaf","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 8.2.3, page 22"},
+    {"id":"0610-8.2.4","title":"Using dye to trace water transport","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 8.2.4, page 22"},
+    {"id":"0610-8.3.4","title":"Leaf structures and water loss","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.3.4, page 23"},
+    {"id":"0610-8.3.5","title":"Transpiration pull","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.3.5, page 23"},
+    {"id":"0610-8.3.6","title":"Temperature, wind and humidity effects","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.3.6, page 23"},
+    {"id":"0610-8.3.7","title":"Loss of turgor and wilting","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.3.7, page 23"},
+    {"id":"0610-8.4.1","title":"Meaning of translocation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.4.1, page 23"},
+    {"id":"0610-8.4.2","title":"Sources and sinks","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.4.2, page 23"},
+    {"id":"0610-8.4.3","title":"Changes of source and sink over time","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 8.4.3, page 23"},
+    {"id":"0610-9.1.1","title":"Main parts of a circulatory system","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.1.1, page 24"},
+    {"id":"0610-9.1.2","title":"Single circulation in fish","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.1.2, page 24"},
+    {"id":"0610-9.1.3","title":"Double circulation in mammals","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.1.3, page 24"},
+    {"id":"0610-9.1.4","title":"Advantages of double circulation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.1.4, page 24"},
+    {"id":"0610-9.2.2","title":"Arteries, veins and direction of flow","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.2.2, page 24"},
+    {"id":"0610-9.2.3","title":"Measures of heart activity","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.2.3, page 24"},
+    {"id":"0610-9.2.4","title":"Heart rate and exercise data","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 9.2.4, page 24"},
+    {"id":"0610-9.2.5","title":"Coronary artery disease","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.2.5, page 24"},
+    {"id":"0610-9.2.6","title":"Lifestyle factors and coronary artery disease","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.2.6, page 24"},
+    {"id":"0610-9.2.7","title":"Recognising the heart valves","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.2.7, page 24"},
+    {"id":"0610-9.2.9","title":"The septum and separation of blood","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.2.9, page 24"},
+    {"id":"0610-9.2.10","title":"Contraction, flow and valve function","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.2.10, page 24"},
+    {"id":"0610-9.2.11","title":"Why exercise changes heart rate","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.2.11, page 24"},
+    {"id":"0610-9.3.1","title":"Artery, vein and capillary structures","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.3.1, page 25"},
+    {"id":"0610-9.3.2","title":"Capillary exchange","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.3.2, page 25"},
+    {"id":"0610-9.3.4","title":"How arteries and veins suit their roles","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.3.4, page 25"},
+    {"id":"0610-9.3.5","title":"How capillaries suit exchange","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.3.5, page 25"},
+    {"id":"0610-9.3.6","title":"Hepatic circulation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.3.6, page 25"},
+    {"id":"0610-9.4.1","title":"Components of blood","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.4.1, page 25"},
+    {"id":"0610-9.4.2","title":"Identifying blood cells","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.4.2, page 25"},
+    {"id":"0610-9.4.4","title":"Purposes of clotting","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 9.4.4, page 25"},
+    {"id":"0610-9.4.5","title":"Recognising lymphocytes and phagocytes","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.4.5, page 25"},
+    {"id":"0610-9.4.6","title":"Functions of phagocytes and lymphocytes","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.4.6, page 25"},
+    {"id":"0610-9.4.7","title":"Fibrin and clot formation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 9.4.7, page 25"},
+    {"id":"0610-10.1.1","title":"Meaning of pathogen","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 10.1.1, page 26"},
+    {"id":"0610-10.1.2","title":"Transmissible disease","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 10.1.2, page 26"},
+    {"id":"0610-10.1.6","title":"Active immunity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.6, page 26"},
+    {"id":"0610-10.1.7","title":"Antigens","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.7, page 26"},
+    {"id":"0610-10.1.8","title":"Antibody binding","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.8, page 26"},
+    {"id":"0610-10.1.9","title":"Antibody specificity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.9, page 26"},
+    {"id":"0610-10.1.10","title":"How immune memory develops","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.10, page 26"},
+    {"id":"0610-10.1.11","title":"Vaccination and immune memory","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.11, page 26"},
+    {"id":"0610-10.1.12","title":"Vaccination and population protection","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.12, page 26"},
+    {"id":"0610-10.1.13","title":"Passive immunity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.13, page 26"},
+    {"id":"0610-10.1.14","title":"Transfer of antibodies to babies","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.14, page 26"},
+    {"id":"0610-10.1.15","title":"Lack of immune memory in passive immunity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.15, page 26"},
+    {"id":"0610-10.1.16","title":"Cholera as a waterborne disease","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.16, page 27"},
+    {"id":"0610-10.1.17","title":"Fluid loss in cholera","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 10.1.17, page 27"},
+    {"id":"0610-11.1.2","title":"Identifying the parts of the breathing system","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 11.1.2, page 27"},
+    {"id":"0610-11.1.3","title":"Comparing inhaled and exhaled air using evidence","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 11.1.3, page 27"},
+    {"id":"0610-11.1.5","title":"Exercise and breathing data","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 11.1.5, page 27"},
+    {"id":"0610-11.1.6","title":"Recognising breathing muscles","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 11.1.6, page 27"},
+    {"id":"0610-11.1.7","title":"Cartilage in the trachea","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 11.1.7, page 27"},
+    {"id":"0610-11.1.8","title":"Ventilation mechanics","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 11.1.8, page 27"},
+    {"id":"0610-11.1.9","title":"Why inhaled and exhaled air differ","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 11.1.9, page 27"},
+    {"id":"0610-11.1.10","title":"Exercise, carbon dioxide and ventilation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 11.1.10, page 27"},
+    {"id":"0610-11.1.11","title":"Mucus and cilia","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 11.1.11, page 27"},
+    {"id":"0610-12.1.1","title":"Energy uses in organisms","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 12.1.1, page 28"},
+    {"id":"0610-12.1.2","title":"Temperature and respiration data","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 12.1.2, page 28"},
+    {"id":"0610-12.2.3","title":"Balanced aerobic respiration equation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 12.2.3, page 28"},
+    {"id":"0610-12.3.1","title":"Anaerobic respiration","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 12.3.1, page 28"},
+    {"id":"0610-12.3.2","title":"Energy yield without oxygen","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 12.3.2, page 28"},
+    {"id":"0610-12.3.5","title":"Balanced fermentation equation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 12.3.5, page 28"},
+    {"id":"0610-12.3.6","title":"Lactic acid and oxygen debt","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 12.3.6, page 28"},
+    {"id":"0610-12.3.7","title":"Recovery after exercise","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 12.3.7, page 29"},
+    {"id":"0610-13.1.4","title":"Parts of a kidney","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 13.1.4, page 29"},
+    {"id":"0610-13.1.5","title":"Filtration and reabsorption in a nephron","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 13.1.5, page 29"},
+    {"id":"0610-13.1.6","title":"Amino acid use in the liver","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 13.1.6, page 29"},
+    {"id":"0610-13.1.7","title":"Formation of urea","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 13.1.7, page 29"},
+    {"id":"0610-13.1.8","title":"Deamination","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 13.1.8, page 29"},
+    {"id":"0610-13.1.9","title":"Why excretion matters","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 13.1.9, page 29"},
+    {"id":"0610-14.1.1","title":"Electrical impulses in neurones","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.1.1, page 30"},
+    {"id":"0610-14.1.2","title":"Central and peripheral nervous systems","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.1.2, page 30"},
+    {"id":"0610-14.1.3","title":"Coordination by the nervous system","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.1.3, page 30"},
+    {"id":"0610-14.1.6","title":"Fast automatic responses","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.1.6, page 30"},
+    {"id":"0610-14.1.7","title":"Meaning of synapse","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.1.7, page 30"},
+    {"id":"0610-14.1.8","title":"Structures at a synapse","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.1.8, page 30"},
+    {"id":"0610-14.1.9","title":"Signal transfer across a synapse","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.1.9, page 30"},
+    {"id":"0610-14.1.10","title":"Direction of signal transfer","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.1.10, page 30"},
+    {"id":"0610-14.2.1","title":"Receptors and stimuli","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.2.1, page 31"},
+    {"id":"0610-14.2.2","title":"Identifying eye structures","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.2.2, page 31"},
+    {"id":"0610-14.2.4","title":"Pupil size and brightness","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.2.4, page 31"},
+    {"id":"0610-14.2.5","title":"Pupil reflex and iris muscles","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.2.5, page 31"},
+    {"id":"0610-14.2.6","title":"Focusing on near and far objects","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.2.6, page 31"},
+    {"id":"0610-14.2.7","title":"Distribution of rods and cones","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.2.7, page 31"},
+    {"id":"0610-14.2.8","title":"Roles of rods and cones","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.2.8, page 31"},
+    {"id":"0610-14.2.9","title":"Location of the fovea","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.2.9, page 31"},
+    {"id":"0610-14.3.1","title":"Hormones and target organs","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.3.1, page 32"},
+    {"id":"0610-14.3.3","title":"Adrenaline and fight-or-flight","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.3.3, page 32"},
+    {"id":"0610-14.3.4","title":"Nervous and hormonal communication","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.3.4, page 32"},
+    {"id":"0610-14.3.5","title":"Pancreas and glucagon","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.3.5, page 32"},
+    {"id":"0610-14.3.6","title":"Adrenaline, pulse and glucose","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.3.6, page 32"},
+    {"id":"0610-14.4.1","title":"Stable internal conditions","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.4.1, page 32"},
+    {"id":"0610-14.4.3","title":"Negative feedback","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.4.3, page 32"},
+    {"id":"0610-14.4.4","title":"Blood glucose regulation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.4.4, page 32"},
+    {"id":"0610-14.4.5","title":"Management of type 1 diabetes","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.4.5, page 32"},
+    {"id":"0610-14.4.6","title":"Identifying skin structures","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.4.6, page 32"},
+    {"id":"0610-14.5.1","title":"Gravitropism","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.5.1, page 33"},
+    {"id":"0610-14.5.2","title":"Phototropism","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 14.5.2, page 33"},
+    {"id":"0610-14.5.3","title":"Investigating plant growth responses","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 14.5.3, page 33"},
+    {"id":"0610-14.5.4","title":"Chemical control of shoot growth in response to light and gravity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.5.4, page 33"},
+    {"id":"0610-14.5.5","title":"Auxin and directional shoot growth","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 14.5.5, page 33"},
+    {"id":"0610-15.1.1","title":"Meaning of drug","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 15.1.1, page 33"},
+    {"id":"0610-15.1.5","title":"Antibiotic stewardship","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 15.1.5, page 33"},
+    {"id":"0610-16.1.3","title":"Benefits and limits of asexual reproduction","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.1.3, page 33"},
+    {"id":"0610-16.2.1","title":"Sexual reproduction and variation","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.2.1, page 34"},
+    {"id":"0610-16.2.3","title":"Haploid gametes and diploid zygote","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.2.3, page 34"},
+    {"id":"0610-16.2.4","title":"Benefits and limits of sexual reproduction","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.2.4, page 34"},
+    {"id":"0610-16.3.3","title":"Structure of a wind-pollinated flower","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.3.3, page 34"},
+    {"id":"0610-16.3.4","title":"Pollen features and pollination methods","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.3.4, page 34"},
+    {"id":"0610-16.3.6","title":"Fertilisation in flowering plants","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.3.6, page 35"},
+    {"id":"0610-16.3.7","title":"Adaptations for pollen transfer","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.3.7, page 35"},
+    {"id":"0610-16.3.8","title":"Conditions for germination","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 16.3.8, page 35"},
+    {"id":"0610-16.3.9","title":"Self-pollination","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.3.9, page 34"},
+    {"id":"0610-16.3.10","title":"Cross-pollination","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.3.10, page 34"},
+    {"id":"0610-16.3.11","title":"Tradeoffs of self- and cross-pollination","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.3.11, page 34"},
+    {"id":"0610-16.3.12","title":"Pollen tube growth and fertilisation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.3.12, page 35"},
+    {"id":"0610-16.4.3","title":"Human fertilisation","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.4.3, page 35"},
+    {"id":"0610-16.4.4","title":"Sperm cell adaptations","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.4.4, page 35"},
+    {"id":"0610-16.4.5","title":"Egg cell adaptations","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.4.5, page 35"},
+    {"id":"0610-16.4.6","title":"Comparing sperm and eggs","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.4.6, page 35"},
+    {"id":"0610-16.4.7","title":"Early embryonic development","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.4.7, page 35"},
+    {"id":"0610-16.4.8","title":"Placenta, umbilical cord and amniotic structures","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.4.8, page 35"},
+    {"id":"0610-16.4.9","title":"Placental exchange","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.4.9, page 35"},
+    {"id":"0610-16.4.10","title":"Limits of the placental barrier","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.4.10, page 35"},
+    {"id":"0610-16.5.1","title":"Sex hormones and puberty","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.5.1, page 36"},
+    {"id":"0610-16.5.2","title":"Events of the menstrual cycle","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.5.2, page 36"},
+    {"id":"0610-16.5.3","title":"Sources of oestrogen and progesterone during the cycle and pregnancy","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.5.3, page 36"},
+    {"id":"0610-16.5.4","title":"Hormonal regulation of the menstrual cycle","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 16.5.4, page 36"},
+    {"id":"0610-16.6.1","title":"Meaning of sexually transmitted infection","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.6.1, page 36"},
+    {"id":"0610-16.6.2","title":"HIV as an example of an STI","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.6.2, page 36"},
+    {"id":"0610-16.6.3","title":"Difference between HIV and AIDS","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.6.3, page 36"},
+    {"id":"0610-16.6.4","title":"HIV transmission and prevention","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.6.4, page 36"},
+    {"id":"0610-16.6.5","title":"Public health and STI prevention","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 16.6.5, page 36"},
+    {"id":"0610-17.1.1","title":"Chromosomes and DNA","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.1.1, page 36"},
+    {"id":"0610-17.1.2","title":"Genes and proteins","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.1.2, page 36"},
+    {"id":"0610-17.1.3","title":"Alleles","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.1.3, page 36"},
+    {"id":"0610-17.1.4","title":"Sex chromosomes and inheritance","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.1.4, page 36"},
+    {"id":"0610-17.1.5","title":"Base sequences and amino acid order","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.5, page 36"},
+    {"id":"0610-17.1.6","title":"Amino acid order and protein shape","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.6, page 36"},
+    {"id":"0610-17.1.7","title":"Proteins and cell function","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.7, page 37"},
+    {"id":"0610-17.1.8","title":"DNA, mRNA and the ribosome","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.8, page 37"},
+    {"id":"0610-17.1.9","title":"Gene expression in different cells","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.9, page 37"},
+    {"id":"0610-17.1.10","title":"Haploid nuclei","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.10, page 37"},
+    {"id":"0610-17.1.11","title":"Diploid nuclei","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.11, page 37"},
+    {"id":"0610-17.1.12","title":"Pairs of chromosomes","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.1.12, page 37"},
+    {"id":"0610-17.2.1","title":"Mitosis and genetic identity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.2.1, page 38"},
+    {"id":"0610-17.2.2","title":"Roles of mitosis","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.2.2, page 38"},
+    {"id":"0610-17.2.3","title":"DNA replication before mitosis","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.2.3, page 38"},
+    {"id":"0610-17.2.4","title":"Chromosome separation in mitosis","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.2.4, page 38"},
+    {"id":"0610-17.2.5","title":"Stem cells and differentiation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.2.5, page 38"},
+    {"id":"0610-17.3.1","title":"Meiosis in gamete formation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.3.1, page 38"},
+    {"id":"0610-17.3.2","title":"Reduction of chromosome number","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.3.2, page 38"},
+    {"id":"0610-17.4.1","title":"Inheritance of genetic information","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.4.1, page 39"},
+    {"id":"0610-17.4.2","title":"Genotype","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.4.2, page 39"},
+    {"id":"0610-17.4.3","title":"Phenotype","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.4.3, page 39"},
+    {"id":"0610-17.4.5","title":"True breeding","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.4.5, page 39"},
+    {"id":"0610-17.4.7","title":"Inheritance from heterozygotes","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.4.7, page 39"},
+    {"id":"0610-17.4.10","title":"Interpreting inheritance pedigrees","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 17.4.10, page 39"},
+    {"id":"0610-17.4.14","title":"Codominance","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.4.14, page 39"},
+    {"id":"0610-17.4.15","title":"ABO blood groups","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.4.15, page 39"},
+    {"id":"0610-17.4.16","title":"Sex-linked characteristics","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.4.16, page 39"},
+    {"id":"0610-17.4.17","title":"Red-green colour blindness","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.4.17, page 39"},
+    {"id":"0610-17.4.18","title":"Predicting codominant and sex-linked inheritance","levelIds":["extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Supplement 17.4.18, page 39"},
+    {"id":"0610-18.1.1","title":"Meaning of variation","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.1.1, page 40"},
+    {"id":"0610-18.1.2","title":"Continuous variation","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.1.2, page 40"},
+    {"id":"0610-18.1.3","title":"Discontinuous variation","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.1.3, page 40"},
+    {"id":"0610-18.1.4","title":"Genes and discontinuous traits","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.1.4, page 40"},
+    {"id":"0610-18.1.5","title":"Investigating types of variation","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 18.1.5, page 40"},
+    {"id":"0610-18.1.8","title":"Factors that increase mutation rates","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.1.8, page 40"},
+    {"id":"0610-18.1.9","title":"Changes in DNA base sequences","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 18.1.9, page 40"},
+    {"id":"0610-18.1.10","title":"Sources of genetic variation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 18.1.10, page 40"},
+    {"id":"0610-18.2.1","title":"Meaning of an adaptive feature","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.2.1, page 40"},
+    {"id":"0610-18.2.2","title":"Interpreting adaptations from evidence","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.2.2, page 40"},
+    {"id":"0610-18.2.3","title":"Adaptations of hydrophytes and xerophytes","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 18.2.3, page 40"},
+    {"id":"0610-18.3.2","title":"Human selection of traits","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.3.2, page 41"},
+    {"id":"0610-18.3.3","title":"Effects of selective breeding over generations","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 18.3.3, page 41"},
+    {"id":"0610-18.3.4","title":"Adaptation of populations over generations","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 18.3.4, page 41"},
+    {"id":"0610-18.3.5","title":"Antibiotic resistance as a selection example","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 18.3.5, page 41"},
+    {"id":"0610-18.3.6","title":"Natural selection and selective breeding","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 18.3.6, page 41"},
+    {"id":"0610-19.1.2","title":"Energy transfers and losses","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.1.2, page 41"},
+    {"id":"0610-19.2.1","title":"Energy transfer in a food chain","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.1, page 42"},
+    {"id":"0610-19.2.2","title":"Reading and building food chains","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.2, page 42"},
+    {"id":"0610-19.2.7","title":"Herbivores","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.7, page 42"},
+    {"id":"0610-19.2.8","title":"Carnivores","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.8, page 42"},
+    {"id":"0610-19.2.10","title":"Effects of changing a food web","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.10, page 42"},
+    {"id":"0610-19.2.11","title":"Pyramids of numbers and biomass","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.11, page 42"},
+    {"id":"0610-19.2.12","title":"Comparing pyramids of numbers and biomass","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.12, page 42"},
+    {"id":"0610-19.2.13","title":"Trophic levels","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.2.13, page 42"},
+    {"id":"0610-19.2.15","title":"Pyramids of energy","levelIds":["extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Supplement 19.2.15, page 42"},
+    {"id":"0610-19.2.16","title":"Comparing types of ecological pyramid","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 19.2.16, page 42"},
+    {"id":"0610-19.2.17","title":"Inefficient energy transfers","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 19.2.17, page 42"},
+    {"id":"0610-19.2.18","title":"Energy loss and limits on food chain length","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 19.2.18, page 42"},
+    {"id":"0610-19.2.19","title":"Energy efficiency of crops and livestock","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 19.2.19, page 42"},
+    {"id":"0610-19.4.5","title":"Stages of population growth","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.4.5, page 43"},
+    {"id":"0610-19.4.6","title":"Interpreting population graphs","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 19.4.6, page 43"},
+    {"id":"0610-19.4.7","title":"Limits on population growth","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 19.4.7, page 43"},
+    {"id":"0610-20.1.1","title":"Ways to increase food production","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.1.1, page 44"},
+    {"id":"0610-20.1.2","title":"Tradeoffs of monocultures","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.1.2, page 44"},
+    {"id":"0610-20.1.3","title":"Tradeoffs of intensive livestock production","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.1.3, page 44"},
+    {"id":"0610-20.2.1","title":"Meaning of biodiversity","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.2.1, page 44"},
+    {"id":"0610-20.2.2","title":"Drivers of habitat destruction","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.2.2, page 44"},
+    {"id":"0610-20.2.3","title":"Human effects on food webs","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.2.3, page 44"},
+    {"id":"0610-20.2.4","title":"Consequences of deforestation","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.2.4, page 44"},
+    {"id":"0610-20.3.2","title":"Persistent plastic waste","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.3.2, page 45"},
+    {"id":"0610-20.3.3","title":"Air pollution sources and effects","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.3.3, page 45"},
+    {"id":"0610-20.3.4","title":"Eutrophication","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 20.3.4, page 45"},
+    {"id":"0610-20.4.2","title":"Conserving resources","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.4.2, page 46"},
+    {"id":"0610-20.4.3","title":"Causes of endangerment","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 20.4.3, page 46"},
+    {"id":"0610-20.4.5","title":"Sustainable forestry","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 20.4.5, page 46"},
+    {"id":"0610-20.4.6","title":"Sustainable fisheries","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 20.4.6, page 46"},
+    {"id":"0610-20.4.7","title":"Reasons to conserve biodiversity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 20.4.7, page 46"},
+    {"id":"0610-20.4.8","title":"Assisted breeding in conservation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 20.4.8, page 46"},
+    {"id":"0610-20.4.9","title":"Small populations and genetic diversity","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 20.4.9, page 46"},
+    {"id":"0610-21.1.1","title":"Reasons for using bacteria in biotechnology","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 21.1.1, page 46"},
+    {"id":"0610-21.1.2","title":"Properties of microorganisms in biotechnology","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 21.1.2, page 46"},
+    {"id":"0610-21.2.4","title":"Enzymes in biological detergents","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Core 21.2.4, page 47"},
+    {"id":"0610-21.2.5","title":"Lactase and lactose-free milk","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 21.2.5, page 47"},
+    {"id":"0610-21.2.6","title":"Industrial fermentation concepts","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 21.2.6, page 47"},
+    {"id":"0610-21.2.7","title":"Environmental effects on industrial fermentation","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 21.2.7, page 47"},
+    {"id":"0610-21.3.1","title":"Meaning of genetic modification","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 21.3.1, page 47"},
+    {"id":"0610-21.3.2","title":"Applications of genetic modification","levelIds":["core","extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Core 21.3.2, page 48"},
+    {"id":"0610-21.3.3","title":"Bacterial gene-transfer procedure (not assessed in this trainer)","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 21.3.3, page 47"},
+    {"id":"0610-21.3.4","title":"Benefits and risks of genetic modification","levelIds":["extended"],"assessment":"direct","sourceReference":"Cambridge 0610 (2026–2028), Supplement 21.3.4, page 48"},
+    {"id":"0610-AO3-apparatus","title":"Apparatus selection, reading and safe use","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 50–53"},
+    {"id":"0610-AO3-drawing","title":"Biological and apparatus diagrams","levelIds":["core","extended"],"assessment":"support-only","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 50–51"},
+    {"id":"0610-AO3-measurement","title":"Measurement, repeat readings and units","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 51"},
+    {"id":"0610-AO3-tables","title":"Recording observations and measurements","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 51"},
+    {"id":"0610-AO3-graphs","title":"Graphing, gradients and interpolation","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 51"},
+    {"id":"0610-AO3-conclusions","title":"Evidence-based conclusions and data evaluation","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 51"},
+    {"id":"0610-AO3-improvements","title":"Limitations, errors and improvements","levelIds":["core","extended"],"assessment":"both","sourceReference":"Cambridge 0610 (2026–2028), Practical assessment, pages 51"}
+  ]
+}

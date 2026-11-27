@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 337" role="img" aria-labelledby="title desc">
+  <title id="title">Four points on coordinate axes</title>
+  <desc id="desc">A is three units left and two units up from the origin. B is two units right and three up. C is two units left and three down. D is three units right and two down.</desc>
+  <g fill="none" stroke="currentColor">
+    <path opacity=".18" d="M53 48H293 M53 78H293 M53 108H293 M53 138H293 M53 198H293 M53 228H293 M53 258H293 M53 288H293 M53 48V288 M83 48V288 M113 48V288 M143 48V288 M203 48V288 M233 48V288 M263 48V288 M293 48V288"/>
+    <path stroke-width="2" d="M40 168H306 M173 301V35"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle">
+    <circle cx="83" cy="108" r="4"/><circle cx="233" cy="78" r="4"/><circle cx="113" cy="258" r="4"/><circle cx="263" cy="228" r="4"/>
+    <text x="81" y="98">A</text><text x="233" y="67">B</text><text x="113" y="247">C</text><text x="263" y="217">D</text>
+    <text x="83" y="187">−3</text><text x="113" y="187">−2</text><text x="143" y="187">−1</text><text x="164" y="184">0</text><text x="203" y="187">1</text><text x="233" y="187">2</text><text x="263" y="187">3</text>
+    <text x="188" y="82">3</text><text x="188" y="112">2</text><text x="188" y="142">1</text><text x="188" y="202">−1</text><text x="188" y="232">−2</text><text x="188" y="262">−3</text>
+    <text x="314" y="173">x</text><text x="174" y="24">y</text>
+  </g>
+</svg>

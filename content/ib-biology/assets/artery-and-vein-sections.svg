@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 695 235" role="img" aria-labelledby="title">
+<title id="title">Equal-scale models of two vessel cross sections</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="161" cy="112" rx="82" ry="82" fill="#dca696" stroke="#17283b"/><ellipse cx="161" cy="112" rx="38" ry="38" fill="#fff" stroke="#17283b"/><ellipse cx="494" cy="112" rx="99" ry="70" fill="#9ebed4" stroke="#17283b"/><ellipse cx="494" cy="112" rx="84" ry="53" fill="#fff" stroke="#17283b"/><text x="27" y="215" >X: wall thickness relative to lumen</text><text x="366" y="215" >Y: wall thickness relative to lumen</text><text x="134" y="118" >Lumen</text><text x="465" y="118" >Lumen</text><path d="M672 22L672 51" stroke="#17283b" fill="none"/><text x="584" y="23" font-size="13">Same scale</text>
+</g>
+</svg>

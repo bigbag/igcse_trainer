@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 236" role="img" aria-labelledby="title">
+<title id="title">Toy example of transcription and codon reading</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="31" y="30" >Toy sequences for reading, not a laboratory template</text><text x="28" y="81" >DNA template</text><text x="205" y="81" >3′    TAC     CGG     AAA     ATT    5′</text><text x="28" y="130" >mRNA</text><text x="205" y="130" >5′    AUG     GCC     UUU     UAA    3′</text><text x="28" y="179" >Output</text><text x="246" y="179" >Met      Ala       Phe      Stop signal</text><path d="M28 101L644 101" stroke="#b3c0cd" stroke-dasharray="5 5" fill="none"/><path d="M28 151L644 151" stroke="#b3c0cd" stroke-dasharray="5 5" fill="none"/><text x="27" y="218" font-size="13">The ribosome reads the RNA in triplets. Stop is not an amino acid.</text>
+</g>
+</svg>

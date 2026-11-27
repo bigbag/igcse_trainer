@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 639 251" role="img" aria-labelledby="title desc">
+  <title id="title">Ruler and compass constructions</title>
+  <desc id="desc">Left panel: compass arcs centred on A and B meet at P and Q. Line PQ crosses AB halfway and at right angles. Right panel: for a triangle with AB 80 mm, take the intersection of a radius-50 mm arc centred at A and a radius-60 mm arc centred at B, then join that point C to A and B.</desc>
+  <defs><clipPath id="left-panel"><rect x="27" y="26" width="245" height="194"/></clipPath><clipPath id="right-panel"><rect x="340" y="30" width="275" height="168"/></clipPath></defs>
+  <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="5 5" opacity=".7">
+    <g clip-path="url(#left-panel)"><circle cx="65" cy="122" r="120"/><circle cx="225" cy="122" r="120"/></g>
+    <g clip-path="url(#right-panel)"><circle cx="390" cy="201" r="100"/><circle cx="550" cy="201" r="120"/></g>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M65 122H225 M145 32.56V211.44 M145 113H154V122 M390 201L456.25 126.09 550 201Z"/></g>
+  <g fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle"><text x="145" y="18">Perpendicular bisector</text><text x="476" y="18">Triangle from three sides</text><text x="64" y="143">A</text><text x="225" y="143">B</text><text x="161" y="41">P</text><text x="150" y="233">Q</text><text x="82" y="242">AB = 80 mm</text><text x="389" y="223">A</text><text x="550" y="223">B</text><text x="453" y="118">C</text><text x="404" y="159">50 mm</text><text x="530" y="157">60 mm</text><text x="472" y="225">80 mm</text></g>
+</svg>

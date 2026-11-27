@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 657 325" role="img" aria-labelledby="title">
+<title id="title">Kidney cross section and enlarged nephron with glomerulus, tubule and collecting duct</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M177 45Q111 24 81 80Q55 132 80 196Q113 260 173 228Q216 206 211 158Q206 133 182 135Q206 121 209 96Q216 59 177 45Z" fill="#e3a8a1" stroke="#17283b" stroke-width="2"/>
+<path d="M168 61Q122 44 99 90Q76 140 100 183Q123 226 160 216Q181 204 188 179L162 163L149 112L189 95Q186 72 168 61Z" fill="#f0c7ba" stroke="#17283b" stroke-width="1.5"/>
+<path d="M106 89L131 72L147 120Z" fill="#b97277" stroke="#17283b" stroke-width="1.5"/>
+<path d="M95 124L99 154L150 143Z" fill="#b97277" stroke="#17283b" stroke-width="1.5"/>
+<path d="M107 177L123 196L155 164Z" fill="#b97277" stroke="#17283b" stroke-width="1.5"/>
+<path d="M145 202L168 191L165 170Z" fill="#b97277" stroke="#17283b" stroke-width="1.5"/>
+<path d="M145 139Q174 144 197 153Q207 171 208 202L219 265L203 266L193 211Q189 176 164 163Z" fill="#eee4bb" stroke="#17283b" stroke-width="1.5"/>
+<text x="34" y="59" >A</text>
+<path d="M51 56L102 65" stroke="#17283b" fill="none"/>
+<text x="37" y="166" >B</text>
+<path d="M55 160L112 139" stroke="#17283b" fill="none"/>
+<text x="218" y="283" >Ureter</text>
+<path d="M231 269L214 252" stroke="#17283b" fill="none"/>
+<text x="107" y="300" >Kidney section</text>
+<ellipse cx="376" cy="91" rx="46" ry="38" fill="#f4ded2" stroke="#17283b"/>
+<path d="M314 75H350q14-20 24 4q23-19 28 3q12 15 0 23q-10 10-20 1q-13 12-24-2q-10-10-2-20" fill="none" stroke="#a14252" stroke-width="3"/>
+<path d="M412 96Q425 96 434 104q33 6 47 67q19 23-5 57q-9 13 13 22" fill="none" stroke="#a14252" stroke-width="2"/>
+<path d="M322 70l8 5-8 5 M417 94l8 5-8 3" fill="none" stroke="#a14252" stroke-width="2"/>
+<text x="285" y="58" font-size="12">Blood in</text>
+<text x="469" y="267" font-size="12">Blood out</text>
+<path d="M489 250v7" stroke="#a14252" fill="none"/>
+<path d="M391 99q-7 14-19 4q-13 8-19-4" fill="none" stroke="#a14252" stroke-width="3"/>
+<path d="M403 108q23 5 31 21q6 15-19 23q-18 8 6 14q22 8 7 23v55q0 25 20 25q15 0 16-26v-49q14-6 29-2q13 7 23 2h16" fill="none" stroke="#9a8547" stroke-width="8"/>
+<path d="M534 150v126" fill="none" stroke="#9a8547" stroke-width="9"/>
+<path d="M458 67L400 86" stroke="#17283b" fill="none"/><text x="463" y="72" >Glomerulus</text>
+<path d="M443 102L408 105" stroke="#17283b" fill="none"/><text x="448" y="107" >Capsule</text>
+<text x="461" y="132" font-size="12">Associated blood vessels</text>
+<path d="M473 138L451 130" stroke="#17283b" fill="none"/>
+<text x="364" y="218" >Tubule</text>
+<path d="M407 213L426 214" stroke="#17283b" fill="none"/>
+<path d="M545 181L535 186" stroke="#17283b" fill="none"/><text x="550" y="186" >Collecting duct</text>
+<text x="344" y="305" font-size="13">Nephron model (not the same scale)</text>
+</g>
+</svg>

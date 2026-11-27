@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 681 318" role="img" aria-labelledby="title">
+<title id="title">Human breathing system with airway branches, lung, diaphragm and an enlarged group of alveoli</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M276 158Q237 83 184 97Q112 111 116 234Q137 254 258 229Z" fill="#e1b4b4" stroke="#17283b" stroke-width="2"/>
+<path d="M289 158Q327 83 380 97Q452 111 448 234Q425 255 308 229Z" fill="#e1b4b4" stroke="#17283b" stroke-width="2"/>
+<path d="M269 42h24l2 70 57 38-12 17-57-35-50 34-12-17 48-37z" fill="#ead5ba" stroke="#17283b" stroke-width="2"/>
+<rect x="263" y="26" width="36" height="21" rx="8" fill="#dbadab" stroke="#17283b"/>
+<path d="M271 54L291 54" stroke="#785838" fill="none"/>
+<path d="M271 64L291 64" stroke="#785838" fill="none"/>
+<path d="M271 74L291 74" stroke="#785838" fill="none"/>
+<path d="M271 84L291 84" stroke="#785838" fill="none"/>
+<path d="M271 94L291 94" stroke="#785838" fill="none"/>
+<path d="M238 164l-40 35m29-25-37 6m150-17 45 39m-35-30 39 10" fill="none" stroke="#704f49" stroke-width="7"/>
+<path d="M196 198l-12 14m15-13-3 18m191-18 21 10m-18-6 9 13" fill="none" stroke="#704f49" stroke-width="3"/>
+<path d="M106 246Q282 174 458 246" fill="none" stroke="#70517e" stroke-width="9"/>
+<path d="M94 130q-11 25 1 47" fill="none" stroke="#776c63" stroke-width="4"/>
+<path d="M94 156q-11 25 1 47" fill="none" stroke="#776c63" stroke-width="4"/>
+<path d="M94 182q-11 25 1 47" fill="none" stroke="#776c63" stroke-width="4"/>
+<path d="M94 208q-11 25 1 47" fill="none" stroke="#776c63" stroke-width="4"/>
+<path d="M405 204Q487 172 516 187" fill="none" stroke="#657584" stroke-width="1.3"/>
+<path d="M507 188q14-20 31-23m-13 11 1-24m5 16 26 3" fill="none" stroke="#6f4c48" stroke-width="4"/>
+<ellipse cx="536" cy="164" rx="9" ry="8" fill="#f1d4c0" stroke="#17283b"/>
+<ellipse cx="549" cy="156" rx="9" ry="8" fill="#f1d4c0" stroke="#17283b"/>
+<ellipse cx="562" cy="168" rx="9" ry="8" fill="#f1d4c0" stroke="#17283b"/>
+<ellipse cx="541" cy="183" rx="9" ry="8" fill="#f1d4c0" stroke="#17283b"/>
+<ellipse cx="557" cy="185" rx="9" ry="8" fill="#f1d4c0" stroke="#17283b"/>
+<path d="M528 156q13-13 30-5q20 12 14 29q-7 15-34 14" fill="none" stroke="#a14862" stroke-width="2.8"/>
+<text x="26" y="54" >Larynx</text>
+<path d="M83 49L265 37" stroke="#17283b" fill="none"/>
+<text x="37" y="96" >A</text>
+<path d="M53 90L270 80" stroke="#17283b" fill="none"/>
+<text x="32" y="136" >Ribs</text>
+<path d="M67 132L94 131" stroke="#17283b" fill="none"/>
+<text x="27" y="210" >Lung</text>
+<path d="M68 207L130 203" stroke="#17283b" fill="none"/>
+<path d="M467 115L323 145" stroke="#17283b" fill="none"/><text x="472" y="120" >Bronchus</text>
+<path d="M466 142L388 203" stroke="#17283b" fill="none"/><text x="471" y="147" >Bronchioles</text>
+<path d="M592 170L569 164" stroke="#17283b" fill="none"/><text x="597" y="175" >Alveoli</text>
+<path d="M566 208L558 191" stroke="#17283b" fill="none"/><text x="571" y="213" >Capillaries</text>
+<text x="281" y="289" text-anchor="middle">B</text>
+<path d="M282 273L282 211" stroke="#17283b" fill="none"/>
+</g>
+</svg>

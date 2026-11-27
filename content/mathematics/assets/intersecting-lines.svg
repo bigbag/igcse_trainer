@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 294" role="img" aria-labelledby="title desc">
+  <title id="title">Solutions of two linear equations on a graph</title>
+  <desc id="desc">The descending line x + y = 5 runs through (0, 5) and (5, 0). The ascending line y = 2x − 1 runs through (1, 1) and (3, 5). They meet at (2, 3).</desc>
+  <g fill="none" stroke="currentColor">
+    <path d="M55 44H295 M55 84H295 M55 124H295 M55 164H295 M55 204H295 M95 44V244 M135 44V244 M175 44V244 M215 44V244 M255 44V244 M295 44V244" opacity=".2"/>
+    <path d="M55 28V244H313 M55 44L255 244 M75 244L175 44" stroke-width="2"/>
+    <path d="M55 124H135V244" stroke-dasharray="3 4"/>
+  </g>
+  <circle cx="135" cy="124" r="4" fill="currentColor"/>
+  <g fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle">
+    <text x="45" y="262">0</text><text x="95" y="262">1</text><text x="135" y="262">2</text><text x="175" y="262">3</text><text x="215" y="262">4</text><text x="255" y="262">5</text><text x="295" y="262">6</text>
+    <text x="36" y="209">1</text><text x="36" y="169">2</text><text x="36" y="129">3</text><text x="36" y="89">4</text><text x="36" y="49">5</text><text x="33" y="25">y</text><text x="309" y="266">x</text>
+    <text x="236" y="215">x + y = 5</text><text x="229" y="58">y = 2x − 1</text>
+  </g>
+</svg>

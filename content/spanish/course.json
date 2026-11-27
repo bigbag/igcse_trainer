@@ -1,0 +1,214 @@
+{
+  "course": {
+    "id": "spanish",
+    "title": "Spanish",
+    "board": "Cambridge International",
+    "syllabusCode": "0530",
+    "examYear": 2027,
+    "syllabusUrl": "https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf",
+    "levels": [
+      {
+        "id": "standard",
+        "title": "Standard"
+      }
+    ],
+    "defaultLevelId": "standard"
+  },
+  "objectives": [
+    {
+      "id": "0530-R1",
+      "title": "Understand main points and key information in everyday texts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective R1; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-R2",
+      "title": "Understand authentic factual texts on familiar topics",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective R2; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-R3",
+      "title": "Understand events, ideas, opinions and attitudes in written texts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective R3; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-R4",
+      "title": "Select relevant information from predictable written texts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective R4; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-W1",
+      "title": "Complete simple factual form fields",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective W1; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-W2",
+      "title": "Write simple phrases and connected sentences",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective W2; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-W3",
+      "title": "Write connected texts about events, opinions and ambitions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective W3; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-W4",
+      "title": "Use vocabulary and grammatical structures accurately",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "direct",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective W4; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-S1",
+      "title": "Communicate in everyday spoken situations",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective S1; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-S2",
+      "title": "Take part in conversations and express opinions",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective S2; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-S3",
+      "title": "Use vocabulary and structures in speech",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective S3; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-S4",
+      "title": "Maintain spoken interaction",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective S4; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-S5",
+      "title": "Control pronunciation and intonation",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective S5; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-L1",
+      "title": "Understand main points in everyday recordings",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective L1; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-L2",
+      "title": "Understand clear speech on familiar topics",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective L2; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-L3",
+      "title": "Understand events and attitudes in spoken texts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective L3; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {
+      "id": "0530-L4",
+      "title": "Select relevant details from spoken texts",
+      "levelIds": [
+        "standard"
+      ],
+      "assessment": "support-only",
+      "sourceReference": "Cambridge 0530 (2025–2027), assessment objective L4; https://www.cambridgeinternational.org/Images/664626-2025-2027-syllabus.pdf"
+    },
+    {"id":"0530-topic-a","title":"Everyday activities: time, food, health and transport","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Subject content, page 14"},
+    {"id":"0530-topic-b","title":"Personal and social life: relationships, home and leisure","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Subject content, page 14"},
+    {"id":"0530-topic-c","title":"The world around us: places, environment, technology and services","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Subject content, page 14"},
+    {"id":"0530-topic-d","title":"Education and the world of work","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Subject content, page 14"},
+    {"id":"0530-topic-e","title":"Countries, languages, cultures and celebrations","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Subject content, page 14"},
+    {"id":"0530-g-nouns","title":"Gender and number of nouns","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-articles","title":"Articles, contractions and neuter lo","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-adjectives","title":"Adjective agreement, position, demonstratives and possessives","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-adverbs","title":"Adverbs and adverbial phrases","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-comparison","title":"Comparatives and superlatives","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-pronouns","title":"Subject, object, prepositional, reflexive, possessive, relative and demonstrative pronouns","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-indefinites","title":"Indefinite adjectives and pronouns","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-interrogatives","title":"Question words and question phrases","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 25"},
+    {"id":"0530-g-verb-forms","title":"Regular, irregular, reflexive and stem-changing verb forms","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-negatives","title":"Negation and negative words","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-verb-patterns","title":"Impersonal se, ser and estar, tener expressions, gustar and weather","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-nonpast","title":"Present, progressive, immediate future, future and conditional","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-past","title":"Preterite, imperfect, imperfect progressive, perfect and pluperfect","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-passive","title":"Gerunds and the passive voice","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-commands","title":"Imperatives and polite or negative commands","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-subjunctive","title":"Present and imperfect subjunctive in common contexts","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-prepositions","title":"Prepositions and the personal a","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-conjunctions","title":"Joining clauses with conjunctions","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-g-quantities","title":"Numbers, quantities, dates, clock time and desde hace","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Grammar and structures, page 26"},
+    {"id":"0530-vocabulary-inference","title":"Inferring unfamiliar vocabulary from context","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Vocabulary guide, page 27"},
+    {"id":"0530-p1-short","title":"Listen for details in short messages","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 1 questions 1–8, page 15"},
+    {"id":"0530-p1-factual","title":"Listen for facts in a dialogue or monologue","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 1 questions 9–14, page 15"},
+    {"id":"0530-p1-match","title":"Match people, places or activities with spoken details","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 1 questions 15–19, page 15"},
+    {"id":"0530-p1-dialogue","title":"Choose among three options after an interview or discussion","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 1 questions 20–28, page 16"},
+    {"id":"0530-p1-long","title":"Choose among four options after an interview or discussion","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 1 questions 29–34, page 16"},
+    {"id":"0530-p1-multi","title":"Find two details in a spoken interview or discussion","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 1 questions 35–37, page 16"},
+    {"id":"0530-p2-pictures","title":"Match simple sentences to pictures","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Paper 2 group 1, page 17"},
+    {"id":"0530-p2-signs","title":"Match signs and notices to meanings","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Paper 2 group 2, page 17"},
+    {"id":"0530-p2-facts","title":"Answer choices about details in a short written text","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Paper 2 group 3, page 17"},
+    {"id":"0530-p2-messages","title":"Give short Spanish answers about a long written message","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0530 (2025–2027), Paper 2 group 4, page 17"},
+    {"id":"0530-p2-match","title":"Match people’s needs to suitable listings","levelIds":["standard"],"assessment":"direct","sourceReference":"Cambridge 0530 (2025–2027), Paper 2 group 5, page 17"},
+    {"id":"0530-p2-article","title":"Give short Spanish answers about an article","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0530 (2025–2027), Paper 2 group 6, page 18"},
+    {"id":"0530-p3-role-play","title":"Complete a role play in Spanish","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 3, pages 19–23"},
+    {"id":"0530-p3-conversation","title":"Give opinions and describe experiences in two conversations","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 3, pages 19–23"},
+    {"id":"0530-p4-form","title":"Complete a form with brief, relevant information","levelIds":["standard"],"assessment":"both","sourceReference":"Cambridge 0530 (2025–2027), Paper 4 question 1, page 24"},
+    {"id":"0530-p4-directed","title":"Write an 80–90 word directed response","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 4 question 2, page 24"},
+    {"id":"0530-p4-extended","title":"Write a 130–140 word letter, email, article or blog","levelIds":["standard"],"assessment":"support-only","sourceReference":"Cambridge 0530 (2025–2027), Paper 4 question 3, page 24"}
+  ]
+}

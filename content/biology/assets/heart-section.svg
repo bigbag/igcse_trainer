@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 335" role="img" aria-labelledby="title">
+<title id="title">Front-view schematic section of the human heart with chambers, blood vessels and valves</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M251 105Q220 76 184 102Q141 128 150 192Q162 254 231 282Q266 318 292 307Q330 314 383 245Q426 192 413 143Q398 92 342 97Q297 101 282 129Z" fill="#d28d8e" stroke="#17283b" stroke-width="2.5"/>
+<path d="M157 127Q144 104 166 82L166 22H189V92Q207 92 221 110L228 166Q171 181 157 150Z" fill="#dcecf3" stroke="#17283b" stroke-width="1.5"/>
+<path d="M165 172Q185 162 231 174Q253 191 266 214L269 279Q163 241 165 172Z" fill="#dcecf3" stroke="#17283b" stroke-width="1.5"/>
+<path d="M286 164Q301 109 348 109L424 124L421 144L365 134Q358 160 342 172Z" fill="#f6d4d4" stroke="#17283b" stroke-width="1.5"/>
+<path d="M295 180Q324 166 367 175Q380 223 333 270Q312 290 288 288L281 229Z" fill="#f6d4d4" stroke="#17283b" stroke-width="1.5"/>
+<path d="M236 199Q239 166 246 141Q258 119 250 84Q235 49 212 52L211 28Q271 22 284 77Q300 114 274 156L261 204Z" fill="#b4d8e6" stroke="#17283b" stroke-width="1.5"/>
+<path d="M311 181Q287 124 300 79Q310 31 357 28Q400 23 425 55L408 71Q378 41 347 58Q314 84 333 126L341 176Z" fill="#e5a0a1" stroke="#17283b" stroke-width="1.5"/>
+<path d="M186 171Q201 188 218 173M305 174Q333 190 350 173M297 151Q314 140 333 150M245 163Q257 149 274 156" fill="none" stroke="#17283b" stroke-width="2.5"/>
+<path d="M367 218q26-18 23-63q-3-17-15-30" fill="none" stroke="#963347" stroke-width="4"/>
+<text x="45" y="40" >Vena cava</text>
+<path d="M121 35L167 35" stroke="#17283b" fill="none"/>
+<text x="10" y="83" >Pulmonary artery</text>
+<path d="M139 78L253 84" stroke="#17283b" fill="none"/>
+<text x="12" y="139" >Right atrium</text>
+<path d="M109 134L178 137" stroke="#17283b" fill="none"/>
+<text x="126" y="175" >A</text>
+<path d="M141 170L190 172" stroke="#17283b" fill="none"/>
+<text x="13" y="239" >Right ventricle</text>
+<path d="M122 233L195 220" stroke="#17283b" fill="none"/>
+<path d="M454 47L409 56" stroke="#17283b" fill="none"/><text x="459" y="52" >Aorta</text>
+<path d="M454 121L416 132" stroke="#17283b" fill="none"/><text x="459" y="126" >Pulmonary vein</text>
+<path d="M454 149L315 150" stroke="#17283b" fill="none"/><text x="459" y="154" >B</text>
+<path d="M454 173L353 153" stroke="#17283b" fill="none"/><text x="459" y="178" >Left atrium</text>
+<path d="M454 203L389 184" stroke="#17283b" fill="none"/><text x="459" y="208" >Coronary artery</text>
+<path d="M454 234L345 226" stroke="#17283b" fill="none"/><text x="459" y="239" >Left ventricle</text>
+<path d="M454 279L278 261" stroke="#17283b" fill="none"/><text x="459" y="284" >C</text>
+<text x="23" y="322" font-size="13">Front view: the heart’s right appears on your left.</text>
+</g>
+</svg>

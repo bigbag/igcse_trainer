@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-labelledby="title desc">
+<title id="title">Pyramid of energy</title>
+<desc id="desc">Producer, primary consumer and secondary consumer bars represent 12 000, 1 800 and 200 kJ per square metre per year respectively.</desc>
+<rect width="600" height="260" fill="white"/>
+<g font-family="system-ui,sans-serif" font-size="17" fill="#17283b">
+<text x="20" y="28">Energy (kJ / m² / year)</text>
+<rect x="298" y="58" width="4" height="32" fill="#c499ab"/><text x="325" y="80">Secondary consumer: 200</text>
+<rect x="282" y="110" width="36" height="32" fill="#dbb57e"/><text x="335" y="132">Primary consumer: 1 800</text>
+<rect x="180" y="162" width="240" height="32" fill="#9cba8b"/><text x="300" y="185" text-anchor="middle">Producer: 12 000</text>
+<text x="20" y="236" font-size="14">Bar widths are proportional to energy at each level.</text>
+</g>
+</svg>

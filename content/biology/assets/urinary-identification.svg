@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title">
+<title id="title">Urinary system with four numbered structures</title>
+<g fill="#edc4bd" stroke="#17283b" stroke-width="3" stroke-linejoin="round"><path d="M165 65C110 15 75 80 105 140C120 170 150 155 165 130C145 120 145 78 165 65Z"/><path d="M435 65C490 15 525 80 495 140C480 170 450 155 435 130C455 120 455 78 435 65Z"/><path d="M230 270C230 245 260 245 300 245C340 245 370 245 370 270C370 320 340 345 300 345C260 345 230 320 230 270Z"/></g>
+<g fill="none" stroke="#17283b" stroke-width="5"><path d="M155 135C160 190 225 210 245 260 M445 135C440 190 375 210 355 260 M300 345V405"/></g>
+<g fill="none" stroke="#17283b" stroke-width="2"><path d="M65 50L115 75 M90 205L189 195 M420 300L360 290 M380 385H303"/></g><g font-family="system-ui,sans-serif" font-size="22" fill="#17283b"><text x="45" y="50">1</text><text x="70" y="210">2</text><text x="425" y="305">3</text><text x="385" y="390">4</text></g></svg>

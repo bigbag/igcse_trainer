@@ -1,0 +1,681 @@
+[
+  {
+    "sourceId": "geography-yellow-river-landsat",
+    "sourceReference": "Jesse Allen, NASA Earth Observatory, using USGS Landsat data: https://science.nasa.gov/earth/earth-observatory/yellow-river-delta-china-36236/",
+    "decision": "lesson-only",
+    "reason": "The 1979 and 2000 images use NASA's media guidelines for educational reuse: https://www.nasa.gov/nasa-brand-center/images-and-media/. The lessons credit NASA and USGS.",
+    "objectiveIds": ["geography-1-physical-geographical-skills","geography-2-human-skills"],
+    "rights": "permitted"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-1a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-1a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-1c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-1c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-2b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-2b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-2c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-2c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-3a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-3a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-3b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-3b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-clause-1-3c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-1-3c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-1b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-1b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-1c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-1c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-2a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-2a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-2b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-2b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-2c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-2c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-3a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-3a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-clause-2-3b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-2-3b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-1a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-1a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-2a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-2a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-2b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-2b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-2c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-2c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-3a",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-3a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-3b",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-3b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-clause-3-3c",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original questions and options written for this course.",
+    "objectiveIds": [
+      "geography-1-3-3c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-basin",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-1-1b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-rivers-transport",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-1-2a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-drift",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-2-1a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coasts-defence",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-2-3c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-boundary",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-3-1c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazards-cyclone",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-3-1b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-river-fieldwork-discharge",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-river-fieldwork"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-river-fieldwork-gradient",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-river-fieldwork"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coastal-fieldwork-mean",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-coastal-fieldwork"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-coastal-fieldwork-sampling",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-coastal-fieldwork"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazardous-fieldwork-proportion",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-hazardous-fieldwork"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-hazardous-fieldwork-evidence",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-hazardous-fieldwork"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-physical-geographical-skills-scale",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-physical-geographical-skills"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geography-physical-physical-geographical-skills-statistics",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1",
+    "decision": "rewritten",
+    "reason": "Original prompts and answer choices written for this course.",
+    "objectiveIds": [
+      "geography-1-physical-geographical-skills"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "human-original",
+    "sourceReference": "Original questions written for Pearson 4XGE1 Issue 1 topics 4–6 and Appendices 4–6",
+    "decision": "rewritten",
+    "reason": "Original prompts, distractors and simulated data; no examination questions reproduced.",
+    "objectiveIds": [
+      "geography-2-4-1b",
+      "geography-2-4-1c",
+      "geography-2-4-2a",
+      "geography-2-4-2b",
+      "geography-2-4-3a",
+      "geography-2-4-3b",
+      "geography-2-4-3c",
+      "geography-2-5-1b",
+      "geography-2-5-2a",
+      "geography-2-5-2b",
+      "geography-2-5-2c",
+      "geography-2-5-3a",
+      "geography-2-5-3b",
+      "geography-2-5-3c",
+      "geography-2-6-1b",
+      "geography-2-6-1c",
+      "geography-2-6-2a",
+      "geography-2-6-2b",
+      "geography-2-6-2c",
+      "geography-2-6-3b",
+      "geography-2-6-3c",
+      "geography-2-4-1a",
+      "geography-2-4-2c",
+      "geography-2-5-1a",
+      "geography-2-5-1c",
+      "geography-2-6-1a",
+      "geography-2-6-3a",
+      "geography-2-human-energy-enquiry",
+      "geography-2-human-rural-enquiry",
+      "geography-2-human-urban-enquiry",
+      "geography-2-human-skills"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-1a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.1a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-1a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-1b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.1b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-1b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-1c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.1c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-1c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-2a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.2a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-2a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-2b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.2b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-2b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-2c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.2c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-2c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-3a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.3a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-3a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-3b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.3b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-3b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-7-3c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 7.3c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-7-3c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-1a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.1a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-1a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-1b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.1b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-1b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-1c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.1c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-1c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-2a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.2a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-2a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-2b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.2b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-2b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-2c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.2c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-2c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-3a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.3a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-3a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-3b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.3b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-3b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-8-3c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 8.3c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-8-3c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-1a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.1a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-1a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-1b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.1b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-1b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-1c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.1c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-1c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-2a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.2a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-2a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-2b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.2b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-2b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-2c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.2c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-2c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-3a-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.3a",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-3a"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-3b-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.3b",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-3b"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "global-9-3c-original",
+    "sourceReference": "Original questions for Pearson 4XGE1 Issue 1, 9.3c",
+    "decision": "rewritten",
+    "reason": "Original scenarios, choices and explanations written for this course.",
+    "objectiveIds": [
+      "geography-2-9-3c"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "geo-paper-specification",
+    "sourceReference": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Geography/2023/specification-and-sample-assessments/international-gcse-in-geography-modular-specification.pdf",
+    "decision": "rewritten",
+    "reason": "Use the published assessment structure for original resources, questions and marking guides. Do not copy questions from the specification or exam papers.",
+    "objectiveIds": [
+      "geography-1-paper",
+      "geography-2-paper"
+    ],
+    "rights": "original"
+  }
+]

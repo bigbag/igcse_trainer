@@ -1,0 +1,784 @@
+[
+  {
+    "id": "probability",
+    "title": "Probability and expected frequency",
+    "objectiveIds": [
+      "4MA1-F-6.3A",
+      "4MA1-F-6.3B",
+      "4MA1-F-6.3E",
+      "4MA1-F-6.3F",
+      "4MA1-F-6.3G",
+      "4MA1-F-6.3H",
+      "4MA1-F-6.3I",
+      "4MA1-H-6.3A",
+      "4MA1-H-6.3B",
+      "4MA1-H-6.3D",
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/probability.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-H-6.3A"],"levelIds":["higher"],"source":"lessons/probability-tree-self-check.md"}]
+  },
+  {
+    "id": "algebra",
+    "title": "Algebraic expressions and equations",
+    "objectiveIds": [
+      "4MA1-F-2.1A",
+      "4MA1-F-2.1B",
+      "4MA1-F-2.3A",
+      "4MA1-F-2.3B",
+      "4MA1-F-2.3C",
+      "4MA1-F-2.3D",
+      "4MA1-F-2.2A",
+      "4MA1-F-2.4A",
+      "4MA1-AO1-reasoning"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/algebra.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-AO1-reasoning"],"levelIds":["foundation","higher"],"source":"lessons/algebra-self-check.md"}]
+  },
+  {"id":"higher-algebra","title":"Algebraic manipulation and proof — Higher","objectiveIds":["4MA1-H-2.2A","4MA1-H-2.2B","4MA1-H-2.2C","4MA1-H-2.2D","4MA1-H-2.3A","4MA1-H-2.2E"],"levelIds":["higher"],"lessonSource":"lessons/higher-algebra.md","assessment":"direct","selfChecks":[{"objectiveIds":["4MA1-H-2.2E"],"levelIds":["higher"],"source":"lessons/higher-algebra-self-check.md"}]},
+  {
+    "id": "geometry",
+    "title": "Angles and right triangles",
+    "objectiveIds": [
+      "4MA1-F-4.1A",
+      "4MA1-F-4.1B",
+      "4MA1-F-4.1D",
+      "4MA1-F-4.7A",
+      "4MA1-F-4.1C",
+      "4MA1-F-4.8A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/geometry.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-4.7A"],"levelIds":["foundation","higher"],"source":"lessons/geometry-reasoning-self-check.md"}]
+  },
+  {"id":"polygons","title":"Polygons, their angles and congruence","objectiveIds":["4MA1-F-4.2A","4MA1-F-4.2B","4MA1-F-4.2C","4MA1-F-4.2D","4MA1-F-4.2E","4MA1-F-4.2F","4MA1-F-4.2G"],"levelIds":["foundation","higher"],"lessonSource":"lessons/polygons.md","assessment":"direct"},
+  {"id":"measurement","title":"Reading scales and estimating measurements","objectiveIds":["4MA1-F-4.4A","4MA1-F-4.4C"],"levelIds":["foundation","higher"],"lessonSource":"lessons/measurement.md","assessment":"direct"},
+  {"id":"constructions","title":"Geometric constructions and scale drawings","objectiveIds":["4MA1-F-4.5C","4MA1-F-4.4E","4MA1-F-4.5A","4MA1-F-4.5B","4MA1-F-4.5D"],"levelIds":["foundation","higher"],"lessonSource":"lessons/constructions.md","assessment":"direct","selfChecks":[{"objectiveIds":["4MA1-F-4.4E","4MA1-F-4.5A","4MA1-F-4.5B","4MA1-F-4.5D"],"levelIds":["foundation","higher"],"source":"lessons/constructions-self-check.md"}]},
+  {
+    "id": "statistics",
+    "title": "Averages and spread",
+    "objectiveIds": [
+      "4MA1-F-6.2A",
+      "4MA1-F-6.2C",
+      "4MA1-F-6.2D",
+      "4MA1-H-6.2B",
+      "4MA1-H-6.2C",
+      "4MA1-F-6.2B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/statistics.md",
+    "assessment": "direct"
+  },
+  {"id":"data-presentation","title":"Display and read data","objectiveIds":["4MA1-F-6.1A","4MA1-F-6.1B","4MA1-F-6.1C"],"levelIds":["foundation","higher"],"lessonSource":"lessons/data-presentation.md","assessment":"direct","selfChecks":[{"objectiveIds":["4MA1-F-6.1A","4MA1-F-6.1B"],"levelIds":["foundation","higher"],"source":"lessons/data-presentation-self-check.md"}]},
+  {
+    "id": "rates",
+    "title": "Speed and compound measures",
+    "objectiveIds": [
+      "4MA1-F-4.4G",
+      "4MA1-F-4.4F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/rates.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "finance",
+    "title": "Money, time and reverse percentages",
+    "objectiveIds": [
+      "4MA1-F-4.4B",
+      "4MA1-F-1.6F",
+      "4MA1-F-1.10C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/finance.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "bounds",
+    "title": "Accuracy, bounds and intervals",
+    "objectiveIds": [
+      "4MA1-F-1.8A",
+      "4MA1-F-1.8D",
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/bounds.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "sequences",
+    "title": "Sequences and arithmetic series",
+    "objectiveIds": [
+      "4MA1-F-3.1A",
+      "4MA1-H-3.1A",
+      "4MA1-H-3.1B",
+      "4MA1-H-3.1C",
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/sequences.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "functions",
+    "title": "Function notation — Higher",
+    "objectiveIds": [
+      "4MA1-H-3.2A",
+      "4MA1-H-3.2C",
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D"
+    ],
+    "levelIds": [
+      "higher"
+    ],
+    "lessonSource": "lessons/functions.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "sets",
+    "title": "Sets and Venn diagrams",
+    "objectiveIds": [
+      "4MA1-F-1.5A",
+      "4MA1-F-1.5C",
+      "4MA1-H-1.5A",
+      "4MA1-H-1.5B",
+      "4MA1-H-1.5C",
+      "4MA1-H-1.5D",
+      "4MA1-F-1.5E",
+      "4MA1-F-1.5B",
+      "4MA1-F-1.5D"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/sets.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-1.5E"],"levelIds":["foundation","higher"],"source":"lessons/sets-self-check.md"}]
+  },
+  {"id":"integers","title":"Integers and arithmetic","objectiveIds":["4MA1-F-1.1A","4MA1-F-1.1B","4MA1-F-1.1C","4MA1-F-1.1D","4MA1-F-1.1E","4MA1-F-1.1F","4MA1-F-1.1G"],"levelIds":["foundation","higher"],"lessonSource":"lessons/integers.md","assessment":"direct"},
+  {"id":"decimals","title":"Decimal notation and place value","objectiveIds":["4MA1-F-1.3A","4MA1-F-1.3B","4MA1-F-1.3C","4MA1-F-1.3D","4MA1-F-1.3E"],"levelIds":["foundation","higher"],"lessonSource":"lessons/decimals.md","assessment":"direct"},
+  {"id":"recurring-decimals","title":"Recurring decimals as fractions — Higher","objectiveIds":["4MA1-H-1.3A"],"levelIds":["higher"],"lessonSource":"lessons/recurring-decimals.md","assessment":"direct"},
+  {
+    "id": "number",
+    "title": "Factors, multiples and powers",
+    "objectiveIds": [
+      "4MA1-F-1.1H",
+      "4MA1-F-1.4E"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/number.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "standard-form",
+    "title": "Standard form",
+    "objectiveIds": [
+      "4MA1-H-1.9A",
+      "4MA1-F-1.9A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/standard-form.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "ratio",
+    "title": "Ratio, sharing and scale",
+    "objectiveIds": [
+      "4MA1-F-1.7A",
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/ratio.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "inequalities",
+    "title": "Inequalities on number lines and graphs",
+    "objectiveIds": [
+      "4MA1-F-2.8A",
+      "4MA1-F-2.8B",
+      "4MA1-F-2.8D",
+      "4MA1-F-2.8E",
+      "4MA1-H-2.8A",
+      "4MA1-H-2.8B",
+      "4MA1-F-2.8C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/inequalities.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-2.8C","4MA1-F-2.8D"],"levelIds":["foundation","higher"],"source":"lessons/linear-inequalities-self-check.md"},{"objectiveIds":["4MA1-H-2.8A","4MA1-H-2.8B"],"levelIds":["higher"],"source":"lessons/higher-inequalities-self-check.md"}]
+  },
+  {
+    "id": "graphs",
+    "title": "Coordinates, straight lines and plotting",
+    "objectiveIds": [
+      "4MA1-F-3.3B",
+      "4MA1-F-3.3C",
+      "4MA1-F-3.3D",
+      "4MA1-F-3.3F",
+      "4MA1-F-3.3G",
+      "4MA1-F-3.3I",
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/graphs.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-3.3C","4MA1-F-3.3F","4MA1-F-3.3I"],"levelIds":["foundation","higher"],"source":"lessons/graphs-self-check.md"}]
+  },
+  {"id":"higher-graphs","title":"Curves, transformations and tangents — Higher","objectiveIds":["4MA1-H-3.3A","4MA1-H-3.3B","4MA1-H-3.3C","4MA1-H-3.3D","4MA1-H-3.3E"],"levelIds":["higher"],"lessonSource":"lessons/higher-graphs.md","assessment":"direct","selfChecks":[{"objectiveIds":["4MA1-H-3.3A","4MA1-H-3.3B","4MA1-H-3.3D"],"levelIds":["higher"],"source":"lessons/higher-graphs-self-check.md"}]},
+  {
+    "id": "quadratics",
+    "title": "Quadratic expressions and roots",
+    "objectiveIds": [
+      "4MA1-H-2.7A",
+      "4MA1-H-2.7B",
+      "4MA1-H-2.7C",
+      "4MA1-H-2.7D",
+      "4MA1-F-2.7A",
+      "4MA1-F-2.2E"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/quadratics.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "circle-geometry",
+    "title": "Circle properties",
+    "objectiveIds": [
+      "4MA1-F-4.6A",
+      "4MA1-F-4.7A",
+      "4MA1-H-4.6A",
+      "4MA1-H-4.6B",
+      "4MA1-H-4.7A",
+      "4MA1-H-4.9A",
+      "4MA1-F-4.6B",
+      "4MA1-H-4.6C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/circle-geometry.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-4.7A"],"levelIds":["foundation","higher"],"source":"lessons/circle-reasons-self-check.md"},{"objectiveIds":["4MA1-H-4.7A"],"levelIds":["higher"],"source":"lessons/higher-circle-reasons-self-check.md"}]
+  },
+  {
+    "id": "mensuration",
+    "title": "2D area, 3D surface area and volume",
+    "objectiveIds": [
+      "4MA1-F-4.9B",
+      "4MA1-F-4.10A",
+      "4MA1-F-4.10B",
+      "4MA1-F-4.9C",
+      "4MA1-F-4.9E",
+      "4MA1-F-4.10C",
+      "4MA1-F-4.10D",
+      "4MA1-H-4.10A",
+      "4MA1-H-4.8E",
+      "4MA1-F-4.9D",
+      "4MA1-F-4.10E"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/mensuration.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "trigonometry",
+    "title": "Right-triangle trigonometry",
+    "objectiveIds": [
+      "4MA1-F-4.8C",
+      "4MA1-F-4.8B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/trigonometry.md",
+    "assessment": "direct"
+  },
+  {"id":"higher-triangles","title":"Sine rule, cosine rule and 3D trigonometry — Higher","objectiveIds":["4MA1-H-4.8A","4MA1-H-4.8B","4MA1-H-4.8C","4MA1-H-4.8E","4MA1-H-4.8D","4MA1-H-4.8F"],"levelIds":["higher"],"lessonSource":"lessons/higher-triangles.md","assessment":"direct"},
+  {
+    "id": "vectors",
+    "title": "Vectors — Higher",
+    "objectiveIds": [
+      "4MA1-H-5.1A",
+      "4MA1-H-5.1B",
+      "4MA1-H-5.1C",
+      "4MA1-H-5.1F",
+      "4MA1-H-5.1G",
+      "4MA1-H-5.1D",
+      "4MA1-H-5.1E"
+    ],
+    "levelIds": [
+      "higher"
+    ],
+    "lessonSource": "lessons/vectors.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-H-5.1G"],"levelIds":["higher"],"source":"lessons/vectors-self-check.md"}]
+  },
+  {
+    "id": "transformations",
+    "title": "Reflections and translations",
+    "objectiveIds": [
+      "4MA1-F-5.2D",
+      "4MA1-F-5.2F",
+      "4MA1-F-5.2G",
+      "4MA1-F-5.2I",
+      "4MA1-F-5.2M",
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/transformations.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-5.2E","4MA1-F-5.2G"],"levelIds":["foundation","higher"],"source":"lessons/reflection-translation-self-check.md"}]
+  },
+  {
+    "id": "histograms",
+    "title": "Histograms — Higher",
+    "objectiveIds": [
+      "4MA1-H-6.1A"
+    ],
+    "levelIds": [
+      "higher"
+    ],
+    "lessonSource": "lessons/histograms.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-H-6.1A"],"levelIds":["higher"],"source":"lessons/histograms-self-check.md"}]
+  },
+  {"id":"cumulative-frequency","title":"Cumulative frequency — Higher","objectiveIds":["4MA1-H-6.1B","4MA1-H-6.1C","4MA1-H-6.2A","4MA1-H-6.2D"],"levelIds":["higher"],"lessonSource":"lessons/cumulative-frequency.md","assessment":"direct","selfChecks":[{"objectiveIds":["4MA1-H-6.1B","4MA1-H-6.1C","4MA1-H-6.2A","4MA1-H-6.2D"],"levelIds":["higher"],"source":"lessons/cumulative-frequency-self-check.md"}]},
+  {
+    "id": "proportion",
+    "title": "Direct and inverse proportion",
+    "objectiveIds": [
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C",
+      "4MA1-H-2.5A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/proportion.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "bearings",
+    "title": "Three-figure bearings",
+    "objectiveIds": [
+      "4MA1-F-4.4D"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/bearings.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "percentages",
+    "title": "Percentages and repeated growth",
+    "objectiveIds": [
+      "4MA1-F-1.6A",
+      "4MA1-F-1.6C",
+      "4MA1-H-1.6A",
+      "4MA1-H-1.6B",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/percentages.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "calculus",
+    "title": "Differentiation — Higher",
+    "objectiveIds": [
+      "4MA1-H-3.4A",
+      "4MA1-H-3.4D",
+      "4MA1-H-3.4B",
+      "4MA1-H-3.4C",
+      "4MA1-H-3.4E"
+    ],
+    "levelIds": [
+      "higher"
+    ],
+    "lessonSource": "lessons/calculus.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-a-fractions",
+    "title": "Revision A: fractions",
+    "objectiveIds": [
+      "4MA1-F-1.2A",
+      "4MA1-F-1.2B",
+      "4MA1-F-1.2C",
+      "4MA1-F-1.2D",
+      "4MA1-F-1.2E",
+      "4MA1-F-1.2G",
+      "4MA1-F-1.2H",
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I",
+      "4MA1-F-1.3D"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-a-fractions.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-b-percentages",
+    "title": "Revision B: percentages",
+    "objectiveIds": [
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-b-percentages.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-c-surds-powers",
+    "title": "Revision C: powers and surds",
+    "objectiveIds": [
+      "4MA1-F-1.4A",
+      "4MA1-H-1.4A",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-c-surds-powers.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-d-bounds-units",
+    "title": "Revision D: bounds and units",
+    "objectiveIds": [
+      "4MA1-F-1.10B",
+      "4MA1-F-1.8C",
+      "4MA1-F-4.9A",
+      "4MA1-F-4.10F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-d-bounds-units.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-e-ratio-scale",
+    "title": "Revision E: ratio and scale",
+    "objectiveIds": [
+      "4MA1-F-4.11A",
+      "4MA1-H-4.11A",
+      "4MA1-H-4.11C",
+      "4MA1-F-1.7B",
+      "4MA1-H-4.11B",
+      "4MA1-F-4.11B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-e-ratio-scale.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-f-algebra",
+    "title": "Revision F: algebraic manipulation",
+    "objectiveIds": [
+      "4MA1-F-2.2C",
+      "4MA1-F-2.3E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.3F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-f-algebra.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-g-equations",
+    "title": "Revision G: linear equations",
+    "objectiveIds": [
+      "4MA1-F-2.4B",
+      "4MA1-F-2.4A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-g-equations.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-h-quadratics",
+    "title": "Revision H: quadratic equations",
+    "objectiveIds": [
+      "4MA1-F-2.7A",
+      "4MA1-F-2.2F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-h-quadratics.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-i-travel-graphs",
+    "title": "Revision I: travel graphs",
+    "objectiveIds": [
+      "4MA1-F-3.3A",
+      "4MA1-F-4.4F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-i-travel-graphs.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-j-quadratic-graphs",
+    "title": "Revision J: quadratic graphs",
+    "objectiveIds": [
+      "4MA1-F-3.3I"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-j-quadratic-graphs.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-k-straight-lines",
+    "title": "Revision K: straight lines",
+    "objectiveIds": [
+      "4MA1-H-3.3F",
+      "4MA1-F-3.3H",
+      "4MA1-H-3.3G"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-k-straight-lines.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-l-transformations",
+    "title": "Revision L: rotations and enlargements",
+    "objectiveIds": [
+      "4MA1-F-5.2A",
+      "4MA1-F-5.2C",
+      "4MA1-F-5.2J",
+      "4MA1-F-5.2K",
+      "4MA1-F-5.2M",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-l-transformations.md",
+    "assessment": "direct",
+    "selfChecks": [{"objectiveIds":["4MA1-F-5.2B","4MA1-F-5.2L"],"levelIds":["foundation","higher"],"source":"lessons/rotation-enlargement-self-check.md"}]
+  },
+  {
+    "id": "revision-m-averages",
+    "title": "Revision M: averages",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-m-averages.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-n-factors-sequences",
+    "title": "Revision N: factors and sequences",
+    "objectiveIds": [
+      "4MA1-F-1.4D",
+      "4MA1-F-3.1B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-n-factors-sequences.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-o-venn",
+    "title": "Revision O: Venn diagrams and probability",
+    "objectiveIds": [
+      "4MA1-F-1.5E",
+      "4MA1-F-6.3D"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-o-venn.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-p-calculator",
+    "title": "Revision P: calculator skills",
+    "objectiveIds": [
+      "4MA1-F-1.11A",
+      "4MA1-F-1.8B"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-p-calculator.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-q-index-laws",
+    "title": "Revision Q: index laws",
+    "objectiveIds": [
+      "4MA1-F-2.1C",
+      "4MA1-H-2.1A",
+      "4MA1-F-2.1D",
+      "4MA1-H-1.4C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-q-index-laws.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-r-conversion-graphs",
+    "title": "Revision R: conversion graphs",
+    "objectiveIds": [
+      "4MA1-F-3.3F"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-r-conversion-graphs.md",
+    "assessment": "direct"
+  },
+  {"id":"symmetry","title":"Line and rotational symmetry","objectiveIds":["4MA1-F-4.3A"],"levelIds":["foundation","higher"],"lessonSource":"lessons/symmetry.md","assessment":"direct"},
+  {
+    "id": "revision-s-simultaneous-equations",
+    "title": "Revision S: simultaneous equations",
+    "objectiveIds": [
+      "4MA1-H-2.6A",
+      "4MA1-H-2.6B",
+      "4MA1-F-2.6A"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-s-simultaneous-equations.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "revision-mixed",
+    "title": "Mixed revision",
+    "objectiveIds": [
+      "4MA1-F-1.6E",
+      "4MA1-F-1.10A",
+      "4MA1-F-4.9C"
+    ],
+    "levelIds": [
+      "foundation",
+      "higher"
+    ],
+    "lessonSource": "lessons/revision-mixed.md",
+    "assessment": "direct"
+  },
+  {"id":"paper-style-practice","title":"Mixed written practice","objectiveIds":["4MA1-AO1-reasoning","4MA1-F-2.6A","4MA1-F-4.5B","4MA1-F-6.1B","4MA1-H-2.7B","4MA1-H-4.7A","4MA1-H-5.1G","4MA1-H-6.1A","4MA1-H-6.3A"],"levelIds":["foundation","higher"],"lessonSource":"lessons/paper-style-practice.md","assessment":"support-only","selfChecks":[{"objectiveIds":["4MA1-AO1-reasoning","4MA1-F-2.6A","4MA1-F-4.5B","4MA1-F-6.1B"],"levelIds":["foundation"],"source":"lessons/paper-style-foundation.md"},{"objectiveIds":["4MA1-H-2.7B","4MA1-H-4.7A","4MA1-H-5.1G","4MA1-H-6.1A","4MA1-H-6.3A"],"levelIds":["higher"],"source":"lessons/paper-style-higher.md"}]}
+]

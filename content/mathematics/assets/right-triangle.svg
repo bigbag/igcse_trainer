@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+  <title id="title">Right triangle</title>
+  <desc id="desc">Sides a and b meet at a right angle. The opposite side c is the hypotenuse. The diagram is not to scale.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="3">
+    <path d="M90 50 L90 220 L350 220 Z"/>
+    <path d="M90 196 H114 V220"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="22" text-anchor="middle">
+    <text x="66" y="140">a</text>
+    <text x="220" y="250">b</text>
+    <text x="240" y="125">c</text>
+  </g>
+</svg>

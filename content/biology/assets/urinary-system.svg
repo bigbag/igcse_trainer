@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 511 246" role="img" aria-labelledby="title">
+<title id="title">Urinary system with two kidneys, two ureters, a bladder and one urethra</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M138 27q-32-21-54 8q-17 23-9 51q11 32 34 22q21-6 26-24q1-13-13-16q19-19 16-41Z" fill="#d79893" stroke="#17283b" stroke-width="1.5"/>
+<path d="M257 26q30-19 51 10q17 24 8 52q-12 31-34 20q-23-8-27-25q0-11 13-15q-18-17-11-42Z" fill="#d79893" stroke="#17283b" stroke-width="1.5"/>
+<path d="M119 72q26 9 28 43l10 53m115-96q-22 10-26 43l-11 53" fill="none" stroke="#9a8547" stroke-width="6"/>
+<ellipse cx="198" cy="178" rx="59" ry="29" fill="#e7d399" stroke="#17283b"/>
+<path d="M199 208v23" fill="none" stroke="#9a8547" stroke-width="6"/>
+<path d="M348 55L307 58" stroke="#17283b" fill="none"/><text x="353" y="60" >Kidney</text>
+<path d="M348 120L243 124" stroke="#17283b" fill="none"/><text x="353" y="125" >Ureter</text>
+<path d="M348 173L257 179" stroke="#17283b" fill="none"/><text x="353" y="178" >Bladder</text>
+<path d="M348 219L199 218" stroke="#17283b" fill="none"/><text x="353" y="224" >Urethra</text>
+</g>
+</svg>

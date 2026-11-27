@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 286" role="img" aria-labelledby="title">
+<title id="title">Seedling shoot towards one-sided light and a horizontal seedling responding to gravity in darkness</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="21" y="40" width="309" height="195" rx="15" fill="#f7f2df" stroke="#17283b"/>
+<rect x="364" y="40" width="308" height="195" rx="15" fill="#e4e9ed" stroke="#17283b"/>
+<text x="38" y="28" >One-sided light</text>
+<text x="382" y="28" >Horizontal seedling in the dark</text>
+<rect x="72" y="170" width="218" height="44" rx="8" fill="#b89977" stroke="#17283b"/>
+<ellipse cx="253" cy="84" rx="15" ry="15" fill="#f1cb65" stroke="#17283b"/>
+<path d="M242 64L202 64" stroke="#925c24" fill="none"/><path d="M210.1040239211741 60.085310192998925L202 64L210.1040239211741 67.91468980700107" stroke="#925c24" fill="none"/>
+<path d="M242 74L202 74" stroke="#925c24" fill="none"/><path d="M210.1040239211741 70.08531019299893L202 74L210.1040239211741 77.91468980700107" stroke="#925c24" fill="none"/>
+<path d="M242 84L202 84" stroke="#925c24" fill="none"/><path d="M210.1040239211741 80.08531019299893L202 84L210.1040239211741 87.91468980700107" stroke="#925c24" fill="none"/>
+<path d="M242 94L202 94" stroke="#925c24" fill="none"/><path d="M210.1040239211741 90.08531019299893L202 94L210.1040239211741 97.91468980700107" stroke="#925c24" fill="none"/>
+<path d="M242 104L202 104" stroke="#925c24" fill="none"/><path d="M210.1040239211741 100.08531019299893L202 104L210.1040239211741 107.91468980700107" stroke="#925c24" fill="none"/>
+<path d="M130 177Q127 105 175 81Q190 75 202 74" fill="none" stroke="#3c6d40" stroke-width="8"/>
+<path d="M181 80Q186 52 214 52Q210 73 181 80M163 90Q145 82 143 60Q167 62 171 83" fill="#87b387" stroke="#365940" stroke-width="1.5"/>
+<path d="M130 176Q131 192 117 201" fill="none" stroke="#f0d6a1" stroke-width="5"/>
+<path d="M513 128Q538 133 557 103Q567 84 564 73" fill="none" stroke="#3c6d40" stroke-width="8"/>
+<path d="M560 89Q537 78 542 60Q557 64 565 78M564 75Q574 51 598 60Q582 80 566 82" fill="#87b387" stroke="#365940" stroke-width="1.5"/>
+<path d="M510 129Q471 128 455 146Q441 162 449 195" fill="none" stroke="#927656" stroke-width="6"/>
+<ellipse cx="513" cy="129" rx="11" ry="8" fill="#b78758" stroke="#17283b"/>
+<path d="M625 129L625 192" stroke="#17283b" fill="none"/><path d="M621.0853101929989 183.8959760788259L625 192L628.9146898070011 183.8959760788259" stroke="#17283b" fill="none"/>
+<text x="576" y="121" font-size="13">Gravity</text>
+<text x="42" y="264" >The shoot grows towards the light.</text>
+<text x="373" y="264" >The root bends down and the shoot bends up.</text>
+</g>
+</svg>

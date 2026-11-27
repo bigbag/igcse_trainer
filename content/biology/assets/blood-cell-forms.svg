@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 224" role="img" aria-labelledby="title">
+<title id="title">Original schematic blood field with red cells, a lymphocyte, a phagocyte and platelets</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="28" y="37" width="427" height="164" rx="14" fill="#f5efe0" stroke="#17283b"/>
+<ellipse cx="95" cy="78" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="95" cy="78" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="98" cy="159" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="98" cy="159" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="155" cy="114" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="155" cy="114" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="201" cy="170" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="201" cy="170" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="267" cy="60" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="267" cy="60" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="282" cy="150" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="282" cy="150" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="346" cy="177" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="346" cy="177" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="421" cy="68" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="421" cy="68" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="408" cy="137" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="408" cy="137" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="67" cy="113" rx="15" ry="12" fill="#d78a8c" stroke="#17283b"/><ellipse cx="67" cy="113" rx="7" ry="4" fill="#f7c9c5" stroke="#17283b"/>
+<ellipse cx="209" cy="92" rx="29" ry="27" fill="#bbd8e0" stroke="#17283b"/>
+<ellipse cx="209" cy="92" rx="20" ry="19" fill="#735d8b" stroke="#17283b"/>
+<ellipse cx="350" cy="107" rx="33" ry="31" fill="#c6dcea" stroke="#17283b"/>
+<path d="M327 110q0-21 22-19q13-12 22 0q9 11-6 18q9 17-6 19q-14 4-17-10q-12 4-15-8Z" fill="#735d8b" stroke="#17283b" stroke-width="1.5"/>
+<ellipse cx="120" cy="62" rx="3" ry="3" fill="#9e699f" stroke="#17283b"/>
+<ellipse cx="241" cy="133" rx="3" ry="3" fill="#9e699f" stroke="#17283b"/>
+<ellipse cx="300" cy="83" rx="3" ry="3" fill="#9e699f" stroke="#17283b"/>
+<ellipse cx="376" cy="155" rx="3" ry="3" fill="#9e699f" stroke="#17283b"/>
+<ellipse cx="188" cy="129" rx="3" ry="3" fill="#9e699f" stroke="#17283b"/>
+<text x="166" y="29" >P</text>
+<path d="M179 30L194 68" stroke="#17283b" fill="none"/>
+<text x="353" y="28" >Q</text>
+<path d="M360 33L353 76" stroke="#17283b" fill="none"/>
+<path d="M464 93L415 76" stroke="#17283b" fill="none"/><text x="469" y="98" >Disc</text>
+<path d="M463 159L376 155" stroke="#17283b" fill="none"/><text x="468" y="164" >Fragment</text>
+</g>
+</svg>

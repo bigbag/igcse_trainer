@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Circle circumscribed around a right triangle</title>
+  <desc id="desc">Right triangle ABC inside a circle. B and C lie at opposite ends of the diameter.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="160" cy="115" r="90"/>
+    <path d="M106 43 L70 115 H250 Z M100 55 L112 61 L118 49"/>
+    <circle cx="160" cy="115" r="2" fill="currentColor"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="91" y="33">A</text><text x="58" y="121">B</text><text x="264" y="121">C</text>
+  </g>
+</svg>

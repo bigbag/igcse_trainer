@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 126" role="img" aria-labelledby="title desc">
+  <title id="title">Four shapes for symmetry</title>
+  <desc id="desc">A, a non-square rectangle. B, a kite with a short upper tip and taller lower tip. C, a low slanted parallelogram with unequal adjacent sides. D, a T with its stem under the centre of the cap.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="16" y="37" width="77" height="45"/>
+    <polygon points="167,17 202,44 167,99 132,44"/>
+    <polygon points="253,36 328,36 305,82 230,82"/>
+    <path d="M350 24H430V45H400V91H380V45H350Z"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="16" text-anchor="middle">
+    <text x="54" y="120">A</text><text x="167" y="120">B</text><text x="279" y="120">C</text><text x="390" y="120">D</text>
+  </g>
+</svg>

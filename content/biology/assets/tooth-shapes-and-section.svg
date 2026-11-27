@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 387" role="img" aria-labelledby="title">
+<title id="title">Four typical tooth shapes and a section through a tooth embedded in gum and bone</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M66 52h44l-4 29-10 14-7 31-9-31-10-14z" fill="#f2f1e6" stroke="#17283b" stroke-width="2"/>
+<path d="M170 51l24-30 25 31-10 28-9 18-7 28-8-28-10-18z" fill="#f2f1e6" stroke="#17283b" stroke-width="2"/>
+<path d="M271 47l16-13 13 11 16-11 18 13-3 26-11 19-8 30-7-29-10-7-10 35-5-28-9-21z" fill="#f2f1e6" stroke="#17283b" stroke-width="2"/>
+<path d="M389 44l16-11 13 12 17-13 16 11 16-7 13 12-7 30-15 15-5 29-8-25-14-9-12 8-11 26-7-30-12-18z" fill="#f2f1e6" stroke="#17283b" stroke-width="2"/>
+<text x="86" y="148" text-anchor="middle">Incisor</text>
+<text x="194" y="148" text-anchor="middle">Canine</text>
+<text x="302" y="148" text-anchor="middle">Premolar</text>
+<text x="435" y="148" text-anchor="middle">Molar</text>
+<rect x="89" y="272" width="295" height="85" rx="7" fill="#dccdb3" stroke="#17283b"/>
+<rect x="87" y="250" width="299" height="31" rx="8" fill="#dc9999" stroke="#17283b"/>
+<path d="M188 237q-14-34 13-58q26-16 45-2q17-14 43 1q18 17 17 37q-2 22-19 36l-15 88q-8 22-17 0l-11-45-14 42q-6 24-19 1l-17-91z" fill="#f9f1da" stroke="#17283b" stroke-width="2"/><path d="M199 232q-7-32 19-43q20-7 29 3q23-13 39 4q15 25-16 49l-8 87-18-59-21 60-13-86z" fill="#e6ca9a" stroke="#17283b"/><path d="M225 220q21-19 43-1l-16 29 9 65-17-52-19 55 8-68z" fill="#d78a8c" stroke="#17283b"/><path d="M231 312l-11 26m32-27 11 25" stroke="#9c103d" stroke-width="2"/>
+<path d="M416 186L283 180" stroke="#17283b" fill="none"/><text x="421" y="191" >Enamel</text>
+<path d="M416 214L280 221" stroke="#17283b" fill="none"/><text x="421" y="219" >Dentine</text>
+<path d="M416 239L253 231" stroke="#17283b" fill="none"/><text x="421" y="244" >Pulp</text>
+<path d="M416 262L365 262" stroke="#17283b" fill="none"/><text x="421" y="267" >Gum</text>
+<path d="M416 286L277 285" stroke="#17283b" fill="none"/><text x="421" y="291" >Cement on root</text>
+<path d="M416 321L360 319" stroke="#17283b" fill="none"/><text x="421" y="326" >Jaw bone</text>
+<text x="96" y="378" font-size="13">Nerves and blood vessels enter the pulp through the roots.</text>
+</g>
+</svg>

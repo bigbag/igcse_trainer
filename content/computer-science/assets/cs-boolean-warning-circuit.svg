@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Warning circuit</title>
+  <desc id="desc">C passes through NOT into OR with B. The OR output and A enter AND. The AND output branches to Y1 and Y2.</desc>
+  <rect width="720" height="300" fill="white"/>
+  <g fill="none" stroke="#152238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 45 H440 V95 H500"/>
+    <path d="M55 135 H280"/>
+    <path d="M55 235 H120"/>
+    <path d="M120 210 L120 260 L165 235 Z"/>
+    <circle cx="172" cy="235" r="7"/>
+    <path d="M179 235 H220 V175 H280"/>
+    <path d="M260 115 Q278 155 260 195 Q310 195 335 155 Q310 115 260 115 Z" fill="white"/>
+    <path d="M335 155 H440 V125 H500"/>
+    <path d="M500 75 H525 A35 35 0 0 1 525 145 H500 Z" fill="white"/>
+    <path d="M560 110 H610 V75 H665 M610 110 V145 H665"/>
+  </g>
+  <circle cx="610" cy="110" r="5" fill="#152238"/>
+  <g fill="#152238" font-family="sans-serif" font-size="20">
+    <text x="25" y="51">A</text><text x="25" y="141">B</text><text x="25" y="241">C</text>
+    <text x="119" y="290">NOT</text><text x="277" y="230">OR</text><text x="500" y="180">AND</text>
+    <text x="675" y="81">Y1</text><text x="675" y="151">Y2</text>
+  </g>
+</svg>

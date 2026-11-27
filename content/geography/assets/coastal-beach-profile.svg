@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-labelledby="title desc">
+  <title id="title">Simulated beach profile</title>
+  <desc id="desc">Height above the starting point rises from 0 metres at 0 metres inland to 0.4 at 5 metres, 0.8 at 10 metres and 1.8 at 15 metres.</desc>
+  <rect width="700" height="300" fill="white"/>
+  <g stroke="#333" stroke-width="2" fill="none"><path d="M90 240H650M90 240V35"/><path d="M90 240L250 204L410 168L570 78" stroke="#176b80" stroke-width="4"/></g>
+  <g fill="#176b80"><circle cx="90" cy="240" r="5"/><circle cx="250" cy="204" r="5"/><circle cx="410" cy="168" r="5"/><circle cx="570" cy="78" r="5"/></g>
+  <g fill="#111" font-family="sans-serif" font-size="17"><text x="90" y="24">Height above start (m)</text><text x="72" y="245" text-anchor="end">0</text><text x="72" y="209" text-anchor="end">0.4</text><text x="72" y="173" text-anchor="end">0.8</text><text x="72" y="83" text-anchor="end">1.8</text><text x="90" y="265" text-anchor="middle">0</text><text x="250" y="265" text-anchor="middle">5</text><text x="410" y="265" text-anchor="middle">10</text><text x="570" y="265" text-anchor="middle">15</text><text x="370" y="292" text-anchor="middle">Horizontal distance inland (m)</text></g>
+</svg>

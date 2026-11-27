@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-labelledby="title desc">
+<title id="title">Plant cell with labels P and Q</title>
+<desc id="desc">P points to the thick outer boundary. Q points to a round body inside the cell. A large central space occupies much of the interior.</desc>
+<g fill="none" stroke="currentColor" stroke-width="2">
+<rect x="55" y="55" width="530" height="205" rx="20" stroke-width="5"/>
+<rect x="63" y="63" width="514" height="189" rx="17"/>
+<ellipse cx="380" cy="160" rx="145" ry="75"/>
+<circle cx="155" cy="135" r="34"/>
+<circle cx="155" cy="135" r="8"/>
+<ellipse cx="110" cy="215" rx="22" ry="10"/>
+<ellipse cx="220" cy="220" rx="22" ry="10"/>
+<ellipse cx="540" cy="100" rx="12" ry="24"/>
+<path d="M30 30 L62 55 M238 28 L175 105"/>
+</g>
+<g fill="currentColor" font-family="sans-serif" font-size="22"><text x="10" y="26">P</text><text x="237" y="25">Q</text></g>
+</svg>

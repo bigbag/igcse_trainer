@@ -1,0 +1,7 @@
+# Paper 1A: multiple-choice practice
+
+The separate timed practice under Mocks samples all four themes. For Standard Level it contains 30 questions from shared syllabus material. For Higher Level it contains 40, including additional HL material. Every question has one correct answer and no deduction for wrong answers. The site timer is a suggested practice allocation, not an official separate Paper 1A limit. The real Paper 1 covers Paper 1A and Paper 1B together: 90 minutes at SL, 120 at HL. Practise Paper 1B separately in this trainer.
+
+Read the question before comparing the options. Mark whether it asks for a conclusion, a process, a value or an exception. Check units and sign before choosing a number. Eliminate choices that reverse cause and effect or imply certainty from limited evidence. If it asks for the strongest conclusion, choose the statement that the observations actually support. On a practice attempt, review every worked solution and distinguish a correct guess from a sound reason. Retry the item or choose the next variant to check your reasoning.
+
+**Worked example.** At equal pressures, a membrane passes water but not a dissolved sugar. If the solution outside has a higher concentration of that sugar, the initial net transfer of water is towards the outside. “Water stops moving” is wrong even when net movement later becomes zero, because molecules still cross in both directions.

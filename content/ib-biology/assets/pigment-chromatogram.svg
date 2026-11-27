@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 705 245" role="img" aria-labelledby="title">
+<title id="title">Simulated pigment chromatogram</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="124" y="24" width="175" height="184" rx="2" fill="#fbf4df" stroke="#17283b"/><path d="M123 194L298 194" stroke="#17283b" fill="none"/><path d="M124 34L298 34" stroke="#9facb9" stroke-dasharray="5 5" fill="none"/><rect x="188" y="54" width="39" height="7" rx="2" fill="#edb164" stroke="#17283b"/><rect x="188" y="79" width="39" height="7" rx="2" fill="#619c6a" stroke="#17283b"/><rect x="188" y="129" width="39" height="7" rx="2" fill="#abbe64" stroke="#17283b"/><text x="312" y="39" >Solvent front: 8.0 cm</text><text x="312" y="61" >Orange band: 6.9 cm</text><text x="312" y="86" >Green band: 5.6 cm</text><text x="312" y="139" >Yellow-green band: 3.1 cm</text><text x="312" y="200" >Origin: 0.0 cm</text><text x="123" y="231" >All distances are measured upwards from the origin.</text>
+</g>
+</svg>

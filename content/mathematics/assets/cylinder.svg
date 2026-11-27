@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Cylinder dimensions</title>
+  <desc id="desc">Cylinder with radius r and perpendicular height h.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <ellipse cx="153" cy="48" rx="75" ry="23"/>
+    <path d="M78 48 V176 A75 23 0 0 0 228 176 V48 M153 48 H228 M241 48 H263 M241 176 H263 M252 48 V176"/>
+    <path d="M78 176 A75 23 0 0 1 228 176" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="188" y="43">r</text><text x="270" y="117">h</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 285" role="img" aria-labelledby="title desc">
+  <title id="title">Seven familiar solids</title>
+  <desc id="desc">A cube, B cuboid, C triangular prism, D square-based pyramid, E cylinder, F sphere, G cone.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M29 48h57v57H29Z M29 48l20-20h57v57l-20 20 M86 48l20-20"/>
+    <path d="M156 58h82v45h-82Z M156 58l24-20h82v45l-24 20 M238 58l24-20"/>
+    <path d="M311 105V52l52 53Z M311 52l42-20 52 53-42 20 M311 105l42-20h52"/>
+    <path d="M455 103l50 11 42-29-52-11Z M503 27l-48 76 M503 27l2 87 M503 27l44 58"/><path d="M503 27l-8 47" stroke-dasharray="4 3"/>
+    <ellipse cx="115" cy="177" rx="45" ry="13"/><path d="M70 177v60a45 13 0 0 0 90 0v-60"/>
+    <circle cx="292" cy="204" r="45"/><path d="M247 204a45 13 0 0 0 90 0"/><path d="M247 204a45 13 0 0 1 90 0" stroke-dasharray="4 3"/>
+    <path d="M472 165l-51 73a51 14 0 0 0 102 0Z"/><path d="M421 238a51 14 0 0 1 102 0" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="66.00" y="141.00">A</text><text x="199.00" y="141.00">B</text><text x="353.00" y="141.00">C</text><text x="505.00" y="141.00">D</text><text x="115.00" y="273.00">E</text><text x="292.00" y="273.00">F</text><text x="472.00" y="273.00">G</text></g>
+</svg>

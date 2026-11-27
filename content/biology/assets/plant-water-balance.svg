@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 190" role="img" aria-labelledby="title">
+<title id="title">Three plant cells with equal wall size and different contents: turgid, flaccid and plasmolysed</title>
+<g stroke="#314937" stroke-width="4" fill="#ecf2e7"><rect x="35" y="28" width="140" height="102" rx="12"/><rect x="215" y="28" width="140" height="102" rx="12"/><rect x="395" y="28" width="140" height="102" rx="12"/></g>
+<g stroke="#384e80" stroke-width="2"><rect x="39" y="32" width="132" height="94" rx="10" fill="#dbeaf4"/><path d="M218 46q15-14 54-13h67q11 2 12 15v57q-1 21-25 21h-89q-18-5-19-23z" fill="#e3eef6"/><path d="M428 57q8-10 35-8l31 10q10 2 10 17l-3 17q-2 18-20 19h-40q-19-4-20-20z" fill="#e3eef6"/></g>
+<g fill="#284366"><circle cx="59" cy="103" r="5"/><circle cx="240" cy="103" r="5"/><circle cx="444" cy="90" r="5"/></g>
+<g fill="#17263a" font-family="system-ui,sans-serif" text-anchor="middle" font-size="16"><text x="105" y="157">Turgid</text><text x="285" y="157">Flaccid</text><text x="465" y="157">Plasmolysed</text><text x="285" y="178" font-size="12">A dark green outline marks each cell wall.</text></g></svg>

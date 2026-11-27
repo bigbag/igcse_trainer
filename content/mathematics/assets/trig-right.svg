@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Side names in a right triangle</title>
+  <desc id="desc">Right triangle. The horizontal side is adjacent to angle θ, the vertical side is opposite θ, and the sloping side is the hypotenuse.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M58 175 H250 V58 Z M232 175 V157 H250"/>
+    <path d="M92 175 A34 34 0 0 0 87 157"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="108" y="168">θ</text><text x="154" y="199">Adjacent</text><text x="284" y="116">Opposite</text><text x="132" y="99">Hypotenuse</text>
+  </g>
+</svg>

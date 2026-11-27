@@ -1,0 +1,718 @@
+[
+  {
+    "id": "rivers",
+    "title": "River environments",
+    "objectiveIds": [
+      "geography-1-1-1a",
+      "geography-1-1-1b",
+      "geography-1-1-1c",
+      "geography-1-1-2a",
+      "geography-1-1-2b",
+      "geography-1-1-2c",
+      "geography-1-1-3a",
+      "geography-1-1-3b",
+      "geography-1-1-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/rivers.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-1-1a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-1a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-1b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-1b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-1c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-1c-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-2a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-2a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-2b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-2b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-2c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-2c-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-3a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-3a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-3b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-3b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-1-3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-1-3c-check.md"
+      }
+    ]
+  },
+  {
+    "id": "coasts",
+    "title": "Coastal environments",
+    "objectiveIds": [
+      "geography-1-2-1a",
+      "geography-1-2-1b",
+      "geography-1-2-1c",
+      "geography-1-2-2a",
+      "geography-1-2-2b",
+      "geography-1-2-2c",
+      "geography-1-2-3a",
+      "geography-1-2-3b",
+      "geography-1-2-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/coasts.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-2-1a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-1a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-1b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-1b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-1c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-1c-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-2a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-2a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-2b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-2b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-2c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-2c-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-3a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-3a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-3b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-3b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-2-3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-2-3c-check.md"
+      }
+    ]
+  },
+  {
+    "id": "hazards",
+    "title": "Hazardous environments",
+    "objectiveIds": [
+      "geography-1-3-1a",
+      "geography-1-3-1b",
+      "geography-1-3-1c",
+      "geography-1-3-2a",
+      "geography-1-3-2b",
+      "geography-1-3-2c",
+      "geography-1-3-3a",
+      "geography-1-3-3b",
+      "geography-1-3-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/hazards.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-3-1a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-1a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-1b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-1b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-1c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-1c-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-2a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-2a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-2b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-2b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-2c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-2c-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-3a"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-3a-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-3b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-3b-check.md"
+      },
+      {
+        "objectiveIds": [
+          "geography-1-3-3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-3-3c-check.md"
+      }
+    ]
+  },
+  {
+    "id": "river-fieldwork",
+    "title": "River fieldwork",
+    "objectiveIds": [
+      "geography-1-river-fieldwork"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/river-fieldwork.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-river-fieldwork"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/river-fieldwork-check.md"
+      }
+    ]
+  },
+  {
+    "id": "coastal-fieldwork",
+    "title": "Coastal fieldwork",
+    "objectiveIds": [
+      "geography-1-coastal-fieldwork"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/coastal-fieldwork.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-coastal-fieldwork"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/coastal-fieldwork-check.md"
+      }
+    ]
+  },
+  {
+    "id": "hazardous-fieldwork",
+    "title": "Hazardous fieldwork",
+    "objectiveIds": [
+      "geography-1-hazardous-fieldwork"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/hazardous-fieldwork.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-hazardous-fieldwork"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/hazardous-fieldwork-check.md"
+      }
+    ]
+  },
+  {
+    "id": "physical-geographical-skills",
+    "title": "Physical geographical skills",
+    "objectiveIds": [
+      "geography-1-physical-geographical-skills"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/physical-geographical-skills.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-physical-geographical-skills"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/physical-geographical-skills-check.md"
+      }
+    ]
+  },
+  {
+    "id": "economic-activity-and-energy",
+    "title": "Economic activity and energy",
+    "objectiveIds": [
+      "geography-2-4-1a",
+      "geography-2-4-1b",
+      "geography-2-4-1c",
+      "geography-2-4-2a",
+      "geography-2-4-2b",
+      "geography-2-4-2c",
+      "geography-2-4-3a",
+      "geography-2-4-3b",
+      "geography-2-4-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/economic-activity-and-energy.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-4-1a",
+          "geography-2-4-1b",
+          "geography-2-4-1c",
+          "geography-2-4-2a",
+          "geography-2-4-2b",
+          "geography-2-4-2c",
+          "geography-2-4-3a",
+          "geography-2-4-3b",
+          "geography-2-4-3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/economic-activity-and-energy-check.md"
+      }
+    ]
+  },
+  {
+    "id": "rural-environments",
+    "title": "Rural environments",
+    "objectiveIds": [
+      "geography-2-5-1a",
+      "geography-2-5-1b",
+      "geography-2-5-1c",
+      "geography-2-5-2a",
+      "geography-2-5-2b",
+      "geography-2-5-2c",
+      "geography-2-5-3a",
+      "geography-2-5-3b",
+      "geography-2-5-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/rural-environments.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-5-1a",
+          "geography-2-5-1b",
+          "geography-2-5-1c",
+          "geography-2-5-2a",
+          "geography-2-5-2b",
+          "geography-2-5-2c",
+          "geography-2-5-3a",
+          "geography-2-5-3b",
+          "geography-2-5-3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/rural-environments-check.md"
+      }
+    ]
+  },
+  {
+    "id": "urban-environments",
+    "title": "Urban environments",
+    "objectiveIds": [
+      "geography-2-6-1a",
+      "geography-2-6-1b",
+      "geography-2-6-1c",
+      "geography-2-6-2a",
+      "geography-2-6-2b",
+      "geography-2-6-2c",
+      "geography-2-6-3a",
+      "geography-2-6-3b",
+      "geography-2-6-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/urban-environments.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-6-1a",
+          "geography-2-6-1b",
+          "geography-2-6-1c",
+          "geography-2-6-2a",
+          "geography-2-6-2b",
+          "geography-2-6-2c",
+          "geography-2-6-3a",
+          "geography-2-6-3b",
+          "geography-2-6-3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/urban-environments-check.md"
+      }
+    ]
+  },
+  {
+    "id": "energy-fieldwork",
+    "title": "Energy fieldwork",
+    "objectiveIds": [
+      "geography-2-human-energy-enquiry"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/energy-fieldwork.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-human-energy-enquiry"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/energy-fieldwork-check.md"
+      }
+    ]
+  },
+  {
+    "id": "rural-fieldwork",
+    "title": "Rural fieldwork",
+    "objectiveIds": [
+      "geography-2-human-rural-enquiry"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/rural-fieldwork.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-human-rural-enquiry"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/rural-fieldwork-check.md"
+      }
+    ]
+  },
+  {
+    "id": "urban-fieldwork",
+    "title": "Urban fieldwork",
+    "objectiveIds": [
+      "geography-2-human-urban-enquiry"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/urban-fieldwork.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-human-urban-enquiry"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/urban-fieldwork-check.md"
+      }
+    ]
+  },
+  {
+    "id": "human-geographical-skills",
+    "title": "Human geographical skills",
+    "objectiveIds": [
+      "geography-2-human-skills"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/human-geographical-skills.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-human-skills"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/human-geographical-skills-check.md"
+      }
+    ]
+  },
+  {
+    "id": "fragile-environments-and-climate-change",
+    "title": "Fragile environments and climate change",
+    "objectiveIds": [
+      "geography-2-7-1a",
+      "geography-2-7-1b",
+      "geography-2-7-1c",
+      "geography-2-7-2a",
+      "geography-2-7-2b",
+      "geography-2-7-2c",
+      "geography-2-7-3a",
+      "geography-2-7-3b",
+      "geography-2-7-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/fragile-environments-and-climate-change.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "globalisation-and-migration",
+    "title": "Globalisation and migration",
+    "objectiveIds": [
+      "geography-2-8-1a",
+      "geography-2-8-1b",
+      "geography-2-8-1c",
+      "geography-2-8-2a",
+      "geography-2-8-2b",
+      "geography-2-8-2c",
+      "geography-2-8-3a",
+      "geography-2-8-3b",
+      "geography-2-8-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/globalisation-and-migration.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "development-and-human-welfare",
+    "title": "Development and human welfare",
+    "objectiveIds": [
+      "geography-2-9-1a",
+      "geography-2-9-1b",
+      "geography-2-9-1c",
+      "geography-2-9-2a",
+      "geography-2-9-2b",
+      "geography-2-9-2c",
+      "geography-2-9-3a",
+      "geography-2-9-3b",
+      "geography-2-9-3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/development-and-human-welfare.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "unit-1-paper",
+    "title": "Unit 1 written paper",
+    "objectiveIds": [
+      "geography-1-paper"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/unit-1-paper.md",
+    "assessment": "support-only",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-1-paper"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/unit-1-paper-check.md"
+      }
+    ]
+  },
+  {
+    "id": "unit-2-paper",
+    "title": "Unit 2 written paper",
+    "objectiveIds": [
+      "geography-2-paper"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/unit-2-paper.md",
+    "assessment": "support-only",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "geography-2-paper"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/unit-2-paper-check.md"
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic enzyme initial rates against temperature and pH</title>
+  <desc id="desc">Temperature: at 0, 10, 20, 30, 40, 50 and 60 degrees Celsius, rates are 0.1, 0.2, 0.4, 0.6, 0.8, 0.4 and 0.1 micromoles per second. pH: at 2, 3, 4, 5, 6, 7 and 8, rates are 0.1, 0.2, 0.5, 0.8, 0.5, 0.2 and 0.1 micromoles per second. Lines connect the illustrative points.</desc>
+  <rect width="900" height="360" fill="white"/>
+  <g font-family="sans-serif" font-size="15" fill="#172536" stroke="none">
+    <text x="180" y="24" text-anchor="middle">Temperature</text><text x="625" y="24" text-anchor="middle">pH</text>
+    <text x="220" y="342" text-anchor="middle">Temperature (°C)</text><text x="665" y="342" text-anchor="middle">pH (unitless)</text>
+    <text transform="translate(18 175) rotate(-90)" text-anchor="middle">Initial rate (µmol s⁻¹)</text><text transform="translate(463 175) rotate(-90)" text-anchor="middle">Initial rate (µmol s⁻¹)</text>
+  </g>
+  <g stroke="#b9c4ce" stroke-width="1">
+    <path d="M70 290H370 M70 230H370 M70 170H370 M70 110H370 M70 50H370 M515 290H815 M515 230H815 M515 170H815 M515 110H815 M515 50H815"/>
+  </g>
+  <g stroke="#172536" stroke-width="2" fill="none"><path d="M70 50V290H370 M515 50V290H815"/></g>
+  <g font-family="sans-serif" font-size="13" fill="#172536" text-anchor="middle">
+    <text x="70" y="310">0</text><text x="120" y="310">10</text><text x="170" y="310">20</text><text x="220" y="310">30</text><text x="270" y="310">40</text><text x="320" y="310">50</text><text x="370" y="310">60</text>
+    <text x="515" y="310">2</text><text x="565" y="310">3</text><text x="615" y="310">4</text><text x="665" y="310">5</text><text x="715" y="310">6</text><text x="765" y="310">7</text><text x="815" y="310">8</text>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#172536" text-anchor="end">
+    <text x="62" y="295">0</text><text x="62" y="235">0.2</text><text x="62" y="175">0.4</text><text x="62" y="115">0.6</text><text x="62" y="55">0.8</text>
+    <text x="507" y="295">0</text><text x="507" y="235">0.2</text><text x="507" y="175">0.4</text><text x="507" y="115">0.6</text><text x="507" y="55">0.8</text>
+  </g>
+  <g fill="none" stroke="#165b8a" stroke-width="3"><path d="M70 260L120 230L170 170L220 110L270 50L320 170L370 260"/><path d="M515 260L565 230L615 140L665 50L715 140L765 230L815 260"/></g>
+  <g fill="#165b8a"><circle cx="70" cy="260" r="4"/><circle cx="120" cy="230" r="4"/><circle cx="170" cy="170" r="4"/><circle cx="220" cy="110" r="4"/><circle cx="270" cy="50" r="4"/><circle cx="320" cy="170" r="4"/><circle cx="370" cy="260" r="4"/><circle cx="515" cy="260" r="4"/><circle cx="565" cy="230" r="4"/><circle cx="615" cy="140" r="4"/><circle cx="665" cy="50" r="4"/><circle cx="715" cy="140" r="4"/><circle cx="765" cy="230" r="4"/><circle cx="815" cy="260" r="4"/></g>
+</svg>

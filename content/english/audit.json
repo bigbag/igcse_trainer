@@ -1,0 +1,1090 @@
+[
+  {
+    "sourceId": "en-original",
+    "sourceReference": "Original passages, bounded questions and writing guidance authored for this trainer; Cambridge 0500, 2027–2029 assessment objectives and paper structure.",
+    "decision": "rewritten",
+    "reason": "Use selected or bounded answers for supported reading and local editing. Keep complete composition, coursework and spoken production outside automatic grading.",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R2",
+      "0500-R3",
+      "0500-R4",
+      "0500-R5",
+      "0500-W1",
+      "0500-W2",
+      "0500-W3",
+      "0500-W4",
+      "0500-W5",
+      "0500-W4-recognition",
+      "0500-W5-editing",
+      "0500-SL1",
+      "0500-SL2",
+      "0500-SL3",
+      "0500-SL4",
+      "0500-SL5",
+      "0500-read-genres",
+      "0500-read-perspective",
+      "0500-p1-comprehension",
+      "0500-p1-summary",
+      "0500-p1-attitudes",
+      "0500-p1-language-short",
+      "0500-p1-language-extended",
+      "0500-p1-extended",
+      "0500-p2-evaluate",
+      "0500-p2-directed",
+      "0500-p2-describe",
+      "0500-p2-narrate",
+      "0500-c3-directed",
+      "0500-c3-describe",
+      "0500-c3-narrate",
+      "0500-c4-talk",
+      "0500-c4-conversation"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "legacy-309bc64e56af61",
+    "sourceReference": "Source archive materials/questions.json, 309bc64e56af61, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e4d2472a863262",
+    "sourceReference": "Source archive materials/questions.json, e4d2472a863262, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-905012e1a79ce6",
+    "sourceReference": "Source archive materials/questions.json, 905012e1a79ce6, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7f04a0b4c7fc64",
+    "sourceReference": "Source archive materials/questions.json, 7f04a0b4c7fc64, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b2506fe7073dd3",
+    "sourceReference": "Source archive materials/questions.json, b2506fe7073dd3, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-90ba137e0817e5",
+    "sourceReference": "Source archive materials/questions.json, 90ba137e0817e5, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1259415f5994f1",
+    "sourceReference": "Source archive materials/questions.json, 1259415f5994f1, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3807d2cea562c2",
+    "sourceReference": "Source archive materials/questions.json, 3807d2cea562c2, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1e658371194933",
+    "sourceReference": "Source archive materials/questions.json, 1e658371194933, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0487870b8cd1cf",
+    "sourceReference": "Source archive materials/questions.json, 0487870b8cd1cf, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3097b6cc87d07b",
+    "sourceReference": "Source archive materials/questions.json, 3097b6cc87d07b, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3fdeb70767c4a4",
+    "sourceReference": "Source archive materials/questions.json, 3fdeb70767c4a4, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4b2d7299415a57",
+    "sourceReference": "Source archive materials/questions.json, 4b2d7299415a57, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-252645b5c7a1ef",
+    "sourceReference": "Source archive materials/questions.json, 252645b5c7a1ef, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dc4f8466b580d7",
+    "sourceReference": "Source archive materials/questions.json, dc4f8466b580d7, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9710bc4c085da7",
+    "sourceReference": "Source archive materials/questions.json, 9710bc4c085da7, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f7be7ddc5914c7",
+    "sourceReference": "Source archive materials/questions.json, f7be7ddc5914c7, 0500 · W1.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6564a5c51b179b",
+    "sourceReference": "Source archive materials/questions.json, 6564a5c51b179b, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c34e50ea372ddc",
+    "sourceReference": "Source archive materials/questions.json, c34e50ea372ddc, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9fe3532ed26faa",
+    "sourceReference": "Source archive materials/questions.json, 9fe3532ed26faa, 0500 · R3+W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a92e957d12a07b",
+    "sourceReference": "Source archive materials/questions.json, a92e957d12a07b, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-72c3f01a994d4a",
+    "sourceReference": "Source archive materials/questions.json, 72c3f01a994d4a, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9a8ab0a62b5065",
+    "sourceReference": "Source archive materials/questions.json, 9a8ab0a62b5065, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3d389c185eda95",
+    "sourceReference": "Source archive materials/questions.json, 3d389c185eda95, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f6aff1fd1670cc",
+    "sourceReference": "Source archive materials/questions.json, f6aff1fd1670cc, 0500 · W1.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-983a24c5652f09",
+    "sourceReference": "Source archive materials/questions.json, 983a24c5652f09, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-207465f9f2549a",
+    "sourceReference": "Source archive materials/questions.json, 207465f9f2549a, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-af4b5b3607af19",
+    "sourceReference": "Source archive materials/questions.json, af4b5b3607af19, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-85f54027e4bdbc",
+    "sourceReference": "Source archive materials/questions.json, 85f54027e4bdbc, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a8c0c39c4cc39f",
+    "sourceReference": "Source archive materials/questions.json, a8c0c39c4cc39f, 0500 · W1.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f4f005c55a14be",
+    "sourceReference": "Source archive materials/questions.json, f4f005c55a14be, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d5049f31eb4df3",
+    "sourceReference": "Source archive materials/questions.json, d5049f31eb4df3, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d1eaa1a29fe921",
+    "sourceReference": "Source archive materials/questions.json, d1eaa1a29fe921, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7c8e8a6c6e8930",
+    "sourceReference": "Source archive materials/questions.json, 7c8e8a6c6e8930, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-506c17b4270a40",
+    "sourceReference": "Source archive materials/questions.json, 506c17b4270a40, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-34e192757d6ccf",
+    "sourceReference": "Source archive materials/questions.json, 34e192757d6ccf, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8563a6c13e285a",
+    "sourceReference": "Source archive materials/questions.json, 8563a6c13e285a, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-635885d06531f1",
+    "sourceReference": "Source archive materials/questions.json, 635885d06531f1, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-13c097a9d1f2ab",
+    "sourceReference": "Source archive materials/questions.json, 13c097a9d1f2ab, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7cc944fe22521e",
+    "sourceReference": "Source archive materials/questions.json, 7cc944fe22521e, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-803f9154f76fc1",
+    "sourceReference": "Source archive materials/questions.json, 803f9154f76fc1, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6a0fcc094794ba",
+    "sourceReference": "Source archive materials/questions.json, 6a0fcc094794ba, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d7cb172abb127c",
+    "sourceReference": "Source archive materials/questions.json, d7cb172abb127c, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f94ac2aab81996",
+    "sourceReference": "Source archive materials/questions.json, f94ac2aab81996, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-af8b9812fcc344",
+    "sourceReference": "Source archive materials/questions.json, af8b9812fcc344, 0500 · W3.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e79832306f1155",
+    "sourceReference": "Source archive materials/questions.json, e79832306f1155, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-95ef7ae79e374c",
+    "sourceReference": "Source archive materials/questions.json, 95ef7ae79e374c, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6072d194459c1c",
+    "sourceReference": "Source archive materials/questions.json, 6072d194459c1c, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8390dab83a2139",
+    "sourceReference": "Source archive materials/questions.json, 8390dab83a2139, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a59a626db91074",
+    "sourceReference": "Source archive materials/questions.json, a59a626db91074, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-07bf36ff051a33",
+    "sourceReference": "Source archive materials/questions.json, 07bf36ff051a33, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9a7e09c9eb16f1",
+    "sourceReference": "Source archive materials/questions.json, 9a7e09c9eb16f1, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d2e7e0a9288fcf",
+    "sourceReference": "Source archive materials/questions.json, d2e7e0a9288fcf, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2c722c19110e1b",
+    "sourceReference": "Source archive materials/questions.json, 2c722c19110e1b, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1ef03a47f494d5",
+    "sourceReference": "Source archive materials/questions.json, 1ef03a47f494d5, 0500 · W2.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b4bd58ce8aa0f4",
+    "sourceReference": "Source archive materials/questions.json, b4bd58ce8aa0f4, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-59968a63afa641",
+    "sourceReference": "Source archive materials/questions.json, 59968a63afa641, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b3f1a0f51e30eb",
+    "sourceReference": "Source archive materials/questions.json, b3f1a0f51e30eb, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f794cc3bd2533b",
+    "sourceReference": "Source archive materials/questions.json, f794cc3bd2533b, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2071122511cb67",
+    "sourceReference": "Source archive materials/questions.json, 2071122511cb67, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0ce2bc69791d55",
+    "sourceReference": "Source archive materials/questions.json, 0ce2bc69791d55, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e1f8f03e1bf9e6",
+    "sourceReference": "Source archive materials/questions.json, e1f8f03e1bf9e6, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-59d06fbf63557d",
+    "sourceReference": "Source archive materials/questions.json, 59d06fbf63557d, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-56c631ea1be2e2",
+    "sourceReference": "Source archive materials/questions.json, 56c631ea1be2e2, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f601366bcf11b1",
+    "sourceReference": "Source archive materials/questions.json, f601366bcf11b1, 0500 · W3.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-99b4bdb27b4197",
+    "sourceReference": "Source archive materials/questions.json, 99b4bdb27b4197, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0258470e42ea24",
+    "sourceReference": "Source archive materials/questions.json, 0258470e42ea24, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1606cea8aeafca",
+    "sourceReference": "Source archive materials/questions.json, 1606cea8aeafca, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-42902d52f48491",
+    "sourceReference": "Source archive materials/questions.json, 42902d52f48491, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1fc92d376d061c",
+    "sourceReference": "Source archive materials/questions.json, 1fc92d376d061c, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-19a9cffa705f40",
+    "sourceReference": "Source archive materials/questions.json, 19a9cffa705f40, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4b17100b83f80e",
+    "sourceReference": "Source archive materials/questions.json, 4b17100b83f80e, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-af87475feea5e4",
+    "sourceReference": "Source archive materials/questions.json, af87475feea5e4, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e46182d4aa5dda",
+    "sourceReference": "Source archive materials/questions.json, e46182d4aa5dda, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9cc82305a1a258",
+    "sourceReference": "Source archive materials/questions.json, 9cc82305a1a258, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-70f39c4c160045",
+    "sourceReference": "Source archive materials/questions.json, 70f39c4c160045, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f568fb2250a8c4",
+    "sourceReference": "Source archive materials/questions.json, f568fb2250a8c4, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-af9cbb8604f9d7",
+    "sourceReference": "Source archive materials/questions.json, af9cbb8604f9d7, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-46b2eab9cc292a",
+    "sourceReference": "Source archive materials/questions.json, 46b2eab9cc292a, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-363debed786ac0",
+    "sourceReference": "Source archive materials/questions.json, 363debed786ac0, 0500 · W1.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6c075c95248c02",
+    "sourceReference": "Source archive materials/questions.json, 6c075c95248c02, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2aa151a1a6b480",
+    "sourceReference": "Source archive materials/questions.json, 2aa151a1a6b480, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c5d267cc4ff748",
+    "sourceReference": "Source archive materials/questions.json, c5d267cc4ff748, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2caa569f87659f",
+    "sourceReference": "Source archive materials/questions.json, 2caa569f87659f, 0500 · W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0146f4e07c2f1c",
+    "sourceReference": "Source archive materials/questions.json, 0146f4e07c2f1c, 0500 · R3.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ee488933933bae",
+    "sourceReference": "Source archive materials/questions.json, ee488933933bae, 0500 · W1.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-044ed3b3e754f6",
+    "sourceReference": "Source archive materials/questions.json, 044ed3b3e754f6, 0500 · W3.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-de20b60dd47a52",
+    "sourceReference": "Source archive materials/questions.json, de20b60dd47a52, 0500 · W2.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-592150ce47ca30",
+    "sourceReference": "Source archive materials/questions.json, 592150ce47ca30, 0500 · W2.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-68197a16633a76",
+    "sourceReference": "Source archive materials/questions.json, 68197a16633a76, 0500 · W2.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2fae4b706db8bc",
+    "sourceReference": "Source archive materials/questions.json, 2fae4b706db8bc, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cb4fdf1489ac81",
+    "sourceReference": "Source archive materials/questions.json, cb4fdf1489ac81, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a0950307ee62a1",
+    "sourceReference": "Source archive materials/questions.json, a0950307ee62a1, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d132ec679dbec3",
+    "sourceReference": "Source archive materials/questions.json, d132ec679dbec3, 0500 · W5.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-42bc093a980d8a",
+    "sourceReference": "Source archive materials/questions.json, 42bc093a980d8a, 0500 · W3.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-97c59a18f767fd",
+    "sourceReference": "Source archive materials/questions.json, 97c59a18f767fd, 0500 · R1.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-beee3acb908635",
+    "sourceReference": "Source archive materials/questions.json, beee3acb908635, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c606406b2b3780",
+    "sourceReference": "Source archive materials/questions.json, c606406b2b3780, 0500 · R4.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8acf97a8be0baf",
+    "sourceReference": "Source archive materials/questions.json, 8acf97a8be0baf, 0500 · R2.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-82ceebf1856f45",
+    "sourceReference": "Source archive materials/questions.json, 82ceebf1856f45, 0500 · R5.",
+    "decision": "reference-only",
+    "reason": "Replace open interpretations with independent passages and bounded evidence choices. Keep uncertainty where the text does not establish an identity, motive or cause.",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1ecd41ec3235d8",
+    "sourceReference": "Source archive materials/questions.json, 1ecd41ec3235d8, 0500 · R3+W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-078526bcafe993",
+    "sourceReference": "Source archive materials/questions.json, 078526bcafe993, 0500 · R3+W4.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-69bb17a257cf7b",
+    "sourceReference": "Source archive materials/questions.json, 69bb17a257cf7b, 0500 · W2+W3.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W2",
+      "0500-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7dd3a8b702df6a",
+    "sourceReference": "Source archive materials/questions.json, 7dd3a8b702df6a, 0500 · W1+W2.",
+    "decision": "reference-only",
+    "reason": "Do not turn an example paragraph or essay into an exact-match answer. Provide new independent guidance and separately identified recognition or editing tasks.",
+    "objectiveIds": [
+      "0500-W1",
+      "0500-W2"
+    ],
+    "rights": "link-only"
+  }
+]

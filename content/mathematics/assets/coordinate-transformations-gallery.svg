@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 450" role="img" aria-labelledby="title desc">
+  <title id="title">Four transformations of one triangle</title>
+  <desc id="desc">The dashed outline is the original triangle with vertices (1, 1), (3, 1) and (1, 2). The solid images show a rotation of 90 degrees anticlockwise about the origin, a reflection in x = 0, a translation two right and three down, and an enlargement of scale factor one half about the origin.</desc>
+  <g transform="translate(0 0)">
+    <path d="M17 25V201 M39 25V201 M61 25V201 M83 25V201 M105 25V201 M127 25V201 M149 25V201 M171 25V201 M193 25V201 M215 25V201 M237 25V201M17 25H237 M17 47H237 M17 69H237 M17 91H237 M17 113H237 M17 135H237 M17 157H237 M17 179H237 M17 201H237" stroke="currentColor" opacity=".15" fill="none"/><path d="M17 113H240 M105 24V201" stroke="currentColor" opacity=".65" fill="none"/>
+    <polygon points="127.00,91.00 171.00,91.00 127.00,69.00" fill="none" stroke="currentColor" stroke-dasharray="5 4" stroke-width="2"/><polygon points="83.00,91.00 83.00,47.00 61.00,91.00" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2.6"/>
+    <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="130.00" y="18.00">90° anticlockwise</text><text x="95.00" y="129.00">0</text><text x="246.00" y="117.00">x</text><text x="95.00" y="26.00">y</text><text x="130.00" y="220.00">One grid interval = 1 unit</text></g>
+  </g>
+  <g transform="translate(260 0)">
+    <path d="M17 25V201 M39 25V201 M61 25V201 M83 25V201 M105 25V201 M127 25V201 M149 25V201 M171 25V201 M193 25V201 M215 25V201 M237 25V201M17 25H237 M17 47H237 M17 69H237 M17 91H237 M17 113H237 M17 135H237 M17 157H237 M17 179H237 M17 201H237" stroke="currentColor" opacity=".15" fill="none"/><path d="M17 113H240 M105 24V201" stroke="currentColor" opacity=".65" fill="none"/>
+    <polygon points="127.00,91.00 171.00,91.00 127.00,69.00" fill="none" stroke="currentColor" stroke-dasharray="5 4" stroke-width="2"/><polygon points="83.00,91.00 39.00,91.00 83.00,69.00" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2.6"/>
+    <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="130.00" y="18.00">Reflect in x = 0</text><text x="95.00" y="129.00">0</text><text x="246.00" y="117.00">x</text><text x="95.00" y="26.00">y</text><text x="130.00" y="220.00">One grid interval = 1 unit</text></g>
+  </g>
+  <g transform="translate(0 225)">
+    <path d="M17 25V201 M39 25V201 M61 25V201 M83 25V201 M105 25V201 M127 25V201 M149 25V201 M171 25V201 M193 25V201 M215 25V201 M237 25V201M17 25H237 M17 47H237 M17 69H237 M17 91H237 M17 113H237 M17 135H237 M17 157H237 M17 179H237 M17 201H237" stroke="currentColor" opacity=".15" fill="none"/><path d="M17 113H240 M105 24V201" stroke="currentColor" opacity=".65" fill="none"/>
+    <polygon points="127.00,91.00 171.00,91.00 127.00,69.00" fill="none" stroke="currentColor" stroke-dasharray="5 4" stroke-width="2"/><polygon points="171.00,157.00 215.00,157.00 171.00,135.00" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2.6"/>
+    <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="130.00" y="18.00">Translate (2, −3)</text><text x="95.00" y="129.00">0</text><text x="246.00" y="117.00">x</text><text x="95.00" y="26.00">y</text><text x="130.00" y="220.00">One grid interval = 1 unit</text></g>
+  </g>
+  <g transform="translate(260 225)">
+    <path d="M17 25V201 M39 25V201 M61 25V201 M83 25V201 M105 25V201 M127 25V201 M149 25V201 M171 25V201 M193 25V201 M215 25V201 M237 25V201M17 25H237 M17 47H237 M17 69H237 M17 91H237 M17 113H237 M17 135H237 M17 157H237 M17 179H237 M17 201H237" stroke="currentColor" opacity=".15" fill="none"/><path d="M17 113H240 M105 24V201" stroke="currentColor" opacity=".65" fill="none"/>
+    <polygon points="127.00,91.00 171.00,91.00 127.00,69.00" fill="none" stroke="currentColor" stroke-dasharray="5 4" stroke-width="2"/><polygon points="116.00,102.00 138.00,102.00 116.00,91.00" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2.6"/>
+    <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="130.00" y="18.00">Enlarge by 1/2</text><text x="95.00" y="129.00">0</text><text x="246.00" y="117.00">x</text><text x="95.00" y="26.00">y</text><text x="130.00" y="220.00">One grid interval = 1 unit</text></g>
+  </g>
+</svg>

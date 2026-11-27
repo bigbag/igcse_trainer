@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 249" role="img" aria-labelledby="title">
+<title id="title">Compartment comparisons</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<text x="37" y="25" >Mitochondrion</text><text x="393" y="25" >Chloroplast</text><ellipse cx="168" cy="116" rx="136" ry="73" fill="#f9dec1" stroke="#17283b"/><path d="M64 114C79 65 266 70 275 110C257 171 68 163 64 114Z M104 81L111 125L131 125L138 81 M164 78L172 130L192 130L199 80" fill="#f6eeee" stroke="#17283b" stroke-width="1.7"/><text x="146" y="152" >Matrix</text><text x="34" y="219" >Space outside the inner membrane</text><path d="M139 201L123 177" stroke="#17283b" fill="none"/><ellipse cx="532" cy="113" rx="142" ry="72" fill="#d9ecc4" stroke="#17283b"/><rect x="470" y="84" width="114" height="26" rx="8" fill="#a5d3aa" stroke="#17283b"/><rect x="470" y="113" width="114" height="26" rx="8" fill="#a5d3aa" stroke="#17283b"/><text x="495" y="102" >Lumen</text><text x="598" y="146" >Stroma</text><text x="399" y="219" >Protons accumulate inside thylakoids.</text>
+</g>
+</svg>

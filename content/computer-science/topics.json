@@ -1,0 +1,398 @@
+[
+  {
+    "id": "data-representation",
+    "title": "Data representation",
+    "objectiveIds": [
+      "0478-1.1.1",
+      "0478-1.1.2a",
+      "0478-1.1.2b",
+      "0478-1.1.3",
+      "0478-1.1.4a",
+      "0478-1.1.4b",
+      "0478-1.1.5",
+      "0478-1.1.6",
+      "0478-1.2.1",
+      "0478-1.2.2",
+      "0478-1.2.3",
+      "0478-1.3.1",
+      "0478-1.3.2",
+      "0478-1.3.3",
+      "0478-1.3.4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/data-representation.md",
+    "assessment": "direct"
+  },
+  {
+    "id": "data-transmission",
+    "title": "Data transmission",
+    "objectiveIds": [
+      "0478-2.1.1a",
+      "0478-2.1.1b",
+      "0478-2.1.1c",
+      "0478-2.1.2a",
+      "0478-2.1.2b",
+      "0478-2.1.3",
+      "0478-2.2.1",
+      "0478-2.2.2",
+      "0478-2.2.3",
+      "0478-2.2.4",
+      "0478-2.3.1",
+      "0478-2.3.2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/data-transmission.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-2.1.2b"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/data-transmission-task.md"
+      }
+    ]
+  },
+  {
+    "id": "hardware",
+    "title": "Hardware",
+    "objectiveIds": [
+      "0478-3.1.1a",
+      "0478-3.1.1b",
+      "0478-3.1.2a",
+      "0478-3.1.2b",
+      "0478-3.1.3",
+      "0478-3.1.4",
+      "0478-3.1.5",
+      "0478-3.2.1",
+      "0478-3.2.2",
+      "0478-3.2.3a",
+      "0478-3.2.3b",
+      "0478-3.3.1",
+      "0478-3.3.2",
+      "0478-3.3.3",
+      "0478-3.3.4",
+      "0478-3.3.5",
+      "0478-3.3.6",
+      "0478-3.4.1",
+      "0478-3.4.2",
+      "0478-3.4.3a",
+      "0478-3.4.3b",
+      "0478-3.4.4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/hardware.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-3.1.2b",
+          "0478-3.3.6"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/hardware-task.md"
+      }
+    ]
+  },
+  {
+    "id": "software",
+    "title": "Software",
+    "objectiveIds": [
+      "0478-4.1.1",
+      "0478-4.1.2",
+      "0478-4.1.3",
+      "0478-4.1.4",
+      "0478-4.2.1",
+      "0478-4.2.2",
+      "0478-4.2.3",
+      "0478-4.2.4",
+      "0478-4.2.5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/software.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-4.2.1",
+          "0478-4.2.4"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/software-task.md"
+      }
+    ]
+  },
+  {
+    "id": "internet-and-its-uses",
+    "title": "The internet and its uses",
+    "objectiveIds": [
+      "0478-5.1.1",
+      "0478-5.1.2",
+      "0478-5.1.3",
+      "0478-5.1.4",
+      "0478-5.1.5",
+      "0478-5.1.6",
+      "0478-5.2.1",
+      "0478-5.2.2",
+      "0478-5.3.1",
+      "0478-5.3.2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/internet-and-its-uses.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-5.1.5",
+          "0478-5.3.2"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/internet-and-its-uses-task.md"
+      }
+    ]
+  },
+  {
+    "id": "automated-and-emerging-technologies",
+    "title": "Automated and emerging technologies",
+    "objectiveIds": [
+      "0478-6.1.1",
+      "0478-6.1.2",
+      "0478-6.2.1",
+      "0478-6.2.2",
+      "0478-6.2.3",
+      "0478-6.3.1",
+      "0478-6.3.2",
+      "0478-6.3.3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/automated-and-emerging-technologies.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-6.1.2",
+          "0478-6.2.3",
+          "0478-6.3.3"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/automated-and-emerging-technologies-task.md"
+      }
+    ]
+  },
+  {
+    "id": "algorithm-design",
+    "title": "Algorithm design and problem-solving",
+    "objectiveIds": [
+      "0478-7.1",
+      "0478-7.2a",
+      "0478-7.2b",
+      "0478-7.2c",
+      "0478-7.3",
+      "0478-7.4",
+      "0478-7.5a",
+      "0478-7.5b",
+      "0478-7.6",
+      "0478-7.7",
+      "0478-7.8",
+      "0478-7.9"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/algorithm-design.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-7.1",
+          "0478-7.2b",
+          "0478-7.2c",
+          "0478-7.3",
+          "0478-7.4",
+          "0478-7.8",
+          "0478-7.9"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/algorithm-design-task.md"
+      }
+    ]
+  },
+  {
+    "id": "programming",
+    "title": "Programming",
+    "objectiveIds": [
+      "0478-8.1.1",
+      "0478-8.1.2",
+      "0478-8.1.3",
+      "0478-8.1.4a",
+      "0478-8.1.4b",
+      "0478-8.1.4c",
+      "0478-8.1.4d",
+      "0478-8.1.4e",
+      "0478-8.1.4f",
+      "0478-8.1.5",
+      "0478-8.1.6a",
+      "0478-8.1.6b",
+      "0478-8.1.6c",
+      "0478-8.1.7",
+      "0478-8.1.8",
+      "0478-8.2.1",
+      "0478-8.2.2",
+      "0478-8.2.3",
+      "0478-8.3.1",
+      "0478-8.3.2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/programming.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-8.1.1",
+          "0478-8.1.3",
+          "0478-8.1.4a",
+          "0478-8.1.4b",
+          "0478-8.1.4c",
+          "0478-8.1.4d",
+          "0478-8.1.5",
+          "0478-8.1.6b",
+          "0478-8.1.8",
+          "0478-8.2.1",
+          "0478-8.2.3",
+          "0478-8.3.2"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/programming-task.md"
+      }
+    ]
+  },
+  {
+    "id": "databases",
+    "title": "Databases",
+    "objectiveIds": [
+      "0478-9.1",
+      "0478-9.2",
+      "0478-9.3",
+      "0478-9.4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/databases.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-9.1",
+          "0478-9.4"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/databases-task.md"
+      }
+    ]
+  },
+  {
+    "id": "boolean-logic",
+    "title": "Boolean logic",
+    "objectiveIds": [
+      "0478-10.1",
+      "0478-10.2",
+      "0478-10.3a",
+      "0478-10.3b",
+      "0478-10.3c"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/boolean-logic.md",
+    "assessment": "direct",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-10.3a",
+          "0478-10.3c"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/boolean-logic-task.md"
+      }
+    ]
+  },
+  {
+    "id": "paper-1",
+    "title": "Paper 1: Computer Systems",
+    "objectiveIds": [
+      "0478-paper-1"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/paper-1.md",
+    "assessment": "support-only",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-paper-1"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/paper-1-task.md"
+      }
+    ]
+  },
+  {
+    "id": "paper-2",
+    "title": "Paper 2: Algorithms, Programming and Logic",
+    "objectiveIds": [
+      "0478-paper-2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "lessonSource": "lessons/paper-2.md",
+    "assessment": "support-only",
+    "selfChecks": [
+      {
+        "objectiveIds": [
+          "0478-paper-2"
+        ],
+        "levelIds": [
+          "standard"
+        ],
+        "source": "lessons/paper-2-task.md"
+      }
+    ]
+  }
+]

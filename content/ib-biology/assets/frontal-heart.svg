@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" role="img" aria-labelledby="title desc">
+<title id="title">Numbered frontal section of a mammalian heart</title>
+<desc id="desc">A simplified frontal section. The anatomical right side is on the viewer's left. Numbered pointers indicate the chambers, vessels, valves, septum, muscle wall, coronary vessels and sinoatrial node.</desc>
+<rect width="700" height="600" fill="white"/>
+<g stroke="#263747" stroke-width="4" stroke-linejoin="round">
+<!-- Major vessels lie behind the sectioned heart. -->
+<path d="M190 70h55v160h-55z M190 390h55v150h-55z" fill="#b9d6ed"/>
+<path d="M365 215V75Q365 25 415 25h48v45h-35q-15 0-15 18v127z" fill="#f4c0bc"/>
+<path d="M275 235V120Q275 92 250 92h-52V55h68q53 0 53 60v120z" fill="#b9d6ed"/>
+<path d="M462 155h115v32H462z M462 204h115v32H462z" fill="#f4c0bc"/>
+<!-- Outer muscle and cut surfaces. -->
+<path d="M190 177Q170 205 180 300Q168 400 243 477Q293 530 350 560Q446 516 489 425Q522 348 492 258Q492 195 452 165Q421 145 373 181Q333 150 300 181Q245 145 190 177z" fill="#d97677"/>
+<path d="M196 197Q203 173 253 182Q289 183 300 211L300 276Q256 293 199 270Q182 239 196 197z" fill="#cce5f6"/>
+<path d="M377 201Q404 173 450 179Q483 185 481 226L473 271Q421 294 377 272z" fill="#fbe1db"/>
+<path d="M202 298Q244 307 297 293L327 328Q323 425 350 519Q300 485 264 445Q211 391 202 298z" fill="#cce5f6"/>
+<path d="M369 298Q414 306 469 294Q481 365 450 426Q423 480 365 521Q350 430 354 330z" fill="#fbe1db"/>
+<!-- Ventricular outflow tracts are shown in front of the atria. -->
+<path d="M278 321L278 120H319V321 M365 320V88Q365 25 415 25h48v45h-35q-15 0-15 18v232" fill="none" stroke="#263747" stroke-width="4"/>
+<path d="M281 318V120h35v198" fill="#cce5f6" stroke="none"/>
+<path d="M368 318V88q0-60 47-60h45v39h-32q-18 0-18 21v230" fill="#fbe1db" stroke="none"/>
+<path d="M213 283l27 20 18-18 20 18 M414 284l11 18 19-18 23 18" fill="none" stroke="#fff" stroke-width="7"/>
+<path d="M282 245q8 14 16 0q8 14 16 0 M369 245q10 14 20 0q10 14 20 0" fill="none" stroke="#a14252" stroke-width="4"/>
+<path d="M298 308v-39 M390 308v-39" fill="none" stroke="#263747" stroke-width="2"/>
+<path d="M293 275l5-7 5 7 M385 275l5-7 5 7" fill="none" stroke="#263747" stroke-width="2"/>
+<!-- Coronary vessels on the surface of the cut wall. -->
+<path d="M475 300Q495 332 476 370Q465 397 452 417 M485 345l15 20 M472 382l17 16" fill="none" stroke="#a22f39" stroke-width="6"/>
+<circle cx="201" cy="191" r="7" fill="#f1bd36" stroke-width="2"/>
+</g>
+<!-- Leader lines end on their structures. -->
+<g fill="none" stroke="#263747" stroke-width="2">
+<path d="M105 90H190 M100 490H190 M110 235H205 M110 285H235 M110 350H240 M115 150H260L282 245 M120 55H198 M595 160H545 M595 220H445 M590 280H445 M590 355H430 M550 105H430L410 245 M550 45H445 M555 465H349 M555 515H403L459 438 M590 405H478 M100 190H193"/>
+</g>
+<g font-family="system-ui,sans-serif" font-size="19" font-weight="bold" fill="#17283b">
+<text x="80" y="96">1</text><text x="75" y="496">2</text><text x="85" y="241">3</text><text x="85" y="291">4</text><text x="85" y="356">5</text><text x="90" y="156">6</text><text x="95" y="61">7</text><text x="602" y="166">8</text><text x="602" y="226">9</text><text x="597" y="286">10</text><text x="597" y="361">11</text><text x="557" y="111">12</text><text x="557" y="51">13</text><text x="562" y="471">14</text><text x="562" y="521">15</text><text x="597" y="411">16</text><text x="65" y="196">17</text>
+</g>
+</svg>

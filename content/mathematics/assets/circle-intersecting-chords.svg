@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519 220" role="img" aria-labelledby="title desc">
+  <title id="title">Intersecting chords and secants</title>
+  <desc id="desc">Left: chords AB and CD meet inside a circle at P. Right: two rays from P meet the circle first at A and C, then at B and D.</desc>
+  <circle cx="114" cy="115" r="70" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="397" cy="113" r="72" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <polyline points="44.00,115.00 184.00,115.00" fill="none" stroke="currentColor" stroke-width="2.2" /><polyline points="82.26,52.61 166.86,160.89" fill="none" stroke="currentColor" stroke-width="2.2" /><polyline points="257.00,120.00 441.56,56.45" fill="none" stroke="currentColor" stroke-width="2.2" /><polyline points="257.00,120.00 430.92,176.51" fill="none" stroke="currentColor" stroke-width="2.2" />
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="114.00" y="21.00">Inside the circle</text><text x="397.00" y="21.00">Outside the circle</text><text x="31.00" y="110.00">A</text><text x="198.00" y="110.00">B</text><text x="72.26" y="44.61">C</text><text x="178.86" y="172.89">D</text><text x="142.00" y="106.00">P</text><text x="243.00" y="124.00">P</text><text x="327.07" y="85.87">A</text><text x="452.56" y="47.45">B</text><text x="324.23" y="160.44">C</text><text x="439.92" y="188.51">D</text></g>
+</svg>

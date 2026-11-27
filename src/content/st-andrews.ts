@@ -1,0 +1,63 @@
+import type { CourseId } from './types.ts';
+
+export const stAndrews: Readonly<Record<CourseId, Readonly<Partial<Record<string, true | readonly string[]>>>>> = {
+  mathematics: {
+    number: true, percentages: true, 'recurring-decimals': true, 'standard-form': true, ratio: true, proportion: true, sequences: true,
+    'revision-a-fractions': true, 'revision-b-percentages': true, 'revision-c-surds-powers': true, 'revision-d-bounds-units': true,
+    'revision-e-ratio-scale': true, 'revision-f-algebra': true, 'revision-g-equations': true, 'revision-h-quadratics': true,
+    'revision-i-travel-graphs': true, 'revision-j-quadratic-graphs': true, 'revision-k-straight-lines': true, 'revision-l-transformations': true,
+    'revision-m-averages': true, 'revision-n-factors-sequences': true, 'revision-o-venn': true, 'revision-p-calculator': true,
+    'revision-q-index-laws': true, 'revision-r-conversion-graphs': true, 'revision-s-simultaneous-equations': true, 'revision-mixed': true,
+    probability: true, mensuration: true, 'circle-geometry': true, quadratics: true, trigonometry: true, transformations: true, sets: true, histograms: true,
+    algebra: ['4MA1-F-2.1A','4MA1-F-2.1B','4MA1-F-2.2A','4MA1-F-2.3A','4MA1-F-2.3B','4MA1-F-2.3C','4MA1-F-2.3D','4MA1-F-2.4A'],
+    'higher-algebra': ['4MA1-H-2.2A','4MA1-H-2.2B','4MA1-H-2.2C','4MA1-H-2.2D','4MA1-H-2.3A'],
+    integers: ['4MA1-F-1.1F','4MA1-F-1.1G'],
+    decimals: ['4MA1-F-1.3D','4MA1-F-1.3E'],
+    bounds: ['4MA1-F-1.8C','4MA1-F-1.8D','4MA1-H-1.8A'],
+    finance: ['4MA1-F-1.6F'],
+    graphs: ['4MA1-F-3.3F','4MA1-F-3.3G','4MA1-F-3.3H','4MA1-F-3.3I'],
+    'higher-graphs': ['4MA1-H-3.3E'],
+    inequalities: ['4MA1-F-2.8C'],
+    geometry: ['4MA1-F-4.1B','4MA1-F-4.1C','4MA1-F-4.7A','4MA1-F-4.8A'],
+    polygons: ['4MA1-F-4.2D','4MA1-F-4.2E','4MA1-F-4.2F'],
+    'higher-triangles': ['4MA1-H-4.8C','4MA1-H-4.8D','4MA1-H-4.8E','4MA1-H-4.8F'],
+    'cumulative-frequency': ['4MA1-H-6.1C','4MA1-H-6.2A','4MA1-H-6.2D'],
+    statistics: ['4MA1-F-6.2B','4MA1-F-6.2C','4MA1-F-6.2D','4MA1-H-6.2C'],
+    rates: ['4MA1-F-4.4F','4MA1-F-4.4G'],
+  },
+  biology: {
+    classification: true, cells: true, exchange: true, 'biological-molecules': true, enzymes: true, plants: true, 'plant-minerals': true,
+    'human-biology': true, digestion: true, absorption: true, 'plant-transport': true, transpiration: true, circulation: true, immunity: true,
+    'gas-exchange': true, respiration: true, kidneys: true, coordination: true, 'temperature-control': true, tropisms: true, drugs: true,
+    reproduction: true, 'human-reproductive-anatomy': true, 'human-reproduction-health': true, genetics: true, inheritance: true,
+    adaptation: true, 'food-webs': true, populations: true, ecology: true, 'water-ecosystems': true, biotechnology: true,
+    'practical-skills': ['0610-AO3-design'],
+  },
+  'ib-biology': {
+    'a1-1-water': true, 'a1-2-nucleic-acids': true, 'a2-1-origins-of-cells': true, 'a2-2-cell-structure': true, 'a2-3-viruses': true,
+    'a3-1-diversity-of-organisms': true, 'a3-2-classification-and-cladistics': true, 'a4-1-evolution-and-speciation': true, 'a4-2-conservation-of-biodiversity': true,
+    'b1-1-carbohydrates-and-lipids': true, 'b1-2-proteins': true, 'b2-1-membranes-and-membrane-transport': true,
+    'b2-2-organelles-and-compartmentalization': true, 'b2-3-cell-specialization': true, 'b3-1-gas-exchange': true, 'b3-2-transport': true,
+    'b3-3-muscle-and-motility': true, 'b4-1-adaptation-to-environment': true, 'b4-2-ecological-niches': true,
+    'c1-1-enzymes-and-metabolism': true, 'c1-2-cell-respiration': true, 'c1-3-photosynthesis': true, 'c2-1-chemical-signalling': true,
+    'c2-2-neural-signalling': true, 'c3-1-integration-of-body-systems': true, 'c3-2-defence-against-disease': true,
+    'c4-1-populations-and-communities': true, 'c4-2-transfers-of-energy-and-matter': true,
+    'd1-1-dna-replication': true, 'd1-2-protein-synthesis': true, 'd1-3-mutation-and-gene-editing': true, 'd2-1-cell-and-nuclear-division': true,
+    'd2-2-gene-expression': true, 'd2-3-water-potential': true, 'd3-1-reproduction': true, 'd3-2-inheritance': true, 'd3-3-homeostasis': true,
+    'd4-1-natural-selection': true, 'd4-2-stability-and-change': true, 'd4-3-climate-change': true,
+    'scientific-investigation': ['IB-ia-design','IB-ia-data','IB-ia-conclusion','IB-ia-evaluation'],
+  },
+  spanish: {
+    'everyday-activities': true, 'personal-social-life': true, 'world-around-us': true, 'education-and-work': true, 'international-world': true,
+    reading: true, 'paper-1-listening': true, writing: true, speaking: true,
+  },
+  english: {
+    'close-reading': true, inference: true, summary: true, 'writers-effects': true, evaluation: true, 'coursework-preparation': true,
+  },
+  geography: {
+    'urban-fieldwork': true, 'river-fieldwork': true,
+  },
+  'computer-science': {
+    'internet-and-its-uses': ['0478-5.3.1','0478-5.3.2'],
+  },
+};

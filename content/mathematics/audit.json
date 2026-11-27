@@ -1,0 +1,3254 @@
+[
+  {"sourceId":"local-sample-matematika-sessiya","sourceReference":"Private Mathematics practice sample: seven photographed prompts on trigonometry and rates.","decision":"reference-only","reason":"Use the task formats as a reference. Do not publish the screenshots, wording or solutions.","objectiveIds":["4MA1-H-4.8C","4MA1-H-4.8D","4MA1-H-4.8E","4MA1-F-4.8A","4MA1-F-4.4D"],"rights":"link-only"},
+  {"sourceId":"local-sample-trigonometry-session","sourceReference":"Private Mathematics practice sample: two photographed right-triangle prompts.","decision":"reference-only","reason":"Use the task formats as a reference. Do not publish the screenshots, wording or solutions.","objectiveIds":["4MA1-F-4.8B"],"rights":"link-only"},
+  {
+    "sourceId": "math-original",
+    "sourceReference": "Original questions, lessons, bounded numeric cases and diagrams authored for this trainer; mapped to Pearson 4MA1.",
+    "decision": "rewritten",
+    "reason": "Use independent wording and values. Check final answers only; no method marks, graph drawing, construction accuracy or full proof assessment.",
+    "objectiveIds": [
+      "4MA1-F-6.1A",
+      "4MA1-F-6.1B",
+      "4MA1-F-6.1C",
+      "4MA1-F-6.2A",
+      "4MA1-F-6.2C",
+      "4MA1-F-6.2D",
+      "4MA1-H-6.2B",
+      "4MA1-H-6.2C",
+      "4MA1-F-6.3A",
+      "4MA1-F-6.3B",
+      "4MA1-F-6.3E",
+      "4MA1-F-6.3F",
+      "4MA1-F-6.3G",
+      "4MA1-F-6.3H",
+      "4MA1-F-6.3I",
+      "4MA1-H-6.3A",
+      "4MA1-H-6.3B",
+      "4MA1-H-6.3D",
+      "4MA1-F-5.2A",
+      "4MA1-F-5.2C",
+      "4MA1-F-5.2D",
+      "4MA1-F-5.2F",
+      "4MA1-F-5.2G",
+      "4MA1-F-5.2I",
+      "4MA1-F-5.2J",
+      "4MA1-F-5.2K",
+      "4MA1-F-5.2M",
+      "4MA1-H-5.1A",
+      "4MA1-H-5.1B",
+      "4MA1-H-5.1C",
+      "4MA1-H-5.1F",
+      "4MA1-H-5.1G",
+      "4MA1-F-4.6A",
+      "4MA1-H-4.6A",
+      "4MA1-H-4.6B",
+      "4MA1-H-4.8A",
+      "4MA1-H-4.8B",
+      "4MA1-F-4.9B",
+      "4MA1-F-4.10A",
+      "4MA1-F-4.10B",
+      "4MA1-F-4.11A",
+      "4MA1-H-4.11A",
+      "4MA1-H-4.11C",
+      "4MA1-H-4.7A",
+      "4MA1-F-4.1A",
+      "4MA1-F-4.1B",
+      "4MA1-F-4.1D",
+      "4MA1-F-4.2A",
+      "4MA1-F-4.2B",
+      "4MA1-F-4.2C",
+      "4MA1-F-4.2D",
+      "4MA1-F-4.2E",
+      "4MA1-F-4.2F",
+      "4MA1-F-4.2G",
+      "4MA1-F-4.4A",
+      "4MA1-F-4.4C",
+      "4MA1-F-4.4B",
+      "4MA1-F-4.4G",
+      "4MA1-F-4.5C",
+      "4MA1-F-4.4E",
+      "4MA1-F-4.5A",
+      "4MA1-F-4.5D",
+      "4MA1-F-4.7A",
+      "4MA1-F-3.1A",
+      "4MA1-H-3.1A",
+      "4MA1-H-3.1B",
+      "4MA1-H-3.1C",
+      "4MA1-H-3.2A",
+      "4MA1-H-3.2C",
+      "4MA1-F-3.3B",
+      "4MA1-F-3.3C",
+      "4MA1-F-3.3D",
+      "4MA1-F-3.3G",
+      "4MA1-H-3.3A",
+      "4MA1-H-3.3B",
+      "4MA1-H-3.3C",
+      "4MA1-H-3.3D",
+      "4MA1-H-3.3E",
+      "4MA1-H-3.3F",
+      "4MA1-H-3.4A",
+      "4MA1-H-3.4D",
+      "4MA1-F-2.1A",
+      "4MA1-F-2.1B",
+      "4MA1-F-2.1C",
+      "4MA1-F-2.2C",
+      "4MA1-F-2.3A",
+      "4MA1-F-2.3B",
+      "4MA1-F-2.3C",
+      "4MA1-F-2.3D",
+      "4MA1-F-2.3E",
+      "4MA1-F-2.4B",
+      "4MA1-H-2.1A",
+      "4MA1-H-2.2A",
+      "4MA1-H-2.2B",
+      "4MA1-H-2.2C",
+      "4MA1-H-2.2D",
+      "4MA1-H-2.3A",
+      "4MA1-H-2.6A",
+      "4MA1-H-2.6B",
+      "4MA1-H-2.7A",
+      "4MA1-H-2.7B",
+      "4MA1-H-2.7C",
+      "4MA1-H-2.7D",
+      "4MA1-F-2.8A",
+      "4MA1-F-2.8B",
+      "4MA1-F-2.8E",
+      "4MA1-H-2.8A",
+      "4MA1-H-2.8B",
+      "4MA1-H-2.2E",
+      "4MA1-F-2.8D",
+      "4MA1-F-1.5A",
+      "4MA1-F-1.5C",
+      "4MA1-H-1.5A",
+      "4MA1-H-1.5B",
+      "4MA1-H-1.5C",
+      "4MA1-H-1.5D",
+      "4MA1-F-1.6A",
+      "4MA1-F-1.6C",
+      "4MA1-H-1.6A",
+      "4MA1-H-1.6B",
+      "4MA1-F-1.7A",
+      "4MA1-F-1.8A",
+      "4MA1-F-1.8D",
+      "4MA1-H-1.9A",
+      "4MA1-F-1.10B",
+      "4MA1-F-1.1A",
+      "4MA1-F-1.1B",
+      "4MA1-F-1.1C",
+      "4MA1-F-1.1D",
+      "4MA1-F-1.1E",
+      "4MA1-F-1.1F",
+      "4MA1-F-1.1G",
+      "4MA1-F-1.2A",
+      "4MA1-F-1.2B",
+      "4MA1-F-1.2C",
+      "4MA1-F-1.2D",
+      "4MA1-F-1.2E",
+      "4MA1-F-1.2G",
+      "4MA1-F-1.2H",
+      "4MA1-F-1.3A",
+      "4MA1-F-1.3B",
+      "4MA1-F-1.3C",
+      "4MA1-F-1.3E",
+      "4MA1-H-1.3A",
+      "4MA1-F-1.4A",
+      "4MA1-H-1.4A",
+      "4MA1-F-4.3A",
+      "4MA1-H-6.1B",
+      "4MA1-H-6.1C",
+      "4MA1-H-6.2A",
+      "4MA1-H-6.2D",
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-2.2A",
+      "4MA1-F-2.4A",
+      "4MA1-F-4.1C",
+      "4MA1-F-4.8A",
+      "4MA1-F-6.2B",
+      "4MA1-F-4.4F",
+      "4MA1-F-1.6F",
+      "4MA1-F-1.10C",
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B",
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D",
+      "4MA1-F-1.5E",
+      "4MA1-F-1.5B",
+      "4MA1-F-1.5D",
+      "4MA1-F-1.1H",
+      "4MA1-F-1.4E",
+      "4MA1-F-1.9A",
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-2.8C",
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-2.7A",
+      "4MA1-F-2.2E",
+      "4MA1-F-4.6B",
+      "4MA1-H-4.6C",
+      "4MA1-F-4.9D",
+      "4MA1-F-4.10E",
+      "4MA1-F-4.8B",
+      "4MA1-H-5.1D",
+      "4MA1-H-5.1E",
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-H-6.1A",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C",
+      "4MA1-H-2.5A",
+      "4MA1-F-4.4D",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G",
+      "4MA1-H-3.4B",
+      "4MA1-H-3.4C",
+      "4MA1-H-3.4E",
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-4.9A",
+      "4MA1-F-4.10F",
+      "4MA1-F-4.11B",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L",
+      "4MA1-F-1.4D",
+      "4MA1-F-6.3D",
+      "4MA1-F-1.11A",
+      "4MA1-F-1.8B",
+      "4MA1-F-2.1D",
+      "4MA1-H-1.4C",
+      "4MA1-F-3.3F",
+      "4MA1-F-2.6A",
+      "4MA1-F-1.10A",
+      "4MA1-F-4.9C",
+      "4MA1-F-1.3D",
+      "4MA1-F-2.3F",
+      "4MA1-H-4.11B",
+      "4MA1-F-4.8C",
+      "4MA1-F-4.9E",
+      "4MA1-F-4.10C",
+      "4MA1-F-4.10D",
+      "4MA1-H-4.8C",
+      "4MA1-H-4.8D",
+      "4MA1-H-4.8E",
+      "4MA1-H-4.8F",
+      "4MA1-H-4.9A",
+      "4MA1-H-4.10A",
+      "4MA1-F-4.5B",
+      "4MA1-AO1-reasoning"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "legacy-d23c656c654fcd",
+    "sourceReference": "Source archive materials/questions.json, d23c656c654fcd, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4d4961896f5c9b",
+    "sourceReference": "Source archive materials/questions.json, 4d4961896f5c9b, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b28735413cae4f",
+    "sourceReference": "Source archive materials/questions.json, b28735413cae4f, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1f01dcb4dde839",
+    "sourceReference": "Source archive materials/questions.json, 1f01dcb4dde839, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0ed4321b51c0a2",
+    "sourceReference": "Source archive materials/questions.json, 0ed4321b51c0a2, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-39938e8810624e",
+    "sourceReference": "Source archive materials/questions.json, 39938e8810624e, 4MA1 · 4.11; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-4.11B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4955d4155900a0",
+    "sourceReference": "Source archive materials/questions.json, 4955d4155900a0, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-262b6b46306277",
+    "sourceReference": "Source archive materials/questions.json, 262b6b46306277, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0036ac61fe73d2",
+    "sourceReference": "Source archive materials/questions.json, 0036ac61fe73d2, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b834a84608a0ed",
+    "sourceReference": "Source archive materials/questions.json, b834a84608a0ed, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2b19fd10b2c2fc",
+    "sourceReference": "Source archive materials/questions.json, 2b19fd10b2c2fc, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-63762853973ab7",
+    "sourceReference": "Source archive materials/questions.json, 63762853973ab7, 4MA1 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b1c02823455b33",
+    "sourceReference": "Source archive materials/questions.json, b1c02823455b33, 4MA1 · 1.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.5E",
+      "4MA1-F-1.5B",
+      "4MA1-F-1.5D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-51f244142bc153",
+    "sourceReference": "Source archive materials/questions.json, 51f244142bc153, 4MA1 · 1.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.5E",
+      "4MA1-F-1.5B",
+      "4MA1-F-1.5D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3ce7cbc154543b",
+    "sourceReference": "Source archive materials/questions.json, 3ce7cbc154543b, 4MA1 · 1.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.5E",
+      "4MA1-F-1.5B",
+      "4MA1-F-1.5D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-76399fb27b1235",
+    "sourceReference": "Source archive materials/questions.json, 76399fb27b1235, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ac36874eba6db5",
+    "sourceReference": "Source archive materials/questions.json, ac36874eba6db5, 4MA1 · 1.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.1H"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bebec229b7e9a8",
+    "sourceReference": "Source archive materials/questions.json, bebec229b7e9a8, 4MA1 · 1.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.1H"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-513a1562eedeae",
+    "sourceReference": "Source archive materials/questions.json, 513a1562eedeae, 4MA1 · 1.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.1H"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-347708919f000b",
+    "sourceReference": "Source archive materials/questions.json, 347708919f000b, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9584eac03d190b",
+    "sourceReference": "Source archive materials/questions.json, 9584eac03d190b, 4MA1 · 1.9; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.9A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-de7d51c1ea969e",
+    "sourceReference": "Source archive materials/questions.json, de7d51c1ea969e, 4MA1 · 1.9; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.9A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-69c30dbd579f47",
+    "sourceReference": "Source archive materials/questions.json, 69c30dbd579f47, 4MA1 · 1.9; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.9A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-718df0a4ade404",
+    "sourceReference": "Source archive materials/questions.json, 718df0a4ade404, 4MA1 · 1.9; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.9A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-30f1cf9785995f",
+    "sourceReference": "Source archive materials/questions.json, 30f1cf9785995f, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2a05702eddd367",
+    "sourceReference": "Source archive materials/questions.json, 2a05702eddd367, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6b9d4da101e42d",
+    "sourceReference": "Source archive materials/questions.json, 6b9d4da101e42d, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1ec440d9fde21c",
+    "sourceReference": "Source archive materials/questions.json, 1ec440d9fde21c, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cff754dc5d183f",
+    "sourceReference": "Source archive materials/questions.json, cff754dc5d183f, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cb4c19236294c6",
+    "sourceReference": "Source archive materials/questions.json, cb4c19236294c6, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-964afcc289014b",
+    "sourceReference": "Source archive materials/questions.json, 964afcc289014b, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d27c090a6223c3",
+    "sourceReference": "Source archive materials/questions.json, d27c090a6223c3, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8a4f40038e2f96",
+    "sourceReference": "Source archive materials/questions.json, 8a4f40038e2f96, 4MA1 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.1D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-03b0c964de5c89",
+    "sourceReference": "Source archive materials/questions.json, 03b0c964de5c89, 4MA1 · 2.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.6A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-860dd5281cc48c",
+    "sourceReference": "Source archive materials/questions.json, 860dd5281cc48c, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-24ba8f89d72092",
+    "sourceReference": "Source archive materials/questions.json, 24ba8f89d72092, 4MA1 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.1D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a9eadf63fbf324",
+    "sourceReference": "Source archive materials/questions.json, a9eadf63fbf324, 4MA1 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.1D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-404ff7cf2e8bf0",
+    "sourceReference": "Source archive materials/questions.json, 404ff7cf2e8bf0, 4MA1 · 2.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.8C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b543ddae5f83ec",
+    "sourceReference": "Source archive materials/questions.json, b543ddae5f83ec, 4MA1 · 1.10; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.10C",
+      "4MA1-F-1.10A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6f5b486efd4246",
+    "sourceReference": "Source archive materials/questions.json, 6f5b486efd4246, 4MA1 · 2.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.8C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8b06190b05d38a",
+    "sourceReference": "Source archive materials/questions.json, 8b06190b05d38a, 4MA1 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3634118a9114ca",
+    "sourceReference": "Source archive materials/questions.json, 3634118a9114ca, 4MA1 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-139e7a1862e7a9",
+    "sourceReference": "Source archive materials/questions.json, 139e7a1862e7a9, 4MA1 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5c11496084319f",
+    "sourceReference": "Source archive materials/questions.json, 5c11496084319f, 4MA1 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.2B",
+      "4MA1-H-3.2D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6eb87a6ffc5c04",
+    "sourceReference": "Source archive materials/questions.json, 6eb87a6ffc5c04, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4375991eae0062",
+    "sourceReference": "Source archive materials/questions.json, 4375991eae0062, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7816015109fd25",
+    "sourceReference": "Source archive materials/questions.json, 7816015109fd25, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-905e353bda3052",
+    "sourceReference": "Source archive materials/questions.json, 905e353bda3052, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a0deed77f603c7",
+    "sourceReference": "Source archive materials/questions.json, a0deed77f603c7, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f7126802db7c06",
+    "sourceReference": "Source archive materials/questions.json, f7126802db7c06, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8cdb5e85b64a62",
+    "sourceReference": "Source archive materials/questions.json, 8cdb5e85b64a62, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c3ebfa1b5c5ea2",
+    "sourceReference": "Source archive materials/questions.json, c3ebfa1b5c5ea2, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c7c27ca0e723cb",
+    "sourceReference": "Source archive materials/questions.json, c7c27ca0e723cb, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-23b7b5e1a8fdaa",
+    "sourceReference": "Source archive materials/questions.json, 23b7b5e1a8fdaa, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bd5bd45e7e79de",
+    "sourceReference": "Source archive materials/questions.json, bd5bd45e7e79de, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-447c59977b7c4b",
+    "sourceReference": "Source archive materials/questions.json, 447c59977b7c4b, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bf912e1969ed44",
+    "sourceReference": "Source archive materials/questions.json, bf912e1969ed44, 4MA1 · 4.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.6B",
+      "4MA1-H-4.6C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-81dde5c345eae3",
+    "sourceReference": "Source archive materials/questions.json, 81dde5c345eae3, 4MA1 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.1C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-317a80d4864d5c",
+    "sourceReference": "Source archive materials/questions.json, 317a80d4864d5c, 4MA1 · 4.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.6B",
+      "4MA1-H-4.6C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f8b8fe210dd0a7",
+    "sourceReference": "Source archive materials/questions.json, f8b8fe210dd0a7, 4MA1 · 4.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.6B",
+      "4MA1-H-4.6C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5ad3c3b9dc2c9b",
+    "sourceReference": "Source archive materials/questions.json, 5ad3c3b9dc2c9b, 4MA1 · 4.10; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.10E",
+      "4MA1-F-4.10F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6ebde73692c23d",
+    "sourceReference": "Source archive materials/questions.json, 6ebde73692c23d, 4MA1 · 4.10; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.10E",
+      "4MA1-F-4.10F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9acba53b77c794",
+    "sourceReference": "Source archive materials/questions.json, 9acba53b77c794, 4MA1 · 4.10; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.10E",
+      "4MA1-F-4.10F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-15ffb8455f2007",
+    "sourceReference": "Source archive materials/questions.json, 15ffb8455f2007, 4MA1 · 4.10; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.10E",
+      "4MA1-F-4.10F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d1bc12b315e045",
+    "sourceReference": "Source archive materials/questions.json, d1bc12b315e045, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-23b4e23a3093ba",
+    "sourceReference": "Source archive materials/questions.json, 23b4e23a3093ba, 4MA1 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.1C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3ad53435821fef",
+    "sourceReference": "Source archive materials/questions.json, 3ad53435821fef, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6008332f7e0730",
+    "sourceReference": "Source archive materials/questions.json, 6008332f7e0730, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dc8e15c18de77b",
+    "sourceReference": "Source archive materials/questions.json, dc8e15c18de77b, 4MA1 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-5.1D",
+      "4MA1-H-5.1E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1d1254e7e79b26",
+    "sourceReference": "Source archive materials/questions.json, 1d1254e7e79b26, 4MA1 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-5.1D",
+      "4MA1-H-5.1E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-15b75372020f60",
+    "sourceReference": "Source archive materials/questions.json, 15b75372020f60, 4MA1 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-5.1D",
+      "4MA1-H-5.1E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e93b0a0c07eab0",
+    "sourceReference": "Source archive materials/questions.json, e93b0a0c07eab0, 4MA1 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-5.1D",
+      "4MA1-H-5.1E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b7d15511cba388",
+    "sourceReference": "Source archive materials/questions.json, b7d15511cba388, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9927aa8b0ea20c",
+    "sourceReference": "Source archive materials/questions.json, 9927aa8b0ea20c, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-68ae96508e4341",
+    "sourceReference": "Source archive materials/questions.json, 68ae96508e4341, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Do not retain the negative enlargement item: this specification limits enlargement factors to positive values. Replace it with eligible positive-factor practice.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bf84064d6af8fb",
+    "sourceReference": "Source archive materials/questions.json, bf84064d6af8fb, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5f0427f0a6ae6b",
+    "sourceReference": "Source archive materials/questions.json, 5f0427f0a6ae6b, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-086a51219abfc0",
+    "sourceReference": "Source archive materials/questions.json, 086a51219abfc0, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1d53eb127c10f7",
+    "sourceReference": "Source archive materials/questions.json, 1d53eb127c10f7, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-76da6508b4e9b5",
+    "sourceReference": "Source archive materials/questions.json, 76da6508b4e9b5, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-60d2ec4717a8ff",
+    "sourceReference": "Source archive materials/questions.json, 60d2ec4717a8ff, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bfd0f123dd7b8d",
+    "sourceReference": "Source archive materials/questions.json, bfd0f123dd7b8d, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-fbf6c28911f92b",
+    "sourceReference": "Source archive materials/questions.json, fbf6c28911f92b, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7ffd6301afbd5f",
+    "sourceReference": "Source archive materials/questions.json, 7ffd6301afbd5f, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-aba1a686f81598",
+    "sourceReference": "Source archive materials/questions.json, aba1a686f81598, 4MA1 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-6.1A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-729b7353a9b66e",
+    "sourceReference": "Source archive materials/questions.json, 729b7353a9b66e, 4MA1 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-6.1A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e2ce46c6485383",
+    "sourceReference": "Source archive materials/questions.json, e2ce46c6485383, 4MA1 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-6.1A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4c7542435faf36",
+    "sourceReference": "Source archive materials/questions.json, 4c7542435faf36, 4MA1 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-6.1A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-43f0f770113f66",
+    "sourceReference": "Source archive materials/questions.json, 43f0f770113f66, 4MA1 · 2.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-2.5A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ddaa2c22f87033",
+    "sourceReference": "Source archive materials/questions.json, ddaa2c22f87033, 4MA1 · 2.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-2.5A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-fb824f011e8af8",
+    "sourceReference": "Source archive materials/questions.json, fb824f011e8af8, 4MA1 · 2.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-2.5A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5656a76c3f6330",
+    "sourceReference": "Source archive materials/questions.json, 5656a76c3f6330, 4MA1 · 2.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-2.5A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c7ccb1b416f3fa",
+    "sourceReference": "Source archive materials/questions.json, c7ccb1b416f3fa, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-87111f939d42ee",
+    "sourceReference": "Source archive materials/questions.json, 87111f939d42ee, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d5e1775ade0d79",
+    "sourceReference": "Source archive materials/questions.json, d5e1775ade0d79, 4MA1 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.1C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dbb5c2eb057d71",
+    "sourceReference": "Source archive materials/questions.json, dbb5c2eb057d71, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2093c058d3584f",
+    "sourceReference": "Source archive materials/questions.json, 2093c058d3584f, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c4f4ef74135030",
+    "sourceReference": "Source archive materials/questions.json, c4f4ef74135030, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-44c5011e35c064",
+    "sourceReference": "Source archive materials/questions.json, 44c5011e35c064, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b6179f10ce248b",
+    "sourceReference": "Source archive materials/questions.json, b6179f10ce248b, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3f1aa2acc13383",
+    "sourceReference": "Source archive materials/questions.json, 3f1aa2acc13383, 4MA1 · 3.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.4B",
+      "4MA1-H-3.4C",
+      "4MA1-H-3.4E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-71a98ce2da73e2",
+    "sourceReference": "Source archive materials/questions.json, 71a98ce2da73e2, 4MA1 · 3.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.4B",
+      "4MA1-H-3.4C",
+      "4MA1-H-3.4E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-604fa11765b04c",
+    "sourceReference": "Source archive materials/questions.json, 604fa11765b04c, 4MA1 · 3.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.4B",
+      "4MA1-H-3.4C",
+      "4MA1-H-3.4E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-11f7bf1f2bec3b",
+    "sourceReference": "Source archive materials/questions.json, 11f7bf1f2bec3b, 4MA1 · 3.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-3.4B",
+      "4MA1-H-3.4C",
+      "4MA1-H-3.4E"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-db10a649f5bb29",
+    "sourceReference": "Source archive materials/questions.json, db10a649f5bb29, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-765859972b84a4",
+    "sourceReference": "Source archive materials/questions.json, 765859972b84a4, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-29ad2293ad7b6b",
+    "sourceReference": "Source archive materials/questions.json, 29ad2293ad7b6b, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d75dc46f6dac92",
+    "sourceReference": "Source archive materials/questions.json, d75dc46f6dac92, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-896a197a8011ca",
+    "sourceReference": "Source archive materials/questions.json, 896a197a8011ca, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2ae6b46baf7b5a",
+    "sourceReference": "Source archive materials/questions.json, 2ae6b46baf7b5a, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b70b6a77c65154",
+    "sourceReference": "Source archive materials/questions.json, b70b6a77c65154, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9d7b70c7b7328d",
+    "sourceReference": "Source archive materials/questions.json, 9d7b70c7b7328d, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d8021258d12718",
+    "sourceReference": "Source archive materials/questions.json, d8021258d12718, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-087a659a277235",
+    "sourceReference": "Source archive materials/questions.json, 087a659a277235, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3ed86841e9aab5",
+    "sourceReference": "Source archive materials/questions.json, 3ed86841e9aab5, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-22104dfde0193e",
+    "sourceReference": "Source archive materials/questions.json, 22104dfde0193e, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-eff7683fd4a7a4",
+    "sourceReference": "Source archive materials/questions.json, eff7683fd4a7a4, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-13e035eb8909d2",
+    "sourceReference": "Source archive materials/questions.json, 13e035eb8909d2, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0de8b9174177ae",
+    "sourceReference": "Source archive materials/questions.json, 0de8b9174177ae, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-387147e0ea684b",
+    "sourceReference": "Source archive materials/questions.json, 387147e0ea684b, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ac622137a98baf",
+    "sourceReference": "Source archive materials/questions.json, ac622137a98baf, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f5c3f9df194912",
+    "sourceReference": "Source archive materials/questions.json, f5c3f9df194912, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ccfcd076a0c776",
+    "sourceReference": "Source archive materials/questions.json, ccfcd076a0c776, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f04546fea2f073",
+    "sourceReference": "Source archive materials/questions.json, f04546fea2f073, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6a4b095ab520be",
+    "sourceReference": "Source archive materials/questions.json, 6a4b095ab520be, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-83ca010d9df7cf",
+    "sourceReference": "Source archive materials/questions.json, 83ca010d9df7cf, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-db5efca8fdaabb",
+    "sourceReference": "Source archive materials/questions.json, db5efca8fdaabb, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c3ec13e00d0c8e",
+    "sourceReference": "Source archive materials/questions.json, c3ec13e00d0c8e, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ecc179b2a7022f",
+    "sourceReference": "Source archive materials/questions.json, ecc179b2a7022f, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-87f991085cf008",
+    "sourceReference": "Source archive materials/questions.json, 87f991085cf008, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-48fa957fe477f3",
+    "sourceReference": "Source archive materials/questions.json, 48fa957fe477f3, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a944050a940884",
+    "sourceReference": "Source archive materials/questions.json, a944050a940884, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e8089444398fa8",
+    "sourceReference": "Source archive materials/questions.json, e8089444398fa8, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-046b5dd550cb6e",
+    "sourceReference": "Source archive materials/questions.json, 046b5dd550cb6e, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2382494e284a88",
+    "sourceReference": "Source archive materials/questions.json, 2382494e284a88, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-486b405228de06",
+    "sourceReference": "Source archive materials/questions.json, 486b405228de06, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8f261b303dd8c9",
+    "sourceReference": "Source archive materials/questions.json, 8f261b303dd8c9, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a7b81841e9507c",
+    "sourceReference": "Source archive materials/questions.json, a7b81841e9507c, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1581424a2d6f10",
+    "sourceReference": "Source archive materials/questions.json, 1581424a2d6f10, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-eb89be3a297c95",
+    "sourceReference": "Source archive materials/questions.json, eb89be3a297c95, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e70d48cf6369d9",
+    "sourceReference": "Source archive materials/questions.json, e70d48cf6369d9, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-55c3e796d51901",
+    "sourceReference": "Source archive materials/questions.json, 55c3e796d51901, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-25adec1e02c385",
+    "sourceReference": "Source archive materials/questions.json, 25adec1e02c385, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-77e73a46809ce7",
+    "sourceReference": "Source archive materials/questions.json, 77e73a46809ce7, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-36877224bc26ac",
+    "sourceReference": "Source archive materials/questions.json, 36877224bc26ac, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-22a715535f831a",
+    "sourceReference": "Source archive materials/questions.json, 22a715535f831a, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4133ac2000b5cd",
+    "sourceReference": "Source archive materials/questions.json, 4133ac2000b5cd, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c4119d1e6cd128",
+    "sourceReference": "Source archive materials/questions.json, c4119d1e6cd128, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cb2ea52ca7d716",
+    "sourceReference": "Source archive materials/questions.json, cb2ea52ca7d716, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a39c78082dc3f4",
+    "sourceReference": "Source archive materials/questions.json, a39c78082dc3f4, 4MA1 · 4.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.8A",
+      "4MA1-F-4.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-920737bf95f1c6",
+    "sourceReference": "Source archive materials/questions.json, 920737bf95f1c6, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d38736233f195b",
+    "sourceReference": "Source archive materials/questions.json, d38736233f195b, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-a1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-a1, 4MA1 · 1.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-a2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-a2, 4MA1 · 1.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-a3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-a3, 4MA1 · 1.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-a4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-a4, 4MA1 · 1.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-a5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-a5, 4MA1 · 1.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-a6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-a6, 4MA1 · 1.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-b1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-b1, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-b2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-b2, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-b3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-b3, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-b4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-b4, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-b5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-b5, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-b6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-b6, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-c1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-c1, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-c2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-c2, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-c3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-c3, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-c4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-c4, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-c5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-c5, 4MA1 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.1D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-c6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-c6, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-d1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-d1, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-d2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-d2, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-d3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-d3, 4MA1 · 1.9; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.9A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-d4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-d4, 4MA1 · 1.9; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.9A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-d5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-d5, 4MA1 · 4.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-4.4F",
+      "4MA1-F-4.4D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-d6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-d6, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-e1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-e1, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-e2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-e2, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-e3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-e3, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-e4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-e4, 4MA1 · 2.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-H-2.5A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-e5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-e5, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-f1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-f1, 4MA1 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.2A",
+      "4MA1-F-2.2E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-f2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-f2, 4MA1 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.2A",
+      "4MA1-F-2.2E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-f3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-f3, 4MA1 · 2.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-f4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-f4, 4MA1 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.2A",
+      "4MA1-F-2.2E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-f5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-f5, 4MA1 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.2A",
+      "4MA1-F-2.2E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-f6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-f6, 4MA1 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.2A",
+      "4MA1-F-2.2E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-g1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-g1, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-g2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-g2, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-g3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-g3, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-g4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-g4, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-g5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-g5, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-h1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-h1, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-h2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-h2, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-h3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-h3, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-h4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-h4, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-h5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-h5, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-i1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-i1, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-i2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-i2, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-i3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-i3, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-j1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-j1, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-j2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-j2, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-j3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-j3, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-k1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-k1, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-k2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-k2, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-k3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-k3, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-k4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-k4, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-k5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-k5, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-l1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-l1, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-l2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-l2, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-l3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-l3, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-l4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-l4, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-l5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-l5, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-m1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-m1, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-m2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-m2, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-m3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-m3, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-m4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-m4, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n1, 4MA1 · 1.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.1H"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n2, 4MA1 · 1.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.1H"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n3, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n4, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n5, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n6, 4MA1 · 1.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.1H"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-n7",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-n7, 4MA1 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.1C",
+      "4MA1-F-3.1B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-o1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-o1, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-o2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-o2, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-o3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-o3, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-o4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-o4, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-o5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-o5, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-o6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-o6, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-p1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-p1, 4MA1 · 1.11; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.11A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-p2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-p2, 4MA1 · 1.11; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.11A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-q1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-q1, 4MA1 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.1D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-r1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-r1, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-s1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-s1, 4MA1 · 2.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.6A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-s2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-s2, 4MA1 · 2.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.6A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep1",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep1, 4MA1 · 1.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.2F",
+      "4MA1-F-1.2I"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep2",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep2, 4MA1 · 1.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.4E",
+      "4MA1-F-1.4B",
+      "4MA1-F-1.4C",
+      "4MA1-H-1.4B",
+      "4MA1-F-1.4D",
+      "4MA1-H-1.4C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep3",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep3, 4MA1 · 1.8; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.8C",
+      "4MA1-H-1.8A",
+      "4MA1-F-1.8B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep4",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep4, 4MA1 · 2.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.4A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep5",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep5, 4MA1 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.2A",
+      "4MA1-F-2.2E",
+      "4MA1-F-2.2B",
+      "4MA1-F-2.2D",
+      "4MA1-F-2.2F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep6",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep6, 4MA1 · 2.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.7A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep7",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep7, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep8",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep8, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep9",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep9, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep10",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep10, 4MA1 · 6.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.3C",
+      "4MA1-F-6.3J",
+      "4MA1-H-6.3C",
+      "4MA1-F-6.3D"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep11",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep11, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep12",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep12, 4MA1 · 1.7; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.7B",
+      "4MA1-F-1.7E",
+      "4MA1-F-1.7D",
+      "4MA1-F-1.7C"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep13",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep13, 4MA1 · 1.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-1.6F",
+      "4MA1-F-1.6B",
+      "4MA1-F-1.6D",
+      "4MA1-F-1.6E",
+      "4MA1-F-1.6G"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep14",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep14, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep15",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep15, 4MA1 · 2.6; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-2.6A"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep16",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep16, 4MA1 · 6.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-6.2B"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep17",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep17, 4MA1 · 5.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-5.2E",
+      "4MA1-F-5.2H",
+      "4MA1-F-5.2B",
+      "4MA1-F-5.2L"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-sta-maths-mep18",
+    "sourceReference": "Source archive materials/questions.json, sta-maths-mep18, 4MA1 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Keep the source subsection as a coverage reference, not as an official or validated answer key. New questions use independent wording and values. Do not ship school scans or unverified paper extracts.",
+    "objectiveIds": [
+      "4MA1-F-3.3H",
+      "4MA1-F-3.3E",
+      "4MA1-F-3.3A",
+      "4MA1-F-3.3I",
+      "4MA1-H-3.3G",
+      "4MA1-F-3.3F"
+    ],
+    "rights": "link-only"
+  }
+]

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Food web in a meadow</title>
+  <desc id="desc">Arrows from grass to rabbit and grasshopper; grasshopper to frog; frog and rabbit to hawk.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M150 175 L92 127 l1 8 M92 127 l9 1 M170 175 L226 127 l-9 1 M226 127 l-1 8 M226 107 V75 l-5 7 M226 75 l5 7 M205 59 L176 37 l1 8 M176 37 l9 1 M92 107 L145 37 l-8 3 M145 37 l-2 9"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="160" y="28">Hawk</text><text x="226" y="68">Frog</text><text x="85" y="122">Rabbit</text><text x="230" y="122">Grasshopper</text><text x="160" y="196">Grass</text>
+  </g>
+</svg>

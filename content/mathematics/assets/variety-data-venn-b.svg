@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" role="img" aria-labelledby="title desc">
+<title id="title">Group membership in sets A and B</title><desc id="desc">A only has 6 people, both A and B have 3, B only has 9, and neither has 6.</desc>
+<g fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="10" width="340" height="210"/><circle cx="145" cy="112" r="70"/><circle cx="215" cy="112" r="70"/></g>
+<g fill="currentColor" font-family="sans-serif" font-size="24" text-anchor="middle"><text x="110" y="40">A</text><text x="250" y="40">B</text><text x="122" y="120">6</text><text x="180" y="120">3</text><text x="238" y="120">9</text><text x="315" y="193">6</text></g>
+</svg>

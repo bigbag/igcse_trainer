@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 663 284" role="img" aria-labelledby="title">
+<title id="title">Section through skin with hair, erector muscle, glands, receptors, nerves, vessels and fatty layer</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="49" y="55" width="414" height="24" rx="4" fill="#e2a09e" stroke="#17283b"/>
+<rect x="49" y="79" width="414" height="134" rx="4" fill="#f2c7b3" stroke="#17283b"/>
+<rect x="49" y="213" width="414" height="47" rx="4" fill="#eddd9a" stroke="#17283b"/>
+<ellipse cx="69" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="106" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="143" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="180" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="217" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="254" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="291" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="328" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="365" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="402" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<ellipse cx="439" cy="236" rx="14" ry="12" fill="#f6e7a6" stroke="#17283b"/>
+<path d="M167 39q-31 47-24 87q8 40 22 47q15-3 10-23q-13-45 7-103" fill="none" stroke="#624c43" stroke-width="5"/>
+<path d="M167 150L230 98l9 10-60 61Z" fill="#ad6377" stroke="#17283b" stroke-width="1.5"/>
+<path d="M296 58q8 30-3 69q-8 21 10 37q15 15 20-6q1-17-16-14q-25 3-13 30q10 20 24 4q12-21-7-29" fill="none" stroke="#7b5886" stroke-width="4"/>
+<path d="M274 204q0-54-55-28q-42 21-85 8m265 20q-5-55-54-28" fill="none" stroke="#a74c64" stroke-width="5"/>
+<path d="M361 211l6-37q9-25-4-48" fill="none" stroke="#936d3c" stroke-width="3"/>
+<ellipse cx="362" cy="123" rx="12" ry="9" fill="#d5b675" stroke="#17283b"/>
+<text x="159" y="26" >Hair</text>
+<path d="M173 31L169 47" stroke="#17283b" fill="none"/>
+<path d="M497 86L219 108" stroke="#17283b" fill="none"/><text x="502" y="91" >Hair erector muscle</text>
+<path d="M497 118L370 121" stroke="#17283b" fill="none"/><text x="502" y="123" >Receptor</text>
+<path d="M497 149L367 162" stroke="#17283b" fill="none"/><text x="502" y="154" >Sensory neurone</text>
+<path d="M497 178L314 168" stroke="#17283b" fill="none"/><text x="502" y="183" >Sweat gland</text>
+<path d="M497 205L348 178" stroke="#17283b" fill="none"/><text x="502" y="210" >Blood vessel</text>
+<path d="M497 239L415 237" stroke="#17283b" fill="none"/><text x="502" y="244" >Fatty tissue</text>
+</g>
+</svg>

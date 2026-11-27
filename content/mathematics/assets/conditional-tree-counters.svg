@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551 292" role="img" aria-labelledby="title desc">
+  <title id="title">Tree for two draws without replacement</title>
+  <desc id="desc">From three red and two blue counters, the first branches are R 3/5 and B 2/5. From R the branches are R 2/4 and B 2/4. From B the branches are R 3/4 and B 1/4.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.25"><path d="M68 145L214 83L385 44 M214 83L385 114 M68 145L214 215L385 179 M214 215L385 255"/></g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="39.00" y="148.00">Start</text><text x="199.00" y="20.00">First draw</text><text x="369.00" y="20.00">Second draw</text><text x="475.00" y="20.00">Outcome</text><text x="128.00" y="106.00">3/5</text><text x="127.00" y="195.00">2/5</text><text x="215.00" y="68.00">R</text><text x="214.00" y="236.00">B</text><text x="303.00" y="49.00">2/4</text><text x="295.00" y="120.00">2/4</text><text x="305.00" y="188.00">3/4</text><text x="294.00" y="262.00">1/4</text><text x="402.00" y="49.00">R</text><text x="402.00" y="119.00">B</text><text x="402.00" y="184.00">R</text><text x="402.00" y="260.00">B</text><text x="475.00" y="49.00">RR</text><text x="475.00" y="119.00">RB</text><text x="475.00" y="184.00">BR</text><text x="475.00" y="260.00">BB</text></g>
+</svg>

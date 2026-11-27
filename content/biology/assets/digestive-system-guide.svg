@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="img" aria-labelledby="title">
+<title id="title">Positions and connections of the major human digestive organs</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M227 50v101" stroke="#17283b" stroke-width="14"/><path d="M227 50v101" stroke="#dc9fa3" stroke-width="11"/>
+<ellipse cx="227" cy="33" rx="25" ry="12" fill="#d78a8c" stroke="#17283b"/>
+<ellipse cx="188" cy="46" rx="13" ry="9" fill="#dca872" stroke="#17283b"/>
+<path d="M200 45L207 38" stroke="#17283b" fill="none"/>
+<path d="M227 115q-16 35-3 60q26 33 65 1q37-29 23-62q-13-26-36-15q-16 6-10 23q-25-3-39-7z" fill="#eab8b5" stroke="#17283b" stroke-width="2"/>
+<path d="M126 79q63-35 116 0q-10 23-30 33q-35 13-86 8z" fill="#aa715c" stroke="#17283b" stroke-width="2"/>
+<ellipse cx="176" cy="120" rx="10" ry="16" fill="#8eaa69" stroke="#17283b"/>
+<path d="M291 190q-29 18-94-10q-12-6 13-13q41 1 75 5z" fill="#e3b687" stroke="#17283b" stroke-width="2"/><path d="M253 185q-28 7-42 19q-12 10 6 26q18 11 63 5" fill="none" stroke="#bf8181" stroke-width="12"/>
+<path d="M280 235 C321 232 346 250 314 255 C278 262 221 242 215 263 C209 284 297 258 315 276 C330 299 275 303 245 292 C214 280 199 282 176 282" fill="none" stroke="#b67d7e" stroke-width="11"/><path d="M176 296v-72q0-8 10-10h162q12 0 12 14v68q0 24-23 25h-53q-13 0-13 15v14" fill="none" stroke="#17283b" stroke-width="23"/><path d="M176 296v-72q0-8 10-10h162q12 0 12 14v68q0 24-23 25h-53q-13 0-13 15v14" fill="none" stroke="#cc9da1" stroke-width="20"/>
+<path d="M406 32L247 33" stroke="#17283b" fill="none"/><text x="411" y="37" >Mouth</text>
+<path d="M406 66L232 64" stroke="#17283b" fill="none"/><text x="411" y="71" >Oesophagus</text>
+<path d="M406 121L303 129" stroke="#17283b" fill="none"/><text x="411" y="126" >U</text>
+<path d="M406 179L278 180" stroke="#17283b" fill="none"/><text x="411" y="184" >Pancreas</text>
+<path d="M406 209L226 191" stroke="#17283b" fill="none"/><text x="411" y="214" >Duodenum</text>
+<path d="M406 259L306 261" stroke="#17283b" fill="none"/><text x="411" y="264" >Ileum</text>
+<path d="M406 286L361 283" stroke="#17283b" fill="none"/><text x="411" y="291" >Colon</text>
+<path d="M406 324L275 332" stroke="#17283b" fill="none"/><text x="411" y="329" >Rectum</text>
+<path d="M406 350L273 351" stroke="#17283b" fill="none"/><text x="411" y="355" >Anus</text>
+<text x="25" y="49" >Salivary gland</text>
+<path d="M136 44L177 45" stroke="#17283b" fill="none"/>
+<text x="31" y="103" >Liver</text>
+<path d="M73 100L127 98" stroke="#17283b" fill="none"/>
+<text x="61" y="143" >V</text>
+<path d="M84 137L168 123" stroke="#17283b" fill="none"/>
+</g>
+</svg>

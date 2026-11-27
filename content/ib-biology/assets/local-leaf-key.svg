@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 225" role="img" aria-labelledby="title">
+<title id="title">Three stylised plant specimens with different blade and vein shapes</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M91 160Q66 92 119 37Q103 99 98 160Z" fill="#e0eedb" stroke="#59705e" stroke-width="2"/>
+<path d="M89 152q-8-70 28-111M96 157q-2-75 17-109" fill="none" stroke="#6a8063" stroke-width="1"/>
+<path d="M280 162Q222 141 236 98Q248 60 285 33Q334 58 334 102Q331 134 280 162Z" fill="#e0eedb" stroke="#59705e" stroke-width="2"/>
+<path d="M280 158L285 44m-3 92 30-39m-30 17-24-34m2 34 17 3m14-41 15-11m-20 32 33-15" fill="none" stroke="#6a8063" stroke-width="1.4"/>
+<path d="M448 162q-13-15 9-49q-31 7-55-15q32-9 51 3q-11-26 3-56q29 22 14 54q25-22 54-10q-11 24-55 25q13 30-21 48z" fill="#e0eedb" stroke="#59705e" stroke-width="2"/>
+<path d="M449 156l16-47-11-51m11 52 43-18m-47 16-46-8" fill="none" stroke="#6a8063" stroke-width="1.4"/>
+<text x="95" y="194" text-anchor="middle">P</text>
+<text x="284" y="194" text-anchor="middle">Q</text>
+<text x="462" y="194" text-anchor="middle">R</text>
+</g>
+</svg>

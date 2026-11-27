@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 682 306" role="img" aria-labelledby="title">
+<title id="title">The heart, lungs, kidneys, gut and liver with named reference nodes and arrow directions</title>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17283b" stroke-linecap="round" stroke-linejoin="round">
+<rect x="276" y="26" width="102" height="40" rx="10" fill="#e3a9aa" stroke="#17283b"/>
+<text x="327" y="52" text-anchor="middle">Heart</text>
+<rect x="86" y="28" width="91" height="37" rx="10" fill="#dcecf0" stroke="#17283b"/>
+<text x="131" y="54" text-anchor="middle">Lungs</text>
+<path d="M276 36L177 36" stroke="#17283b" fill="none"/><path d="M185.1040239211741 32.085310192998925L177 36L185.1040239211741 39.914689807001075" stroke="#17283b" fill="none"/>
+<path d="M177 59L276 59" stroke="#17283b" fill="none"/><path d="M267.8959760788259 62.914689807001075L276 59L267.8959760788259 55.085310192998925" stroke="#17283b" fill="none"/>
+<text x="180" y="25" font-size="12">pulmonary artery</text>
+<text x="180" y="78" font-size="12">pulmonary vein</text>
+<rect x="46" y="110" width="135" height="33" rx="10" fill="#e3cdd1" stroke="#17283b"/>
+<text x="113" y="131" text-anchor="middle">Vena cava</text>
+<rect x="514" y="110" width="102" height="33" rx="10" fill="#f0c6c8" stroke="#17283b"/>
+<text x="565" y="131" text-anchor="middle">Aorta</text>
+<path d="M153 110L283 63" stroke="#17283b" fill="none"/><path d="M276.709764097169 69.43684179444669L283 63L274.04777526942127 62.07389397301683" stroke="#17283b" fill="none"/>
+<path d="M371 62L530 110" stroke="#17283b" fill="none"/><path d="M521.1104300011548 111.40554090500106L530 110L523.3731566616085 103.91025884224823" stroke="#17283b" fill="none"/>
+<rect x="292" y="145" width="109" height="37" rx="10" fill="#d9d69f" stroke="#17283b"/>
+<text x="346" y="170" text-anchor="middle">Liver</text>
+<rect x="348" y="248" width="94" height="36" rx="10" fill="#edd3ab" stroke="#17283b"/>
+<text x="395" y="271" text-anchor="middle">Gut</text>
+<rect x="71" y="247" width="125" height="36" rx="10" fill="#e3b6af" stroke="#17283b"/>
+<text x="134" y="271" text-anchor="middle">Kidneys</text>
+<path d="M518 139L401 155" stroke="#17283b" fill="none"/><path d="M408.49888762178614 150.02338624807763L401 155L409.55969876734673 157.78056774998967" stroke="#17283b" fill="none"/>
+<path d="M371 248L355 182" stroke="#17283b" fill="none"/><path d="M360.7137999461384 188.95359548546713L355 182L353.1048165407934 190.79819752312653" stroke="#17283b" fill="none"/>
+<path d="M292 163L181 132" stroke="#17283b" fill="none"/><path d="M189.85833975635327 130.4094602296669L181 132L187.75234489781212 137.9502805296045" stroke="#17283b" fill="none"/>
+<path d="M567 143L425 248" stroke="#17283b" fill="none"/><path d="M429.1886290497474 240.03411105502894L425 248L433.843588740411 246.3293898747835" stroke="#17283b" fill="none"/>
+<path d="M111 248L111 143" stroke="#17283b" fill="none"/><path d="M114.91468980700107 151.1040239211741L111 143L107.08531019299893 151.1040239211741" stroke="#17283b" fill="none"/>
+<path d="M514 129L187 247" stroke="#17283b" fill="none"/><path d="M193.29411915023388 240.56695529918693L187 247L195.95166423025202 247.93150819042367" stroke="#17283b" fill="none"/>
+<text x="454" y="137" >A</text>
+<text x="361" y="224" >B</text>
+<text x="231" y="150" >C</text>
+<text x="125" y="212" font-size="12">Renal vein</text>
+<text x="251" y="226" font-size="12">Renal artery</text>
+</g>
+</svg>

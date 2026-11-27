@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" role="img" aria-labelledby="title desc">
+  <title id="title">Circle and minor sector</title>
+  <desc id="desc">Circle centre O. Radii OA and OB bound the shaded minor sector.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="155" cy="114" r="85"/>
+    <path d="M155 114 V29 A85 85 0 0 1 240 114 Z" fill="currentColor" fill-opacity=".13"/>
+    <path d="M155 90 A24 24 0 0 1 179 114"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="155" y="22">A</text><text x="253" y="119">B</text><text x="145" y="132">O</text>
+  </g>
+</svg>

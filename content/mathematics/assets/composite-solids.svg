@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 205" role="img" aria-labelledby="title desc">
+  <title id="title">Cross-sections of two composite solids</title>
+  <desc id="desc">Left: the region between concentric semicircles below their common diameter. Right: a truncated cone with its removed tip shown as a dashed triangle.</desc>
+  <g stroke="#20332e" stroke-width="2" stroke-linejoin="round">
+    <path d="M38 66 A78 78 0 0 0 194 66 H159 A43 43 0 0 1 73 66 Z" fill="#d9e8df"/>
+    <path d="M38 66 H194" fill="none" stroke-dasharray="5 4"/>
+    <path d="M330 60 H366 L422 148 H274 Z" fill="#d9e8df"/>
+    <path d="M330 60 L348 32 L366 60 M348 32 V148" fill="none" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#20332e" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
+    <text x="116" y="180">Hemispherical shell</text><text x="348" y="180">Truncated cone</text>
+  </g>
+</svg>

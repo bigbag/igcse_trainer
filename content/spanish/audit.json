@@ -1,0 +1,1082 @@
+[
+  {
+    "sourceId": "es-original",
+    "sourceReference": "Original study material and questions for Cambridge 0530 topic areas A–E, grammar, skills and paper formats.",
+    "decision": "rewritten",
+    "reason": "Use independently authored classroom work. Spoken and extended tasks use partner or written feedback; authentic historical prose has separate provenance.",
+    "objectiveIds": [
+      "0530-R1",
+      "0530-R2",
+      "0530-R3",
+      "0530-R4",
+      "0530-W1",
+      "0530-W2",
+      "0530-W3",
+      "0530-W4",
+      "0530-S1",
+      "0530-S2",
+      "0530-S3",
+      "0530-S4",
+      "0530-S5",
+      "0530-L1",
+      "0530-L2",
+      "0530-L3",
+      "0530-L4",
+      "0530-topic-a",
+      "0530-topic-b",
+      "0530-topic-c",
+      "0530-topic-d",
+      "0530-topic-e",
+      "0530-g-nouns",
+      "0530-g-articles",
+      "0530-g-adjectives",
+      "0530-g-adverbs",
+      "0530-g-comparison",
+      "0530-g-pronouns",
+      "0530-g-indefinites",
+      "0530-g-interrogatives",
+      "0530-g-verb-forms",
+      "0530-g-negatives",
+      "0530-g-verb-patterns",
+      "0530-g-nonpast",
+      "0530-g-past",
+      "0530-g-passive",
+      "0530-g-commands",
+      "0530-g-subjunctive",
+      "0530-g-prepositions",
+      "0530-g-conjunctions",
+      "0530-g-quantities",
+      "0530-vocabulary-inference",
+      "0530-p1-short",
+      "0530-p1-factual",
+      "0530-p1-match",
+      "0530-p1-dialogue",
+      "0530-p1-long",
+      "0530-p1-multi",
+      "0530-p2-pictures",
+      "0530-p2-signs",
+      "0530-p2-facts",
+      "0530-p2-messages",
+      "0530-p2-match",
+      "0530-p2-article",
+      "0530-p3-role-play",
+      "0530-p3-conversation",
+      "0530-p4-form",
+      "0530-p4-directed",
+      "0530-p4-extended"
+    ],
+    "rights": "original"
+  },
+  {"sourceId":"es-marti-1889","sourceReference":"José Martí, “A los niños que lean «La Edad de Oro»”, first issue, July 1889. Martí died in 1895; the quoted original Spanish text is public domain. Transcription checked against Spanish Wikisource. https://es.wikisource.org/wiki/La_Edad_de_Oro/Pr%C3%B3logo","decision":"adapted","reason":"Use the public-domain Spanish wording verbatim and add original questions and annotations.","objectiveIds":["0530-R2","0530-R4"],"rights":"permitted"},
+  {
+    "sourceId": "legacy-effdedb23380fe",
+    "sourceReference": "Source archive materials/questions.json, effdedb23380fe, 0530 · C·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-df8b211d240295",
+    "sourceReference": "Source archive materials/questions.json, df8b211d240295, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-74cfadeba3867f",
+    "sourceReference": "Source archive materials/questions.json, 74cfadeba3867f, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-da684b8940b54e",
+    "sourceReference": "Source archive materials/questions.json, da684b8940b54e, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e7073f7d3a80fa",
+    "sourceReference": "Source archive materials/questions.json, e7073f7d3a80fa, 0530 · C·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ff094601d4141a",
+    "sourceReference": "Source archive materials/questions.json, ff094601d4141a, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-431158094724db",
+    "sourceReference": "Source archive materials/questions.json, 431158094724db, 0530 · D·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6b622cdc9e9f53",
+    "sourceReference": "Source archive materials/questions.json, 6b622cdc9e9f53, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-39171eb378da47",
+    "sourceReference": "Source archive materials/questions.json, 39171eb378da47, 0530 · A·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c52fda43f9aa14",
+    "sourceReference": "Source archive materials/questions.json, c52fda43f9aa14, 0530 · A·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c1ee7b2f961526",
+    "sourceReference": "Source archive materials/questions.json, c1ee7b2f961526, 0530 · B·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-277c29ab756073",
+    "sourceReference": "Source archive materials/questions.json, 277c29ab756073, 0530 · C·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8a723e080431c4",
+    "sourceReference": "Source archive materials/questions.json, 8a723e080431c4, 0530 · C·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3cecbe4853e5e9",
+    "sourceReference": "Source archive materials/questions.json, 3cecbe4853e5e9, 0530 · B·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c92e375d25bfd0",
+    "sourceReference": "Source archive materials/questions.json, c92e375d25bfd0, 0530 · D·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8e7b5c7108544c",
+    "sourceReference": "Source archive materials/questions.json, 8e7b5c7108544c, 0530 · D·W3.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4152f8d2d579fc",
+    "sourceReference": "Source archive materials/questions.json, 4152f8d2d579fc, 0530 · B·S2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c0b4244cceae6c",
+    "sourceReference": "Source archive materials/questions.json, c0b4244cceae6c, 0530 · A·S1.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-458c8dbf96008d",
+    "sourceReference": "Source archive materials/questions.json, 458c8dbf96008d, 0530 · D·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dc93770600beb3",
+    "sourceReference": "Source archive materials/questions.json, dc93770600beb3, 0530 · C·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a167e759a25aec",
+    "sourceReference": "Source archive materials/questions.json, a167e759a25aec, 0530 · A·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-128275cccf61e0",
+    "sourceReference": "Source archive materials/questions.json, 128275cccf61e0, 0530 · A·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-561f8559f1ce03",
+    "sourceReference": "Source archive materials/questions.json, 561f8559f1ce03, 0530 · A·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9657a0a9866e81",
+    "sourceReference": "Source archive materials/questions.json, 9657a0a9866e81, 0530 · A·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7503dff830070b",
+    "sourceReference": "Source archive materials/questions.json, 7503dff830070b, 0530 · A·S1.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-82e78882b2e903",
+    "sourceReference": "Source archive materials/questions.json, 82e78882b2e903, 0530 · A·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-04b01567298cf6",
+    "sourceReference": "Source archive materials/questions.json, 04b01567298cf6, 0530 · A·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e3fd3c4ccb863a",
+    "sourceReference": "Source archive materials/questions.json, e3fd3c4ccb863a, 0530 · A·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9e84b37cd1cf7b",
+    "sourceReference": "Source archive materials/questions.json, 9e84b37cd1cf7b, 0530 · A·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3f33663f14db3d",
+    "sourceReference": "Source archive materials/questions.json, 3f33663f14db3d, 0530 · A·W3.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f97e28689978f3",
+    "sourceReference": "Source archive materials/questions.json, f97e28689978f3, 0530 · A·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2899dba9aa9556",
+    "sourceReference": "Source archive materials/questions.json, 2899dba9aa9556, 0530 · A·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b9f3f2c16821f7",
+    "sourceReference": "Source archive materials/questions.json, b9f3f2c16821f7, 0530 · A·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4033f4fb05873e",
+    "sourceReference": "Source archive materials/questions.json, 4033f4fb05873e, 0530 · A·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ee549d31c77977",
+    "sourceReference": "Source archive materials/questions.json, ee549d31c77977, 0530 · A·S1.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3e9cc3bcc3a530",
+    "sourceReference": "Source archive materials/questions.json, 3e9cc3bcc3a530, 0530 · B·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-74c52bdda4ae68",
+    "sourceReference": "Source archive materials/questions.json, 74c52bdda4ae68, 0530 · B·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3daaccc80a5aec",
+    "sourceReference": "Source archive materials/questions.json, 3daaccc80a5aec, 0530 · B·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-884d160eccc618",
+    "sourceReference": "Source archive materials/questions.json, 884d160eccc618, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d5a271daeaf44e",
+    "sourceReference": "Source archive materials/questions.json, d5a271daeaf44e, 0530 · B·W3.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7508d696f6332c",
+    "sourceReference": "Source archive materials/questions.json, 7508d696f6332c, 0530 · B·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d70900457f7f73",
+    "sourceReference": "Source archive materials/questions.json, d70900457f7f73, 0530 · B·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-317d6bad9106e6",
+    "sourceReference": "Source archive materials/questions.json, 317d6bad9106e6, 0530 · B·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7c57ec144dca40",
+    "sourceReference": "Source archive materials/questions.json, 7c57ec144dca40, 0530 · B·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-220d444e88c7f5",
+    "sourceReference": "Source archive materials/questions.json, 220d444e88c7f5, 0530 · B·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-91dc1f84372501",
+    "sourceReference": "Source archive materials/questions.json, 91dc1f84372501, 0530 · B·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9a71b823e9a8c5",
+    "sourceReference": "Source archive materials/questions.json, 9a71b823e9a8c5, 0530 · B·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3480ae6774c9cc",
+    "sourceReference": "Source archive materials/questions.json, 3480ae6774c9cc, 0530 · B·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-72c6e124e9c96e",
+    "sourceReference": "Source archive materials/questions.json, 72c6e124e9c96e, 0530 · B·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6a586928b24130",
+    "sourceReference": "Source archive materials/questions.json, 6a586928b24130, 0530 · B·S2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d523fbfc1f4adc",
+    "sourceReference": "Source archive materials/questions.json, d523fbfc1f4adc, 0530 · C·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3e8410585cd495",
+    "sourceReference": "Source archive materials/questions.json, 3e8410585cd495, 0530 · C·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d70f1d4d2b177b",
+    "sourceReference": "Source archive materials/questions.json, d70f1d4d2b177b, 0530 · C·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c33e1b0a30d56d",
+    "sourceReference": "Source archive materials/questions.json, c33e1b0a30d56d, 0530 · C·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7ec11aeba0647e",
+    "sourceReference": "Source archive materials/questions.json, 7ec11aeba0647e, 0530 · C·S1.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1ba402c8208d32",
+    "sourceReference": "Source archive materials/questions.json, 1ba402c8208d32, 0530 · C·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-af41b8c1f4d50d",
+    "sourceReference": "Source archive materials/questions.json, af41b8c1f4d50d, 0530 · C·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-04cb26b5595fd8",
+    "sourceReference": "Source archive materials/questions.json, 04cb26b5595fd8, 0530 · C·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-06c1fc7420e97b",
+    "sourceReference": "Source archive materials/questions.json, 06c1fc7420e97b, 0530 · C·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6ccd5a527a3dd4",
+    "sourceReference": "Source archive materials/questions.json, 6ccd5a527a3dd4, 0530 · C·W3.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b499fe87e8ed89",
+    "sourceReference": "Source archive materials/questions.json, b499fe87e8ed89, 0530 · C·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4a11dcf6b99e32",
+    "sourceReference": "Source archive materials/questions.json, 4a11dcf6b99e32, 0530 · C·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9f739ecb111650",
+    "sourceReference": "Source archive materials/questions.json, 9f739ecb111650, 0530 · C·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d9755eba9945cf",
+    "sourceReference": "Source archive materials/questions.json, d9755eba9945cf, 0530 · C·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7f1d6da7108447",
+    "sourceReference": "Source archive materials/questions.json, 7f1d6da7108447, 0530 · C·S2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1de50f5a564cd2",
+    "sourceReference": "Source archive materials/questions.json, 1de50f5a564cd2, 0530 · C·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f04c26c7bbb468",
+    "sourceReference": "Source archive materials/questions.json, f04c26c7bbb468, 0530 · C·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e0678528945f77",
+    "sourceReference": "Source archive materials/questions.json, e0678528945f77, 0530 · C·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ae434ebb7223d5",
+    "sourceReference": "Source archive materials/questions.json, ae434ebb7223d5, 0530 · C·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cbea4d2e8a610b",
+    "sourceReference": "Source archive materials/questions.json, cbea4d2e8a610b, 0530 · C·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bfff4a2490fe5e",
+    "sourceReference": "Source archive materials/questions.json, bfff4a2490fe5e, 0530 · D·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-121968ecbb130d",
+    "sourceReference": "Source archive materials/questions.json, 121968ecbb130d, 0530 · D·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9a469c446d85b3",
+    "sourceReference": "Source archive materials/questions.json, 9a469c446d85b3, 0530 · D·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d0590740c61f47",
+    "sourceReference": "Source archive materials/questions.json, d0590740c61f47, 0530 · D·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b4dc797341a3da",
+    "sourceReference": "Source archive materials/questions.json, b4dc797341a3da, 0530 · D·S1.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-699056ade11114",
+    "sourceReference": "Source archive materials/questions.json, 699056ade11114, 0530 · D·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c2870cebb91844",
+    "sourceReference": "Source archive materials/questions.json, c2870cebb91844, 0530 · D·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4b949713003f4e",
+    "sourceReference": "Source archive materials/questions.json, 4b949713003f4e, 0530 · D·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-843116694793b1",
+    "sourceReference": "Source archive materials/questions.json, 843116694793b1, 0530 · D·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-11238945637264",
+    "sourceReference": "Source archive materials/questions.json, 11238945637264, 0530 · D·S2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9515be2fafa1c0",
+    "sourceReference": "Source archive materials/questions.json, 9515be2fafa1c0, 0530 · D·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ed3365ac147741",
+    "sourceReference": "Source archive materials/questions.json, ed3365ac147741, 0530 · D·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5594d6ad777ae4",
+    "sourceReference": "Source archive materials/questions.json, 5594d6ad777ae4, 0530 · D·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0ea65c802d72d4",
+    "sourceReference": "Source archive materials/questions.json, 0ea65c802d72d4, 0530 · D·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6bcfff049f7702",
+    "sourceReference": "Source archive materials/questions.json, 6bcfff049f7702, 0530 · D·W3.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ff5a1518f67dd7",
+    "sourceReference": "Source archive materials/questions.json, ff5a1518f67dd7, 0530 · E·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f70e80b81c5d37",
+    "sourceReference": "Source archive materials/questions.json, f70e80b81c5d37, 0530 · E·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a803cc15dd9fdf",
+    "sourceReference": "Source archive materials/questions.json, a803cc15dd9fdf, 0530 · E·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bfaf3ce575025c",
+    "sourceReference": "Source archive materials/questions.json, bfaf3ce575025c, 0530 · E·W4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1d5815758e0568",
+    "sourceReference": "Source archive materials/questions.json, 1d5815758e0568, 0530 · E·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-02e8827dcafd08",
+    "sourceReference": "Source archive materials/questions.json, 02e8827dcafd08, 0530 · E·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-fb36b4d55bb2f5",
+    "sourceReference": "Source archive materials/questions.json, fb36b4d55bb2f5, 0530 · E·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e6fc6c21d19140",
+    "sourceReference": "Source archive materials/questions.json, e6fc6c21d19140, 0530 · E·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-39088bf829aa0a",
+    "sourceReference": "Source archive materials/questions.json, 39088bf829aa0a, 0530 · E·S4.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e40d559fe491f2",
+    "sourceReference": "Source archive materials/questions.json, e40d559fe491f2, 0530 · E·S2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-S2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e30b4662b3f40e",
+    "sourceReference": "Source archive materials/questions.json, e30b4662b3f40e, 0530 · A·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f866b289cc2f0b",
+    "sourceReference": "Source archive materials/questions.json, f866b289cc2f0b, 0530 · A·R1.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f14cc7dcef2f8e",
+    "sourceReference": "Source archive materials/questions.json, f14cc7dcef2f8e, 0530 · A·R4.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3df7430d72f010",
+    "sourceReference": "Source archive materials/questions.json, 3df7430d72f010, 0530 · A·R3.",
+    "decision": "reference-only",
+    "reason": "Replace the source with an independent bounded task and English instructions. Do not ship an unverified source answer as an exam marking rule.",
+    "objectiveIds": [
+      "0530-R3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-054c0f02530b94",
+    "sourceReference": "Source archive materials/questions.json, 054c0f02530b94, 0530 · A·W2.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-51ab13e591ac41",
+    "sourceReference": "Source archive materials/questions.json, 51ab13e591ac41, 0530 · D·W3+W4.",
+    "decision": "reference-only",
+    "reason": "Keep the spoken or extended response outside automatic assessment. Explain its preparation in the new lessons without copying the source item.",
+    "objectiveIds": [
+      "0530-W3",
+      "0530-W4"
+    ],
+    "rights": "link-only"
+  }
+]

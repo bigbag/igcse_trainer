@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 258" role="img" aria-labelledby="title desc">
+  <title id="title">Female reproductive organs</title><desc id="desc">A front-view reproductive anatomy diagram. A points to an oval at the end of a tube. B points to the tube above it. C marks the central hollow muscular organ. D marks its narrow lower opening. E marks the canal below D.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M148 89 C161 75 183 86 195 87 C207 86 229 75 242 89 C257 106 243 130 220 150 C206 163 205 172 205 180 H185 C185 172 184 163 170 150 C147 130 133 106 148 89Z" fill="currentColor" fill-opacity=".12"/>
+    <path d="M156 99 Q173 91 195 98 Q217 91 234 99 Q230 120 209 146 L195 167 L181 146 Q160 120 156 99Z"/>
+    <path d="M151 91 Q122 55 88 71 Q78 76 74 86 M155 98 Q125 65 94 77 Q86 81 82 93 M239 91 Q268 55 302 71 Q312 76 316 86 M235 98 Q265 65 296 77 Q304 81 308 93"/>
+    <ellipse cx="79" cy="105" rx="19" ry="10"/><ellipse cx="311" cy="105" rx="19" ry="10"/>
+    <path d="M185 180 Q172 189 179 230 M205 180 Q218 189 211 230 M185 180 Q195 188 205 180"/>
+    <path d="M41 106H60 M115 48L120 70 M287 139H232 M265 177H205 M137 211H177" stroke-width="1.5"/>
+  </g>
+  <g fill="currentColor" font-family="sans-serif" font-size="17" text-anchor="middle">
+    <text x="30" y="111">A</text><text x="111" y="44">B</text><text x="300" y="144">C</text><text x="277" y="182">D</text><text x="124" y="216">E</text>
+  </g>
+</svg>

@@ -1,0 +1,1484 @@
+[
+  {"id":"en-p1-explicit-location-a","familyId":"en-p1-explicit-location","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The depot stored parts in the cabinet until Friday. The mechanic then put all the brake cables on the bench and left the wheels in the cabinet.","prompt":"Where are the brake cables after this change?","options":[{"id":"o1","text":"On the bench."},{"id":"o2","text":"In the cabinet."},{"id":"o3","text":"In the mechanic’s vehicle."},{"id":"o4","text":"The passage does not say."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"On the bench.","steps":["The action after Friday applies specifically to the cables. Only the wheels remain in the cabinet."]}},
+  {"id":"en-p1-explicit-location-b","familyId":"en-p1-explicit-location","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The notice outside the hall said the choir would meet in Room 9. When a water pipe leaked, a second notice directed singers to the upstairs studio. The pianist moved the music stand to the studio before the others arrived.","prompt":"Where is the music stand now?","options":[{"id":"o1","text":"In the upstairs studio."},{"id":"o2","text":"Outside the hall."},{"id":"o3","text":"In Room 9."},{"id":"o4","text":"Beside the damaged pipe."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"In the upstairs studio.","steps":["Follow the latest action, not the first venue on the original notice."]}},
+  {"id":"en-p1-comprehension-paraphrase-a","familyId":"en-p1-comprehension-paraphrase","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The project manager said that no item could go in a display case if any part of it extended beyond the case’s front edge.","prompt":"Which restatement preserves the meaning?","options":[{"id":"o1","text":"Only objects that fit completely inside the display case could go in it."},{"id":"o2","text":"The manager banned objects that were too small for the case."},{"id":"o3","text":"Any object could go in the case if there was room on the shelf."},{"id":"o4","text":"Every object had to reach the front edge of the display case."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Only objects that fit completely inside the display case could go in it.","steps":["An object that extends beyond the front edge does not fit inside the case. The rule applies to each item."]}},
+  {"id":"en-p1-comprehension-paraphrase-b","familyId":"en-p1-comprehension-paraphrase","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The visitor left with a measure of the chair joint, although the repair itself was deferred until the replacement peg arrived.","prompt":"Which restatement preserves the meaning?","options":[{"id":"o1","text":"The visitor learnt the size of the joint, but the chair could not yet be repaired."},{"id":"o2","text":"The visitor fitted the replacement before leaving."},{"id":"o3","text":"The visitor had to return before the joint could be measured."},{"id":"o4","text":"The repair was completed, but the chair could not be taken home."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The visitor learnt the size of the joint, but the chair could not yet be repaired.","steps":["Deferred means postponed; the measurement happened before the repair."]}},
+  {"id":"en-p1-comprehension-two-details-a","familyId":"en-p1-comprehension-two-details","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R1","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"The Saturday desk excluded people who worked that day. It depended on two volunteers who were not free every week. The opening sign was bright green. One table had a chipped corner.","prompt":"Select the two facts that directly limit how often or when the desk can serve users.","options":[{"id":"o1","text":"The Saturday schedule excludes some workers."},{"id":"o2","text":"The volunteers cannot attend every week."},{"id":"o3","text":"The sign is bright green."},{"id":"o4","text":"A table has a chipped corner."}],"correctOptionIds":["o1","o2"],"shuffleOptions":true,"solution":{"answer":"The Saturday schedule excludes some workers.; The volunteers cannot attend every week.","steps":["Time and availability restrict the service. The colour and small chip have no stated effect on access."]}},
+  {"id":"en-p1-comprehension-two-details-b","familyId":"en-p1-comprehension-two-details","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R1","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"The hall has four entrances. Two have steps and another is too narrow for a double buggy. A mural lights up the east wall. On Fridays the hall hosts a chess club.","prompt":"Select the two difficulties the description gives for reaching the hall with a buggy.","options":[{"id":"o1","text":"Steps at some entrances."},{"id":"o2","text":"A narrow entrance."},{"id":"o3","text":"A Friday club."},{"id":"o4","text":"The east-wall mural."}],"correctOptionIds":["o1","o2"],"shuffleOptions":true,"solution":{"answer":"Steps at some entrances.; A narrow entrance.","steps":["The passage gives two physical obstacles. The club and mural do not explain access problems."]}},
+  {"id":"en-p1-comprehension-motive-a","familyId":"en-p1-comprehension-motive","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R2"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"At first the official asked how many objects worked. After several visitors left with plans rather than repaired objects, she added a column to her form.","prompt":"What does the added column most reasonably suggest?","options":[{"id":"o1","text":"She may now want to record an outcome other than a finished repair."},{"id":"o2","text":"She is certain all repairs worked."},{"id":"o3","text":"She wants to forbid volunteers from writing plans."},{"id":"o4","text":"She decided that the number of visitors did not matter at all."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"She may now want to record an outcome other than a finished repair.","steps":["The change follows a different kind of outcome. The exact label and any new policy are not given."]}},
+  {"id":"en-p1-comprehension-motive-b","familyId":"en-p1-comprehension-motive","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R2"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"Leila brought a shop-bought loaf to the lesson. When the teacher asked for a show of hands, she slid it back into her bag and asked if she could try kneading again.","prompt":"What best explains her request?","options":[{"id":"o1","text":"She wants another chance to learn the technique herself."},{"id":"o2","text":"She wants to teach her teacher a recipe."},{"id":"o3","text":"She is certain the class has finished."},{"id":"o4","text":"She cannot remember where she bought the loaf."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"She wants another chance to learn the technique herself.","steps":["Asking to knead again is a specific attempt to practise rather than relying on the bought loaf."]}},
+  {"id":"en-p1-comprehension-evidence-limit-a","familyId":"en-p1-comprehension-evidence-limit","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"Eleven objects worked by midday. The coordinator’s list also records people who left with drawings and referrals. It does not state how many came back later.","prompt":"Which conclusion can this evidence not support?","options":[{"id":"o1","text":"Most unfinished repairs were later completed."},{"id":"o2","text":"At least one visit can have a useful outcome without a finished repair."},{"id":"o3","text":"Some entries are not repairs completed by midday."},{"id":"o4","text":"The coordinator recorded more than completed jobs."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Most unfinished repairs were later completed.","steps":["The list records immediate outcomes, not what happened later."]}},
+  {"id":"en-p1-comprehension-evidence-limit-b","familyId":"en-p1-comprehension-evidence-limit","topicId":"paper-1-comprehension","objectiveIds":["0500-p1-comprehension","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"Thirty pupils chose a later bus in one winter trial. The survey did not include pupils who travel by other means.","prompt":"Which conclusion is not justified?","options":[{"id":"o1","text":"Most pupils at the school prefer a late bus."},{"id":"o2","text":"Several pupils chose the later service."},{"id":"o3","text":"The trial took place in winter."},{"id":"o4","text":"Not all travel groups were represented."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Most pupils at the school prefer a late bus.","steps":["The survey describes a restricted group and gives no evidence about a school-wide majority."]}},
+  {"id":"en-p1-comprehension-genre-a","familyId":"en-p1-comprehension-genre","topicId":"paper-1-comprehension","objectiveIds":["0500-read-genres","0500-p1-comprehension","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The public notice reads: “Use the north entrance until 14 October. The ramp at the east door is closed. Staff at the desk can show you the step-free route.”","prompt":"Which feature best shows the main purpose of this text?","options":[{"id":"o1","text":"It gives a current restriction and an action visitors can take."},{"id":"o2","text":"It follows a character through a dilemma."},{"id":"o3","text":"It rejects opposing evidence in a debate."},{"id":"o4","text":"It tells the personal history of a member of staff."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"It gives a current restriction and an action visitors can take.","steps":["The date and instruction make it a practical notice, not a narrative or opinion piece."]}},
+  {"id":"en-p1-comprehension-genre-b","familyId":"en-p1-comprehension-genre","topicId":"paper-1-comprehension","objectiveIds":["0500-read-genres","0500-p1-comprehension","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“I waited for the last ferry. Across the harbour the far light went out. I put my ticket in my shoe, the only place the rain could not reach.”","prompt":"Which feature best distinguishes the passage from a public travel notice?","options":[{"id":"o1","text":"It shows events through one character’s immediate experience."},{"id":"o2","text":"It gives a complete timetable."},{"id":"o3","text":"It states an official rule for ticket storage."},{"id":"o4","text":"It lists a destination and gives its current fare."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"It shows events through one character’s immediate experience.","steps":["The first-person voice supplies what a particular narrator sees and does, not instructions to travellers."]}},
+  {"id":"en-p1-summary-benefits-a","familyId":"en-p1-summary-benefits","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-R5","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"A warm room opens free of charge during planned power cuts. It offers sockets for charging phones and an accessible entrance. The volunteers painted the notice orange.","prompt":"Select the benefits for a visitor who needs to stay in touch during a power cut.","options":[{"id":"o1","text":"There is no entrance fee."},{"id":"o2","text":"Phone charging is available."},{"id":"o3","text":"The entrance is accessible."},{"id":"o4","text":"The notice is orange."},{"id":"o5","text":"Volunteers painted the notice."}],"correctOptionIds":["o1","o2","o3"],"shuffleOptions":true,"solution":{"answer":"There is no entrance fee.; Phone charging is available.; The entrance is accessible.","steps":["The fee, power supply and access affect use. The decoration is background detail."]}},
+  {"id":"en-p1-summary-benefits-b","familyId":"en-p1-summary-benefits","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-R5","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"A scheme lends seeds without a fee. A volunteer can explain which varieties suit shade, and the collection point stays open after school. The organisers chose a circular sticker.","prompt":"Select the practical benefits to new gardeners.","options":[{"id":"o1","text":"Free seeds."},{"id":"o2","text":"Advice about growing in shade."},{"id":"o3","text":"After-school collection."},{"id":"o4","text":"Circular stickers."},{"id":"o5","text":"The organisers chose a shape."}],"correctOptionIds":["o1","o2","o3"],"shuffleOptions":true,"solution":{"answer":"Free seeds.; Advice about growing in shade.; After-school collection.","steps":["The benefits address cost, knowledge and opening time. The label shape offers no stated practical advantage."]}},
+  {"id":"en-p1-summary-compression-a","familyId":"en-p1-summary-compression","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-R5","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The library accepts returned books at its evening desk and in a locked box. The locked box can be used even when the desk is closed.","prompt":"Which concise sentence preserves the different return times?","options":[{"id":"o1","text":"Readers can return books at the evening desk or use the locked box outside desk hours."},{"id":"o2","text":"Readers return books in the evening box only."},{"id":"o3","text":"The locked box and evening desk always close together."},{"id":"o4","text":"The evening desk opens whenever the book box is locked."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Readers can return books at the evening desk or use the locked box outside desk hours.","steps":["The box extends when returns are possible; it does not replace the desk."]}},
+  {"id":"en-p1-summary-compression-b","familyId":"en-p1-summary-compression","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-R5","0500-R1"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"Cyclists can leave a bicycle inside overnight; visitors can also borrow a lock for a short trip. A member of staff checks the rack twice a day.","prompt":"Which sentence summarises the two services available to cyclists?","options":[{"id":"o1","text":"Cyclists can store a bike overnight or borrow a lock for a short trip."},{"id":"o2","text":"Staff lend bicycles and lock the rack for the night."},{"id":"o3","text":"Borrowed locks must stay inside overnight."},{"id":"o4","text":"Only staff can use the bicycles kept indoors."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Cyclists can store a bike overnight or borrow a lock for a short trip.","steps":["The services are storage and a lock loan. A rack check is not another service in the question."]}},
+  {"id":"en-p1-summary-purpose-a","familyId":"en-p1-summary-purpose","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"The courtyard has lower tables, a smooth route, a green notice and a regular supply of magazines.","prompt":"Which details belong in a summary only about physical access?","options":[{"id":"o1","text":"Lower tables."},{"id":"o2","text":"A smooth route."},{"id":"o3","text":"A green notice."},{"id":"o4","text":"A supply of magazines."}],"correctOptionIds":["o1","o2"],"shuffleOptions":true,"solution":{"answer":"Lower tables and a smooth route.","steps":["Table height and the route affect whether people can reach or use the space."]}},
+  {"id":"en-p1-summary-purpose-b","familyId":"en-p1-summary-purpose","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"After the market changed its hours, visitors queued less at the entrance. Stall owners printed blue labels, hired more helpers and had fewer unsold meals.","prompt":"Which details belong in a summary only about effects on stall owners’ staffing and waste?","options":[{"id":"o1","text":"More helpers."},{"id":"o2","text":"Fewer unsold meals."},{"id":"o3","text":"Shorter queues."},{"id":"o4","text":"Blue labels."}],"correctOptionIds":["o1","o2"],"shuffleOptions":true,"solution":{"answer":"More helpers.; Fewer unsold meals.","steps":["The requested focus is staffing and waste, not customer waiting time or label colour."]}},
+  {"id":"en-p1-attitude-qualified-a","familyId":"en-p1-attitude-qualified","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-p1-attitudes","0500-R2","0500-read-perspective"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“I welcome the extra visits to the courtyard. The increase is encouraging, not decisive: sunshine and the school holidays may have brought more people to the library anyway.”","prompt":"What is the writer’s attitude to the increase?","options":[{"id":"o1","text":"Pleased, but cautious about claiming the courtyard caused it."},{"id":"o2","text":"Convinced the courtyard is the only cause."},{"id":"o3","text":"Disappointed that more people came."},{"id":"o4","text":"Uninterested in any attendance data."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Pleased, but cautious about claiming the courtyard caused it.","steps":["“Encouraging” gives the favourable reaction; the alternative reasons limit the causal claim."]}},
+  {"id":"en-p1-attitude-qualified-b","familyId":"en-p1-attitude-qualified","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-p1-attitudes","0500-R2","0500-read-perspective"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“The new route is easier for me, and I would keep it this term. I cannot tell whether it helps the families who stopped using the bus altogether.”","prompt":"How does the speaker view the new route?","options":[{"id":"o1","text":"Supportive for now, but aware that personal experience may not generalise."},{"id":"o2","text":"Hostile to any change of route."},{"id":"o3","text":"Certain that it helps everyone."},{"id":"o4","text":"Concerned only with ticket prices."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Supportive for now, but aware that personal experience may not generalise.","steps":["The speaker supports a limited decision and names a group whose experience is unknown."]}},
+  {"id":"en-p1-attitude-bias-a","familyId":"en-p1-attitude-bias","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-p1-attitudes","0500-read-perspective","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"A shopkeeper writes: “An evening event could bring me customers. It could also leave boxes outside my shutters.”","prompt":"What is the strongest supported interpretation?","options":[{"id":"o1","text":"The writer has a business interest and weighs a possible gain against a real concern."},{"id":"o2","text":"The writer has no interest in the result."},{"id":"o3","text":"The writer believes every visitor will leave boxes."},{"id":"o4","text":"The writer is already reporting increased sales."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The writer has a business interest and weighs a possible gain against a real concern.","steps":["Both clauses describe possibilities; the disclosed stake helps explain the points selected."]}},
+  {"id":"en-p1-attitude-bias-b","familyId":"en-p1-attitude-bias","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-p1-attitudes","0500-read-perspective","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“Our group organised the festival. I would love a repeat, but I did not ask nearby shift workers what the noise was like.”","prompt":"Which detail most directly limits this writer’s judgement about the event?","options":[{"id":"o1","text":"They do not have the shift workers’ experience."},{"id":"o2","text":"The festival did not take place."},{"id":"o3","text":"They do not know their group organised it."},{"id":"o4","text":"Nothing in the event could be evaluated."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"They do not have the shift workers’ experience.","steps":["The writer discloses enthusiasm and names a perspective they did not gather."]}},
+  {"id":"en-p1-attitude-evidence-a","familyId":"en-p1-attitude-evidence","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-p1-attitudes","0500-R2","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“The trolley earned a lovely photograph, but none of that would persuade me to keep the courtyard if the people using it had to arrive with money.”","prompt":"What does the writer value more than attractive publicity?","options":[{"id":"o1","text":"A space people can use without spending money."},{"id":"o2","text":"A larger trolley."},{"id":"o3","text":"An increase in photographs."},{"id":"o4","text":"Proof that all visitors can read quickly."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"A space people can use without spending money.","steps":["The “but” shifts from the photograph to the condition of free access."]}},
+  {"id":"en-p1-attitude-evidence-b","familyId":"en-p1-attitude-evidence","topicId":"paper-1-summary-and-attitude","objectiveIds":["0500-p1-attitudes","0500-R2","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“I was pleased by the full opening session. I would check which people return before paying for more sessions.”","prompt":"What would most affect the writer’s next decision?","options":[{"id":"o1","text":"Evidence of sustained rather than one-off participation."},{"id":"o2","text":"Better photographs of the first session."},{"id":"o3","text":"A larger chair for the organiser."},{"id":"o4","text":"The order in which the first visitors signed in."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Evidence of sustained rather than one-off participation.","steps":["Second and later visits test sustained interest, which a single full session cannot show."]}},
+  {"id":"en-p1-language-literal-a","familyId":"en-p1-language-literal","topicId":"paper-1-language-and-response","objectiveIds":["0500-p1-language-short","0500-R1","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“Across the pavement the water unstitched a dark seam, following a crack that led under the old sill.”","prompt":"What does “dark seam” refer to in this scene?","options":[{"id":"o1","text":"A line along the crack in the pavement."},{"id":"o2","text":"A seam on the narrator’s bag."},{"id":"o3","text":"A rope hung across the doorway."},{"id":"o4","text":"A shadow on the roof."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"A line along the crack in the pavement.","steps":["The following clause explains the path of water; the seam metaphor is based on the crack."]}},
+  {"id":"en-p1-language-literal-b","familyId":"en-p1-language-literal","topicId":"paper-1-language-and-response","objectiveIds":["0500-p1-language-short","0500-R1","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“The old pipes made a knocking sound. A silver thread escaped from the joint and ran along the floor.”","prompt":"What is the “silver thread” in this scene?","options":[{"id":"o1","text":"A narrow line of water from the pipe."},{"id":"o2","text":"A wire behind the pipes."},{"id":"o3","text":"A crack along the ceiling."},{"id":"o4","text":"A strip of cloth left by the builder."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"A narrow line of water from the pipe.","steps":["It comes from the pipe joint and runs onto the floor; the brightness and thin shape suggest thread."]}},
+  {"id":"en-p1-language-local-effect-a","familyId":"en-p1-language-local-effect","topicId":"paper-1-language-and-response","objectiveIds":["0500-p1-language-short","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“The drops hit the board like thrown gravel.”","prompt":"Which explanation connects the comparison to its effect?","options":[{"id":"o1","text":"The drops sound hard and separate, making the rain seem forceful."},{"id":"o2","text":"The board is certainly made of stone."},{"id":"o3","text":"The rain is gentle because gravel is small."},{"id":"o4","text":"The comparison matters only because it is a simile."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The drops sound hard and separate, making the rain seem forceful.","steps":["The phrase borrows the sound and impact of stones; the device name alone does not explain this."]}},
+  {"id":"en-p1-language-local-effect-b","familyId":"en-p1-language-local-effect","topicId":"paper-1-language-and-response","objectiveIds":["0500-p1-language-short","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“Inside, the silence settled like dust on the empty chairs.”","prompt":"Which explanation best connects the comparison to its effect?","options":[{"id":"o1","text":"The silence seems to spread gradually over a place that nobody is disturbing."},{"id":"o2","text":"The chairs make a sharp metallic noise."},{"id":"o3","text":"A cleaning crew is working nearby."},{"id":"o4","text":"The room contains more chairs than expected."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The silence seems to spread gradually over a place that nobody is disturbing.","steps":["Dust settles slowly on undisturbed surfaces; the image makes the quiet feel extended."]}},
+  {"id":"en-p1-language-pattern-a","familyId":"en-p1-language-pattern","topicId":"paper-1-language-and-response","objectiveIds":["0500-p1-language-short","0500-R2","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“The room seemed to hold its breath.” Later, “the laugh passed from face to face”.","prompt":"What shift do these details create together?","options":[{"id":"o1","text":"Anxious stillness gives way to shared relief."},{"id":"o2","text":"Group celebration abruptly becomes private fear."},{"id":"o3","text":"The characters leave the building in silence."},{"id":"o4","text":"The narrator realises the sound is rain, not laughter."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Anxious stillness gives way to shared relief.","steps":["Holding a breath evokes suspense; the spreading laugh restores contact among the people."]}},
+  {"id":"en-p1-language-pattern-b","familyId":"en-p1-language-pattern","topicId":"paper-1-language-and-response","objectiveIds":["0500-p1-language-short","0500-R2","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“At first, the handbell cracked across the square. Later the applause rolled in from every doorway.”","prompt":"How does the sound change?","options":[{"id":"o1","text":"One sharp sound gives way to a fuller sound from many people."},{"id":"o2","text":"A crowd becomes silent in an instant."},{"id":"o3","text":"The same bell becomes quieter when it is moved."},{"id":"o4","text":"Both sounds signal that the square is empty."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"One sharp sound gives way to a fuller sound from many people.","steps":["“Cracked” gives a brief sharp sound; “rolled” and “every doorway” suggest breadth and many sources."]}},
+  {"id":"en-p1-response-grounded-detail-a","familyId":"en-p1-response-grounded-detail","topicId":"paper-1-language-and-response","objectiveIds":["0500-R1","0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"After heavy rain, volunteers moved books to upper shelves. A neighbour had previously reported a blocked drain. The caretaker later directed people to a dry exit.","prompt":"Which statement should a report avoid presenting as a fact?","options":[{"id":"o1","text":"The drain has been permanently repaired."},{"id":"o2","text":"Volunteers moved the books."},{"id":"o3","text":"The caretaker showed a dry exit."},{"id":"o4","text":"The drain was reported before the incident."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The drain has been permanently repaired.","steps":["The report must distinguish observed actions and earlier warnings from work that has not been confirmed."]}},
+  {"id":"en-p1-response-grounded-detail-b","familyId":"en-p1-response-grounded-detail","topicId":"paper-1-language-and-response","objectiveIds":["0500-R1","0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"A pupil left a message when a side gate jammed. A caretaker reopened it for the evening. The cause was not established.","prompt":"Which sentence makes a supported statement without guessing?","options":[{"id":"o1","text":"A pupil reported the jam and a caretaker reopened the gate."},{"id":"o2","text":"A damaged lock caused the gate to jam."},{"id":"o3","text":"The jam could never happen again."},{"id":"o4","text":"The pupil repaired the lock before the caretaker arrived."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"A pupil reported the jam and a caretaker reopened the gate.","steps":["Only the message and reopening are given; the source does not identify a cause or a permanent fix."]}},
+  {"id":"en-p1-response-form-a","familyId":"en-p1-response-form","topicId":"paper-1-language-and-response","objectiveIds":["0500-W4-recognition","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"A report to a committee explains safety steps after a flood. An article for the school magazine covers the same event.","prompt":"Which opening best suits the report?","options":[{"id":"o1","text":"This report records the water entry and recommends checks before reopening."},{"id":"o2","text":"The library launched upstairs, but its flood story began next door."},{"id":"o3","text":"I can still hear the first drops and I wish somebody had listened."},{"id":"o4","text":"Dear readers, let me take you inside on the wettest day of the year."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"This report records the water entry and recommends checks before reopening.","steps":["The report opening states scope and action for the committee. Other openings better suit articles or a journal."]}},
+  {"id":"en-p1-response-form-b","familyId":"en-p1-response-form","topicId":"paper-1-language-and-response","objectiveIds":["0500-W4-recognition","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"You are writing a private journal entry about ignoring a neighbour’s warning and changing your mind after a leak.","prompt":"Which opening suits that purpose best?","options":[{"id":"o1","text":"I thought he wanted me out of the rain. I had not asked why he was already holding a towel."},{"id":"o2","text":"This report begins with an inspection of the sill."},{"id":"o3","text":"Committee members, we request a recorded vote."},{"id":"o4","text":"What time did you first arrive? — I came at three."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"I thought he wanted me out of the rain. I had not asked why he was already holding a towel.","steps":["A private journal can start with the narrator reassessing their own first impression."]}},
+  {"id":"en-p1-response-development-a","familyId":"en-p1-response-development","topicId":"paper-1-language-and-response","objectiveIds":["0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The reading room and the old shop have separate entrances. Rainwater found a crack under the shop sill, then passed through the former hatch into the reading room.","prompt":"Which recommendation develops the source information rather than decorating it?","options":[{"id":"o1","text":"Include both spaces when a qualified contractor checks how water can enter."},{"id":"o2","text":"Put a larger ribbon at the library entrance."},{"id":"o3","text":"Replace the library’s new books with smaller books."},{"id":"o4","text":"Add an unrelated door on the opposite street."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Include both spaces when a qualified contractor checks how water can enter.","steps":["The shared path links the two spaces; an inspection limited to one entrance might overlook it."]}},
+  {"id":"en-p1-response-development-b","familyId":"en-p1-response-development","topicId":"paper-1-language-and-response","objectiveIds":["0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"A youth group wants the hall open later. Only the main entrance is lit after sunset; the ramp is at a darker side door.","prompt":"Which recommendation is most directly grounded in the source?","options":[{"id":"o1","text":"Test access after dark at both doors before changing the closing time."},{"id":"o2","text":"Replace every hall chair."},{"id":"o3","text":"Offer shorter sessions at midday only."},{"id":"o4","text":"Paint a new poster by the booking desk."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Test access after dark at both doors before changing the closing time.","steps":["Later hours change the lighting conditions at the two entrances; the separate ramp makes both doors relevant."]}},
+  {"id":"en-p2-evaluation-sampling-a","familyId":"en-p2-evaluation-sampling","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"Forty people signed up for market news at the town festival. Some visitors said they had come from outside town just for the festival.","prompt":"What most limits the list as evidence of demand on an ordinary Thursday?","options":[{"id":"o1","text":"The special event drew people who may not usually be there."},{"id":"o2","text":"Forty is less than eleven."},{"id":"o3","text":"It proves regular visitors dislike markets."},{"id":"o4","text":"The list shows all visitors paid for permanent stalls."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The special event drew people who may not usually be there.","steps":["The sample comes from a different occasion and can contain a different group."]}},
+  {"id":"en-p2-evaluation-sampling-b","familyId":"en-p2-evaluation-sampling","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"A bus team asks at the school gate whether families want an evening route. The survey runs at 11 a.m. once, on a day when most families are at work.","prompt":"What is the clearest limitation?","options":[{"id":"o1","text":"The time and place can exclude people the new route is meant to serve."},{"id":"o2","text":"The route has already failed."},{"id":"o3","text":"All families were asked twice."},{"id":"o4","text":"Survey answers cannot give any useful information."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The time and place can exclude people the new route is meant to serve.","steps":["An unrepresentative time can leave important groups unheard, but the responses still describe those asked."]}},
+  {"id":"en-p2-evaluation-language-a","familyId":"en-p2-evaluation-language","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R4","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“They call it a trial. Try telling that to a trader who has already paid for boxes and moved two shifts.”","prompt":"What is the effect of the response to “trial”?","options":[{"id":"o1","text":"It challenges the sense that a temporary plan has no lasting cost."},{"id":"o2","text":"It proves the market has already been made permanent."},{"id":"o3","text":"It praises the traders for avoiding costs."},{"id":"o4","text":"It presents a count of everyone involved in the experiment."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"It challenges the sense that a temporary plan has no lasting cost.","steps":["The direct challenge replaces an abstract reassuring word with specific commitments."]}},
+  {"id":"en-p2-evaluation-language-b","familyId":"en-p2-evaluation-language","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R4","0500-R3"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“The proposal is sold as a free evening. Free for whom, when a worker has to pay for a taxi home?”","prompt":"What does the question do?","options":[{"id":"o1","text":"It challenges the advertised meaning of “free” by shifting attention to another cost."},{"id":"o2","text":"It proves entry requires a ticket."},{"id":"o3","text":"It demands an exact price list for taxi firms."},{"id":"o4","text":"It states that all workers drive."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"It challenges the advertised meaning of “free” by shifting attention to another cost.","steps":["The contrast questions whose costs count; access can involve money even without admission charges."]}},
+  {"id":"en-p2-evaluation-evidence-quality-a","familyId":"en-p2-evaluation-evidence-quality","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"Source D reports 40 email addresses from a festival. Source E says permanent decisions should not use a photograph of a crowd.","prompt":"Select the two measures that would better test sustained demand.","options":[{"id":"o1","text":"Track how many visitors return on later Thursdays."},{"id":"o2","text":"Check whether traders choose to book another stall after the first week."},{"id":"o3","text":"Count all people in one opening-day photograph."},{"id":"o4","text":"Ask the designer whether the posters look lively."}],"correctOptionIds":["o1","o2"],"shuffleOptions":true,"solution":{"answer":"Track how many visitors return on later Thursdays.; Check whether traders choose to book another stall after the first week.","steps":["Repeat attendance and repeated bookings measure continued behaviour more directly than initial publicity."]}},
+  {"id":"en-p2-evaluation-evidence-quality-b","familyId":"en-p2-evaluation-evidence-quality","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"multi","context":"One survey counted interest in a free tool loan. A second source questions whether loans can be inspected on time.","prompt":"Select the two records needed for a real service decision.","options":[{"id":"o1","text":"How many people borrow again after their first kit."},{"id":"o2","text":"How much staff time each return check uses."},{"id":"o3","text":"The colour of the kit boxes."},{"id":"o4","text":"How long the launch speech takes."}],"correctOptionIds":["o1","o2"],"shuffleOptions":true,"solution":{"answer":"How many people borrow again after their first kit.; How much staff time each return check uses.","steps":["Use a measure of demand and a measure of the disputed capacity to inspect returns."]}},
+  {"id":"en-p2-evaluation-disclosed-position-a","familyId":"en-p2-evaluation-disclosed-position","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-read-perspective"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“I own a shop opposite the hall. New visitors might help my sales, but I would back the market only if someone is paid to clean the path after we close.”","prompt":"What can a writer reasonably conclude about the shopkeeper’s position?","options":[{"id":"o1","text":"The shopkeeper discloses a business interest and makes support conditional on a paid cleaner."},{"id":"o2","text":"The shopkeeper must be against every market."},{"id":"o3","text":"The cleanup claim can be ignored because the speaker owns a shop."},{"id":"o4","text":"The shopkeeper guarantees higher sales."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The shopkeeper discloses a business interest and makes support conditional on a paid cleaner.","steps":["The stated interest is relevant to evaluation, not a reason to dismiss the specific concern."]}},
+  {"id":"en-p2-evaluation-disclosed-position-b","familyId":"en-p2-evaluation-disclosed-position","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-read-perspective"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"“I chair the cycling group and I think the new crossing is badly needed. Our group’s survey covers only its members.”","prompt":"Which treatment of the survey is fair?","options":[{"id":"o1","text":"Use it as evidence about the group but look separately for the views of other road users."},{"id":"o2","text":"Treat it as representative of everyone in town."},{"id":"o3","text":"Discard it because group members are not road users."},{"id":"o4","text":"Assume it provides a reliable count of future accidents."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Use it as evidence about the group but look separately for the views of other road users.","steps":["The writer openly identifies the limited population; the survey has value within that scope."]}},
+  {"id":"en-p2-evaluation-test-and-condition-a","familyId":"en-p2-evaluation-test-and-condition","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"One source wants the market to run until nine to serve commuters. Another says the last useful bus for some residents leaves before then.","prompt":"Which condition best tests a workable compromise?","options":[{"id":"o1","text":"Compare two closing times and collect input from commuters and bus users."},{"id":"o2","text":"Choose nine and survey only the traders after closing."},{"id":"o3","text":"Close the station for every commuter."},{"id":"o4","text":"Ask only those who arrive by car whether the bus is frequent enough."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Compare two closing times and collect input from commuters and bus users.","steps":["The two groups experience the change differently. Compare both rather than collecting one-sided evidence."]}},
+  {"id":"en-p2-evaluation-test-and-condition-b","familyId":"en-p2-evaluation-test-and-condition","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-R5"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"One source supports weekend study space. Another warns that an unpaid supervisor cannot commit every week.","prompt":"Which temporary plan best accounts for both sources?","options":[{"id":"o1","text":"Run a time-limited pilot with funded supervision and review attendance and cost."},{"id":"o2","text":"Announce permanent opening without assigning a supervisor."},{"id":"o3","text":"Promise the service whenever volunteers feel free."},{"id":"o4","text":"Count interest without checking how the site will open."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"Run a time-limited pilot with funded supervision and review attendance and cost.","steps":["A funded rota addresses the staff limit and a trial tests the benefit before committing."]}},
+  {"id":"en-p2-evaluation-argument-link-a","familyId":"en-p2-evaluation-argument-link","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"The writer says the scheme is reversible, then admits that traders would need to buy packaging before opening night.","prompt":"Which response best evaluates both points?","options":[{"id":"o1","text":"The council may be able to stop the scheme, but the traders could still face costs that cannot be recovered."},{"id":"o2","text":"Because the scheme can stop, no trader needs to spend money."},{"id":"o3","text":"The scheme is certainly permanent."},{"id":"o4","text":"The cost of packaging proves visitors will not attend."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The council may be able to stop the scheme, but the traders could still face costs that cannot be recovered.","steps":["Evaluating compares which effects can be undone and for whom."]}},
+  {"id":"en-p2-evaluation-argument-link-b","familyId":"en-p2-evaluation-argument-link","topicId":"directed-writing","objectiveIds":["0500-p2-evaluate","0500-R3","0500-R4"],"levelIds":["standard"],"sourceId":"en-original","type":"single","context":"A promoter describes a donation as covering “everything”. The next paragraph says new equipment is funded but staffing is still undecided.","prompt":"Which revision would give the fairest account?","options":[{"id":"o1","text":"The donation covers equipment; the project still needs money or an agreed plan for staff."},{"id":"o2","text":"All staffing and equipment costs are fully paid."},{"id":"o3","text":"The project has no funding of any kind."},{"id":"o4","text":"The project is ready to run because equipment will be new."}],"correctOptionId":"o1","shuffleOptions":true,"solution":{"answer":"The donation covers equipment; the project still needs money or an agreed plan for staff.","steps":["The detail narrows the broad claim. Good evaluation preserves both what is covered and what remains unresolved."]}},
+  {
+    "type": "single",
+    "prompt": "Name the device that gives the house a human action.",
+    "options": [{"id":"answer","text":"personification"},{"id":"distractor-1","text":"alliteration"},{"id":"distractor-2","text":"simile"},{"id":"distractor-3","text":"hyperbole"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "personification",
+      "steps": [
+        "A house cannot literally groan as a person does.",
+        "The human action makes the building seem strained or uncomfortable."
+      ]
+    },
+    "context": "The empty house groaned as the wind pressed against its walls.",
+    "id": "en-writers-effects-device-a",
+    "familyId": "en-writers-effects-device",
+    "topicId": "writers-effects",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Name the comparison device introduced by “like”.",
+    "options": [{"id":"answer","text":"simile"},{"id":"distractor-1","text":"metaphor"},{"id":"distractor-2","text":"alliteration"},{"id":"distractor-3","text":"onomatopoeia"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "simile",
+      "steps": [
+        "The lantern is compared explicitly to a moon using like.",
+        "The comparison emphasises a small light surrounded by obscurity."
+      ]
+    },
+    "context": "The lantern moved through the fog like a small, uncertain moon.",
+    "id": "en-writers-effects-device-b",
+    "familyId": "en-writers-effects-device",
+    "topicId": "writers-effects",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does “ribbon” chiefly suggest about the light?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A narrow, continuous strip"
+      },
+      {
+        "id": "o2",
+        "text": "A loud burst of sound"
+      },
+      {
+        "id": "o3",
+        "text": "A completely dark room"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "A narrow, continuous strip",
+      "steps": [
+        "A ribbon is long and narrow.",
+        "The image gives shape to the small amount of light entering the room."
+      ]
+    },
+    "context": "A ribbon of light slipped beneath the door.",
+    "id": "en-writers-effects-effect-a",
+    "familyId": "en-writers-effects-effect",
+    "topicId": "writers-effects",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "How does the sequence shape the reader’s impression?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "An uncertain start settles into steady operation"
+      },
+      {
+        "id": "o2",
+        "text": "A working engine breaks down completely"
+      },
+      {
+        "id": "o3",
+        "text": "The sound grows steadily more violent"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "An uncertain start settles into steady operation",
+      "steps": [
+        "Coughed suggests difficulty at first.",
+        "Caught and steady hum show that the engine then runs smoothly."
+      ]
+    },
+    "context": "The engine coughed, caught, and settled into a steady hum.",
+    "id": "en-writers-effects-effect-b",
+    "familyId": "en-writers-effects-effect",
+    "topicId": "writers-effects",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which inference is best supported?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "He expects someone to arrive."
+      },
+      {
+        "id": "o2",
+        "text": "He dislikes hot drinks."
+      },
+      {
+        "id": "o3",
+        "text": "He is moving house tomorrow."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "He expects someone to arrive.",
+      "steps": [
+        "The second mug and chair prepare a place for another person.",
+        "His repeated attention to the gate supports an expectation of an arrival, but does not identify the visitor."
+      ]
+    },
+    "context": "Rafi set two mugs on the table. He moved the second chair closer and kept turning towards the gate.",
+    "id": "en-inference-motive-a",
+    "familyId": "en-inference-motive",
+    "topicId": "inference",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which inference is best supported?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "She wants to repair the mistake."
+      },
+      {
+        "id": "o2",
+        "text": "She plans to throw the model away."
+      },
+      {
+        "id": "o3",
+        "text": "She believes the bridge was never damaged."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "She wants to repair the mistake.",
+      "steps": [
+        "Collecting the pieces and asking for glue are practical repair actions.",
+        "The apology also recognises that something went wrong."
+      ]
+    },
+    "context": "Lena knocked the model bridge from the desk. After apologising, she collected the pieces and asked where the glue was kept.",
+    "id": "en-inference-motive-b",
+    "familyId": "en-inference-motive",
+    "topicId": "inference",
+    "objectiveIds": [
+      "0500-R2"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which detail cannot be established from this passage?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The visitor’s relationship to Rafi."
+      },
+      {
+        "id": "o2",
+        "text": "There are two mugs."
+      },
+      {
+        "id": "o3",
+        "text": "The visitor rings the bell."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The visitor’s relationship to Rafi.",
+      "steps": [
+        "The passage names objects and actions, but gives no identity or relationship.",
+        "A family connection or friendship would be an invented detail."
+      ]
+    },
+    "context": "Rafi put out two mugs and watched the gate. A visitor rang the bell, and he opened the door.",
+    "id": "en-inference-limit-a",
+    "familyId": "en-inference-limit",
+    "topicId": "inference",
+    "objectiveIds": [
+      "0500-R2",
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which detail cannot be established from this passage?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The reason the train stopped."
+      },
+      {
+        "id": "o2",
+        "text": "The train stopped beside a field."
+      },
+      {
+        "id": "o3",
+        "text": "A ten-minute delay was announced."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The reason the train stopped.",
+      "steps": [
+        "The location and announcement are explicit.",
+        "Mechanical failure, signals and other causes are not supplied by the text."
+      ]
+    },
+    "context": "The train stopped beside a field. The driver announced a ten-minute delay. No reason was given.",
+    "id": "en-inference-limit-b",
+    "familyId": "en-inference-limit",
+    "topicId": "inference",
+    "objectiveIds": [
+      "0500-R2",
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two benefits that belong in a summary of practical help.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Free tool use"
+      },
+      {
+        "id": "o2",
+        "text": "Advice from volunteers"
+      },
+      {
+        "id": "o3",
+        "text": "Free replacement parts"
+      },
+      {
+        "id": "o4",
+        "text": "Green walls"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Free tool use; Advice from volunteers",
+      "steps": [
+        "Tool use is free and volunteers give repair guidance.",
+        "Parts cost money; wall colour does not describe practical help."
+      ]
+    },
+    "context": "The workshop opens on Saturdays. Visitors use tools free of charge and volunteers explain repair methods. Replacement parts must be paid for. The room has green walls.",
+    "id": "en-summary-select-a",
+    "familyId": "en-summary-select",
+    "topicId": "summary",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two functional benefits.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Updated routes"
+      },
+      {
+        "id": "o2",
+        "text": "Spoken directions"
+      },
+      {
+        "id": "o3",
+        "text": "No need for a phone"
+      },
+      {
+        "id": "o4",
+        "text": "A blue cover image"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Updated routes; Spoken directions",
+      "steps": [
+        "The guide adapts routes and provides audible guidance.",
+        "Phone power is a requirement; cover colour is not a functional benefit."
+      ]
+    },
+    "context": "The new walking guide updates routes when streets close and reads directions aloud. It needs a charged phone. The cover image is blue.",
+    "id": "en-summary-select-b",
+    "familyId": "en-summary-select",
+    "topicId": "summary",
+    "objectiveIds": [
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which concise paraphrase preserves the meaning?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Teaching is free; materials cost extra."
+      },
+      {
+        "id": "o2",
+        "text": "Everything is free."
+      },
+      {
+        "id": "o3",
+        "text": "Only the teachers pay for materials."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Teaching is free; materials cost extra.",
+      "steps": [
+        "Without charge applies to tuition alone.",
+        "The material cost must remain in the summary."
+      ]
+    },
+    "context": "Visitors pay for materials, but tuition is provided without charge.",
+    "id": "en-summary-paraphrase-a",
+    "familyId": "en-summary-paraphrase",
+    "topicId": "summary",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which paraphrase preserves both frequency and limitation?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "There are two services an hour until the evening cutoff."
+      },
+      {
+        "id": "o2",
+        "text": "The shuttle runs all night."
+      },
+      {
+        "id": "o3",
+        "text": "There is one service every two hours."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "There are two services an hour until the evening cutoff.",
+      "steps": [
+        "Half-hour intervals give two services per hour.",
+        "The exception after six must not be omitted."
+      ]
+    },
+    "context": "The shuttle leaves every half hour and makes its last departure at six in the evening.",
+    "id": "en-summary-paraphrase-b",
+    "familyId": "en-summary-paraphrase",
+    "topicId": "summary",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which opening best fits a clear, formal request?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Could the library offer an extra study session next Wednesday?"
+      },
+      {
+        "id": "o2",
+        "text": "Open whenever we feel like it!"
+      },
+      {
+        "id": "o3",
+        "text": "Stuff happens at the library sometimes."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Could the library offer an extra study session next Wednesday?",
+      "steps": [
+        "The chosen sentence names the requested action and date politely.",
+        "The alternatives are either demanding and vague or unrelated to the request."
+      ]
+    },
+    "context": "You are writing to the library manager to request one extra study session next Wednesday.",
+    "id": "en-audience-register-a",
+    "familyId": "en-audience-register",
+    "topicId": "audience",
+    "objectiveIds": [
+      "0500-W4-recognition"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which message best addresses the concern in a friendly voice?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Come with me; the tutor helps beginners and we can work together."
+      },
+      {
+        "id": "o2",
+        "text": "Only experts should turn up."
+      },
+      {
+        "id": "o3",
+        "text": "Attendance is compulsory under section four."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Come with me; the tutor helps beginners and we can work together.",
+      "steps": [
+        "The message offers companionship and states that beginners receive help.",
+        "The alternatives exclude the reader or use an unsuitable official tone."
+      ]
+    },
+    "context": "You are inviting a classmate who feels nervous about joining a beginner art club.",
+    "id": "en-audience-register-b",
+    "familyId": "en-audience-register",
+    "topicId": "audience",
+    "objectiveIds": [
+      "0500-W4-recognition"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which detail most directly answers the parent’s concern?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Materials are provided."
+      },
+      {
+        "id": "o2",
+        "text": "The class meets on Tuesday."
+      },
+      {
+        "id": "o3",
+        "text": "Beginners are welcome."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Materials are provided.",
+      "steps": [
+        "The concern is the cost of supplies.",
+        "Provided materials address that concern directly, unlike the other true details."
+      ]
+    },
+    "context": "A community class provides materials, welcomes beginners and meets on Tuesday. A parent worries about buying expensive supplies.",
+    "id": "en-audience-selection-a",
+    "familyId": "en-audience-selection",
+    "topicId": "audience",
+    "objectiveIds": [
+      "0500-R5",
+      "0500-W4-recognition"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which detail most directly reassures this reader?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Trained helpers support new players."
+      },
+      {
+        "id": "o2",
+        "text": "The session lasts one hour."
+      },
+      {
+        "id": "o3",
+        "text": "The notice has a large heading."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Trained helpers support new players.",
+      "steps": [
+        "Help for new players addresses the lack of experience.",
+        "Duration alone does not explain how a beginner will be supported."
+      ]
+    },
+    "context": "A sports session lasts one hour. Equipment is supplied and trained helpers support new players. A newcomer worries about having no experience.",
+    "id": "en-audience-selection-b",
+    "familyId": "en-audience-selection",
+    "topicId": "audience",
+    "objectiveIds": [
+      "0500-R5",
+      "0500-W4-recognition"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter “has” or “have” to complete the sentence.",
+    "accepted": [
+      "has"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "has",
+      "steps": [
+        "The head of the subject is each, which is singular.",
+        "The plural noun bags belongs to an of-phrase and does not control this verb."
+      ]
+    },
+    "context": "Each of the bags ___ a label.",
+    "id": "en-accuracy-agreement-a",
+    "familyId": "en-accuracy-agreement",
+    "topicId": "accuracy",
+    "objectiveIds": [
+      "0500-W5-editing"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter “is” or “are” to complete the sentence.",
+    "accepted": [
+      "is"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "is",
+      "steps": [
+        "The subject head is the singular list.",
+        "Missing items describes what the list contains."
+      ]
+    },
+    "context": "The list of missing items ___ on the desk.",
+    "id": "en-accuracy-agreement-b",
+    "familyId": "en-accuracy-agreement",
+    "topicId": "accuracy",
+    "objectiveIds": [
+      "0500-W5-editing"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Add the possessive apostrophe to “teachers”. Enter only that word.",
+    "accepted": [
+      "teachers'",
+      "teachers’"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "teachers'",
+      "steps": [
+        "The possessor is a regular plural ending in s.",
+        "Place the apostrophe after that s: teachers’."
+      ]
+    },
+    "context": "The room belongs to several teachers. It is the ___ room.",
+    "id": "en-accuracy-possession-a",
+    "familyId": "en-accuracy-possession",
+    "topicId": "accuracy",
+    "objectiveIds": [
+      "0500-W5-editing"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "text",
+    "prompt": "Enter the possessive form of “children” only.",
+    "accepted": [
+      "children's",
+      "children’s"
+    ],
+    "caseSensitive": false,
+    "solution": {
+      "answer": "children's",
+      "steps": [
+        "Children is a plural that does not end in s.",
+        "Add apostrophe-s: children’s."
+      ]
+    },
+    "context": "The books belong to several children. These are the ___ books.",
+    "id": "en-accuracy-possession-b",
+    "familyId": "en-accuracy-possession",
+    "topicId": "accuracy",
+    "objectiveIds": [
+      "0500-W5-editing"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Name the narrative move into an earlier event.",
+    "options": [{"id":"answer","text":"flashback"},{"id":"distractor-1","text":"flashforward"},{"id":"distractor-2","text":"foreshadowing"},{"id":"distractor-3","text":"chronological sequence"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "flashback",
+      "steps": [
+        "The narrative leaves its present moment for an earlier event.",
+        "This is a flashback, also called analepsis."
+      ]
+    },
+    "context": "The story begins as Amir opens an old toolbox. The next section returns to the afternoon, ten years earlier, when he first learned to use it.",
+    "id": "en-structure-time-a",
+    "familyId": "en-structure-time",
+    "topicId": "structure",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Name this presentation of a later event.",
+    "options": [{"id":"answer","text":"flashforward"},{"id":"distractor-1","text":"flashback"},{"id":"distractor-2","text":"foreshadowing"},{"id":"distractor-3","text":"chronological sequence"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "flashforward",
+      "steps": [
+        "The narrative temporarily presents a future event, rather than merely hinting at it.",
+        "The device is a flashforward or prolepsis."
+      ]
+    },
+    "context": "A chapter set in 2027 briefly describes the character’s life in 2040, then returns to 2027.",
+    "id": "en-structure-time-b",
+    "familyId": "en-structure-time",
+    "topicId": "structure",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does the shift in focus chiefly do?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It gives the large scene an individual human focus."
+      },
+      {
+        "id": "o2",
+        "text": "It removes every person from the scene."
+      },
+      {
+        "id": "o3",
+        "text": "It proves that the child caused the crowd."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It gives the large scene an individual human focus.",
+      "steps": [
+        "The description narrows from many travellers to one specific person and object.",
+        "That change makes the scene more personal without establishing a cause."
+      ]
+    },
+    "context": "An account first describes a crowded station, then focuses on one child gripping a torn ticket.",
+    "id": "en-structure-focus-a",
+    "familyId": "en-structure-focus",
+    "topicId": "structure",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does the second stage contribute?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It shows that the opening problem extends beyond one family."
+      },
+      {
+        "id": "o2",
+        "text": "It proves the first family invented the leak."
+      },
+      {
+        "id": "o3",
+        "text": "It changes the subject to unrelated holidays."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It shows that the opening problem extends beyond one family.",
+      "steps": [
+        "The survey places the individual experience in a wider pattern.",
+        "It extends the scope rather than contradicting the opening."
+      ]
+    },
+    "context": "An article opens with one family’s leaking roof, then presents a survey of hundreds of homes with the same problem.",
+    "id": "en-structure-focus-b",
+    "familyId": "en-structure-focus",
+    "topicId": "structure",
+    "objectiveIds": [
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which comparison is supported by both images?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A presents welcome and light; B presents an intrusive obstruction."
+      },
+      {
+        "id": "o2",
+        "text": "Both describe the hall as small and invisible."
+      },
+      {
+        "id": "o3",
+        "text": "A rejects the hall while B welcomes it."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "A presents welcome and light; B presents an intrusive obstruction.",
+      "steps": [
+        "Lantern suggests a source of light and welcome.",
+        "Fist and blocking suggest a forceful obstruction in B."
+      ]
+    },
+    "context": "Text A: The new hall is a welcoming lantern at the edge of the square.\nText B: The new hall is a concrete fist blocking the evening sky.",
+    "id": "en-comparison-contrast-a",
+    "familyId": "en-comparison-contrast",
+    "topicId": "comparison",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "How do the attitudes differ?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "A stresses safer access; B accepts its use but objects to the lighting."
+      },
+      {
+        "id": "o2",
+        "text": "Both demand that nobody use the path."
+      },
+      {
+        "id": "o3",
+        "text": "B claims the path has no practical use at all."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "A stresses safer access; B accepts its use but objects to the lighting.",
+      "steps": [
+        "A emphasises avoiding a road crossing.",
+        "B explicitly calls the path useful before raising a specific problem."
+      ]
+    },
+    "context": "Text A: The path finally lets us reach the coast without crossing the busy road.\nText B: The path is useful, but its lamps shine into our bedrooms all night.",
+    "id": "en-comparison-contrast-b",
+    "familyId": "en-comparison-contrast",
+    "topicId": "comparison",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which concern do both writers share?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Making swimming available to pupils."
+      },
+      {
+        "id": "o2",
+        "text": "Removing all lifeguards."
+      },
+      {
+        "id": "o3",
+        "text": "Closing the pool permanently."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Making swimming available to pupils.",
+      "steps": [
+        "Both consider later access useful for pupils.",
+        "B adds a safety condition rather than rejecting that shared aim."
+      ]
+    },
+    "context": "Text A: Keep the pool open later so more pupils can swim after lessons.\nText B: Later opening could help pupils, provided a lifeguard is present throughout.",
+    "id": "en-comparison-shared-a",
+    "familyId": "en-comparison-shared",
+    "topicId": "comparison",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which aim is common to both?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Supporting opportunities for new traders."
+      },
+      {
+        "id": "o2",
+        "text": "Making cleaning unnecessary."
+      },
+      {
+        "id": "o3",
+        "text": "Preventing anyone from opening a stall."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Supporting opportunities for new traders.",
+      "steps": [
+        "Both texts support opportunities for newcomers.",
+        "The disagreement concerns how costs should be handled."
+      ]
+    },
+    "context": "Text A: The market should offer cheap stalls to new traders.\nText B: New traders need a chance, but the council must also cover cleaning costs.",
+    "id": "en-comparison-shared-b",
+    "familyId": "en-comparison-shared",
+    "topicId": "comparison",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What is the strongest objection to the headline?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "It treats a small group of club members as the whole town."
+      },
+      {
+        "id": "o2",
+        "text": "Twenty-four is larger than thirty."
+      },
+      {
+        "id": "o3",
+        "text": "No club member wanted a larger garden."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "It treats a small group of club members as the whole town.",
+      "steps": [
+        "The respondents are club members, not a representative count of the whole town.",
+        "Demands also strengthens the reported preference."
+      ]
+    },
+    "context": "Thirty members of a gardening club answered a survey. Twenty-four wanted a larger garden. A headline says, “The whole town demands more garden space.”",
+    "id": "en-evaluation-scope-a",
+    "familyId": "en-evaluation-scope",
+    "topicId": "evaluation",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Why is the causal claim uncertain?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "The price offer could also explain the increase."
+      },
+      {
+        "id": "o2",
+        "text": "The display could not possibly affect any customer."
+      },
+      {
+        "id": "o3",
+        "text": "Sales did not rise at all."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "The price offer could also explain the increase.",
+      "steps": [
+        "The discount changed at the same time as the display.",
+        "The figures do not isolate which change caused the increase."
+      ]
+    },
+    "context": "A shop says its new display doubled sales. Sales rose during the same week as a half-price offer, and no comparison shop was studied.",
+    "id": "en-evaluation-scope-b",
+    "familyId": "en-evaluation-scope",
+    "topicId": "evaluation",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which evidence would best help test the claim?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Counts of cyclists before and after installation, with comparable dates and conditions."
+      },
+      {
+        "id": "o2",
+        "text": "The colour of the new racks."
+      },
+      {
+        "id": "o3",
+        "text": "The number of letters in the school name."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Counts of cyclists before and after installation, with comparable dates and conditions.",
+      "steps": [
+        "The claim concerns changes in cycling, so measure that outcome.",
+        "Comparable conditions reduce misleading differences unrelated to the racks."
+      ]
+    },
+    "context": "A school claims that extra cycle racks will increase cycling to school.",
+    "id": "en-evaluation-evidence-a",
+    "familyId": "en-evaluation-evidence",
+    "topicId": "evaluation",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which comparison would most strengthen the evaluation?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Attendance changes among similar non-members over the same period."
+      },
+      {
+        "id": "o2",
+        "text": "The number of chairs in the club room."
+      },
+      {
+        "id": "o3",
+        "text": "The favourite colours of the members."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Attendance changes among similar non-members over the same period.",
+      "steps": [
+        "A comparable group helps assess whether attendance changed more than elsewhere.",
+        "Voluntary membership still limits a simple causal conclusion."
+      ]
+    },
+    "context": "An article claims that a new study club improves attendance. Members chose to join.",
+    "id": "en-evaluation-evidence-b",
+    "familyId": "en-evaluation-evidence",
+    "topicId": "evaluation",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which object provides the light?",
+    "options": [{"id":"answer","text":"lantern"},{"id":"distractor-1","text":"umbrella"},{"id":"distractor-2","text":"door"},{"id":"distractor-3","text":"first step"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "lantern",
+      "steps": [
+        "The lantern is carried into the cellar.",
+        "Its refers to the lantern, not the umbrella."
+      ]
+    },
+    "context": "Mara left the umbrella by the door and carried the lantern into the cellar. Its light found the first step.",
+    "id": "en-close-reading-detail-a",
+    "familyId": "en-close-reading-detail",
+    "topicId": "close-reading",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which object is displayed above the desk?",
+    "options": [{"id":"answer","text":"map"},{"id":"distractor-1","text":"photograph"},{"id":"distractor-2","text":"envelope"},{"id":"distractor-3","text":"desk"}],
+    "correctOptionId": "answer",
+    "solution": {
+      "answer": "map",
+      "steps": [
+        "The map is pinned up.",
+        "The photograph is returned to the envelope."
+      ]
+    },
+    "context": "The envelope held a photograph and a folded map. Joel pinned the map above his desk and put the photograph back.",
+    "id": "en-close-reading-detail-b",
+    "familyId": "en-close-reading-detail",
+    "topicId": "close-reading",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does “eased” mean in this context?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Moved gently and carefully"
+      },
+      {
+        "id": "o2",
+        "text": "Forced with a sudden crash"
+      },
+      {
+        "id": "o3",
+        "text": "Left completely open"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Moved gently and carefully",
+      "steps": [
+        "The sleeping child provides a reason for a quiet, controlled movement.",
+        "A forceful crash would contradict the surrounding action."
+      ]
+    },
+    "context": "She eased the window shut so that the sleeping child did not stir.",
+    "id": "en-close-reading-meaning-a",
+    "familyId": "en-close-reading-meaning",
+    "topicId": "close-reading",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "What does “faltered” suggest here?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "His certainty weakened"
+      },
+      {
+        "id": "o2",
+        "text": "His certainty became absolute"
+      },
+      {
+        "id": "o3",
+        "text": "He immediately forgot the gate existed"
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "His certainty weakened",
+      "steps": [
+        "The unexpected obstruction challenges his earlier confidence.",
+        "Faltered marks a loss of certainty rather than an increase."
+      ]
+    },
+    "context": "His confidence faltered when the familiar path ended at a locked gate.",
+    "id": "en-close-reading-meaning-b",
+    "familyId": "en-close-reading-meaning",
+    "topicId": "close-reading",
+    "objectiveIds": [
+      "0500-R1",
+      "0500-R4"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which recommendation addresses both needs?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Close it for the two repair mornings and publish clear reopening times."
+      },
+      {
+        "id": "o2",
+        "text": "Leave children inside the work area throughout."
+      },
+      {
+        "id": "o3",
+        "text": "Close it forever although only two mornings are needed."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Close it for the two repair mornings and publish clear reopening times.",
+      "steps": [
+        "A limited closure gives contractors the empty work area they require.",
+        "Published times let families plan around a proportionate restriction."
+      ]
+    },
+    "context": "A playground needs repairs. Families want it open, but contractors need an empty work area for two mornings.",
+    "id": "en-directed-writing-recommendation-a",
+    "familyId": "en-directed-writing-recommendation",
+    "topicId": "directed-writing",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "single",
+    "prompt": "Which proposal addresses both stated uses?",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Schedule music first, then open a clearly timed quiet-study session."
+      },
+      {
+        "id": "o2",
+        "text": "Promise uninterrupted quiet from the start while music continues."
+      },
+      {
+        "id": "o3",
+        "text": "Cancel every future music session."
+      }
+    ],
+    "correctOptionId": "o1",
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Schedule music first, then open a clearly timed quiet-study session.",
+      "steps": [
+        "Separate time slots use the same limited room without simultaneous incompatible activities.",
+        "The proposal keeps both activities instead of ignoring one need."
+      ]
+    },
+    "context": "Pupils want a quiet lunchtime room. The only available room is also needed by the music group for the first fifteen minutes.",
+    "id": "en-directed-writing-recommendation-b",
+    "familyId": "en-directed-writing-recommendation",
+    "topicId": "directed-writing",
+    "objectiveIds": [
+      "0500-R3"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two measures that address the stated aim and concern.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Average waiting time"
+      },
+      {
+        "id": "o2",
+        "text": "Amount of discarded food"
+      },
+      {
+        "id": "o3",
+        "text": "Colour of the trays"
+      },
+      {
+        "id": "o4",
+        "text": "Number of classroom windows"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Average waiting time; Amount of discarded food",
+      "steps": [
+        "Waiting time tests the queue aim.",
+        "Discarded food tests the separate waste concern."
+      ]
+    },
+    "context": "A trial adds a second lunch counter to shorten queues. Staff worry that food waste may rise.",
+    "id": "en-directed-writing-monitor-a",
+    "familyId": "en-directed-writing-monitor",
+    "topicId": "directed-writing",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  },
+  {
+    "type": "multi",
+    "prompt": "Select the two measures that directly address those issues.",
+    "options": [
+      {
+        "id": "o1",
+        "text": "Use of the extra opening hour"
+      },
+      {
+        "id": "o2",
+        "text": "Additional staffing cost"
+      },
+      {
+        "id": "o3",
+        "text": "Age of the building’s bricks"
+      },
+      {
+        "id": "o4",
+        "text": "Colour of the library sign"
+      }
+    ],
+    "correctOptionIds": [
+      "o1",
+      "o2"
+    ],
+    "shuffleOptions": true,
+    "solution": {
+      "answer": "Use of the extra opening hour; Additional staffing cost",
+      "steps": [
+        "Attendance in the extra hour measures whether the access is used.",
+        "The added staffing cost measures the managers’ concern."
+      ]
+    },
+    "context": "A library trial opens one hour later on Fridays. Pupils want extra access; managers worry about staffing costs.",
+    "id": "en-directed-writing-monitor-b",
+    "familyId": "en-directed-writing-monitor",
+    "topicId": "directed-writing",
+    "objectiveIds": [
+      "0500-R3",
+      "0500-R5"
+    ],
+    "levelIds": [
+      "standard"
+    ],
+    "sourceId": "en-original"
+  }
+]

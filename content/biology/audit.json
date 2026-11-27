@@ -1,0 +1,1745 @@
+[
+  {
+    "sourceId": "bio-original",
+    "sourceReference": "Original lessons, questions, solutions and diagrams authored for this trainer; mapped to Cambridge 0610 (2026–2028).",
+    "decision": "rewritten",
+    "reason": "Independent examples and wording. Only final-answer knowledge and data tasks are graded; practical performance is not assessed.",
+    "objectiveIds": [
+      "0610-19.1.2",
+      "0610-19.2.1",
+      "0610-19.2.2",
+      "0610-19.2.10",
+      "0610-19.2.11",
+      "0610-19.2.12",
+      "0610-19.2.13",
+      "0610-19.2.15",
+      "0610-19.2.16",
+      "0610-19.2.17",
+      "0610-19.2.18",
+      "0610-19.2.19",
+      "0610-19.2.7",
+      "0610-19.2.8",
+      "0610-19.4.5",
+      "0610-19.4.6",
+      "0610-19.4.7",
+      "0610-20.1.1",
+      "0610-20.1.2",
+      "0610-20.1.3",
+      "0610-20.2.1",
+      "0610-20.2.2",
+      "0610-20.2.3",
+      "0610-20.2.4",
+      "0610-20.4.2",
+      "0610-20.4.3",
+      "0610-20.4.5",
+      "0610-20.4.6",
+      "0610-20.4.7",
+      "0610-20.4.8",
+      "0610-20.4.9",
+      "0610-20.3.2",
+      "0610-20.3.3",
+      "0610-20.3.4",
+      "0610-21.1.1",
+      "0610-21.1.2",
+      "0610-21.2.4",
+      "0610-21.2.5",
+      "0610-21.2.6",
+      "0610-21.2.7",
+      "0610-21.3.1",
+      "0610-21.3.2",
+      "0610-21.3.4",
+      "0610-AO3-apparatus",
+      "0610-AO3-conclusions",
+      "0610-AO3-graphs",
+      "0610-AO3-improvements",
+      "0610-AO3-measurement",
+      "0610-AO3-tables",
+      "0610-17.1.1",
+      "0610-17.1.2",
+      "0610-17.1.3",
+      "0610-17.1.5",
+      "0610-17.1.6",
+      "0610-17.1.7",
+      "0610-17.1.10",
+      "0610-17.1.11",
+      "0610-17.1.12",
+      "0610-17.2.1",
+      "0610-17.2.2",
+      "0610-17.2.3",
+      "0610-17.2.4",
+      "0610-17.3.1",
+      "0610-17.3.2",
+      "0610-17.1.4",
+      "0610-17.1.8",
+      "0610-17.1.9",
+      "0610-17.2.5",
+      "0610-17.4.1",
+      "0610-17.4.2",
+      "0610-17.4.3",
+      "0610-17.4.5",
+      "0610-17.4.7",
+      "0610-17.4.10",
+      "0610-17.4.14",
+      "0610-17.4.15",
+      "0610-17.4.16",
+      "0610-17.4.17",
+      "0610-17.4.18",
+      "0610-18.1.1",
+      "0610-18.1.2",
+      "0610-18.1.3",
+      "0610-18.1.4",
+      "0610-18.1.5",
+      "0610-18.1.8",
+      "0610-18.1.9",
+      "0610-18.1.10",
+      "0610-18.2.1",
+      "0610-18.2.2",
+      "0610-18.2.3",
+      "0610-18.3.2",
+      "0610-18.3.3",
+      "0610-18.3.4",
+      "0610-18.3.5",
+      "0610-18.3.6",
+      "0610-14.5.1",
+      "0610-14.5.2",
+      "0610-14.5.3",
+      "0610-14.5.4",
+      "0610-14.5.5",
+      "0610-16.4.3",
+      "0610-16.4.4",
+      "0610-16.4.5",
+      "0610-16.4.6",
+      "0610-16.4.7",
+      "0610-16.4.8",
+      "0610-16.4.9",
+      "0610-16.4.10",
+      "0610-14.1.1",
+      "0610-14.1.2",
+      "0610-14.1.3",
+      "0610-14.1.6",
+      "0610-14.1.7",
+      "0610-14.2.1",
+      "0610-14.2.2",
+      "0610-14.2.4",
+      "0610-14.2.5",
+      "0610-14.2.6",
+      "0610-14.1.8",
+      "0610-14.1.9",
+      "0610-14.1.10",
+      "0610-14.2.7",
+      "0610-14.2.8",
+      "0610-14.2.9",
+      "0610-14.3.1",
+      "0610-14.3.3",
+      "0610-14.3.4",
+      "0610-14.3.5",
+      "0610-14.3.6",
+      "0610-14.4.1",
+      "0610-14.4.3",
+      "0610-14.4.4",
+      "0610-14.4.5",
+      "0610-14.4.6",
+      "0610-15.1.1",
+      "0610-15.1.5",
+      "0610-16.1.3",
+      "0610-16.2.1",
+      "0610-16.2.3",
+      "0610-16.2.4",
+      "0610-16.3.3",
+      "0610-16.3.4",
+      "0610-16.3.6",
+      "0610-16.3.7",
+      "0610-16.3.8",
+      "0610-16.3.9",
+      "0610-16.3.10",
+      "0610-16.3.11",
+      "0610-16.3.12",
+      "0610-16.5.1",
+      "0610-16.5.2",
+      "0610-16.5.3",
+      "0610-16.5.4",
+      "0610-16.6.1",
+      "0610-16.6.2",
+      "0610-16.6.3",
+      "0610-16.6.4",
+      "0610-16.6.5",
+      "0610-9.1.1",
+      "0610-9.1.2",
+      "0610-9.1.3",
+      "0610-9.1.4",
+      "0610-9.2.2",
+      "0610-9.2.3",
+      "0610-9.2.4",
+      "0610-9.2.5",
+      "0610-9.2.6",
+      "0610-9.2.7",
+      "0610-9.2.9",
+      "0610-9.2.10",
+      "0610-9.2.11",
+      "0610-9.3.1",
+      "0610-9.3.2",
+      "0610-9.3.4",
+      "0610-9.3.5",
+      "0610-9.3.6",
+      "0610-9.4.1",
+      "0610-9.4.2",
+      "0610-9.4.4",
+      "0610-9.4.5",
+      "0610-9.4.6",
+      "0610-9.4.7",
+      "0610-10.1.1",
+      "0610-10.1.2",
+      "0610-10.1.6",
+      "0610-10.1.10",
+      "0610-10.1.11",
+      "0610-10.1.7",
+      "0610-10.1.8",
+      "0610-10.1.9",
+      "0610-10.1.12",
+      "0610-10.1.13",
+      "0610-10.1.14",
+      "0610-10.1.15",
+      "0610-10.1.16",
+      "0610-10.1.17",
+      "0610-11.1.2",
+      "0610-11.1.3",
+      "0610-11.1.5",
+      "0610-11.1.6",
+      "0610-11.1.7",
+      "0610-11.1.8",
+      "0610-11.1.9",
+      "0610-11.1.10",
+      "0610-11.1.11",
+      "0610-12.1.1",
+      "0610-12.1.2",
+      "0610-12.2.3",
+      "0610-12.3.1",
+      "0610-12.3.2",
+      "0610-12.3.5",
+      "0610-12.3.6",
+      "0610-12.3.7",
+      "0610-13.1.4",
+      "0610-13.1.5",
+      "0610-13.1.6",
+      "0610-13.1.7",
+      "0610-13.1.8",
+      "0610-13.1.9",
+      "0610-6.1.1",
+      "0610-6.1.3",
+      "0610-6.1.4",
+      "0610-6.1.5",
+      "0610-6.1.7",
+      "0610-6.1.8",
+      "0610-6.1.9",
+      "0610-6.1.10",
+      "0610-6.1.11",
+      "0610-6.2.1",
+      "0610-6.2.2",
+      "0610-6.2.3",
+      "0610-7.1.1",
+      "0610-7.5.3",
+      "0610-7.5.4",
+      "0610-7.5.5",
+      "0610-7.2.1",
+      "0610-7.3.1",
+      "0610-7.3.3",
+      "0610-7.3.4",
+      "0610-7.3.5",
+      "0610-7.3.6",
+      "0610-7.4.1",
+      "0610-7.4.2",
+      "0610-7.4.4",
+      "0610-7.4.5",
+      "0610-7.4.6",
+      "0610-7.4.7",
+      "0610-7.4.8",
+      "0610-8.1.2",
+      "0610-8.1.3",
+      "0610-8.2.1",
+      "0610-8.2.2",
+      "0610-8.2.3",
+      "0610-8.2.4",
+      "0610-8.4.1",
+      "0610-8.4.2",
+      "0610-8.4.3",
+      "0610-8.3.4",
+      "0610-8.3.5",
+      "0610-8.3.6",
+      "0610-8.3.7",
+      "0610-1.1.1",
+      "0610-1.2.1",
+      "0610-1.2.2",
+      "0610-1.2.3",
+      "0610-1.2.5",
+      "0610-1.2.6",
+      "0610-1.2.7",
+      "0610-1.3.1",
+      "0610-1.3.4",
+      "0610-1.3.5",
+      "0610-1.3.6",
+      "0610-1.3.7",
+      "0610-2.1.1",
+      "0610-2.1.2",
+      "0610-2.1.5",
+      "0610-2.1.6",
+      "0610-2.1.7",
+      "0610-3.1.2",
+      "0610-3.1.3",
+      "0610-3.1.4",
+      "0610-3.1.5",
+      "0610-3.2.1",
+      "0610-3.2.2",
+      "0610-3.2.3",
+      "0610-3.2.4",
+      "0610-3.2.6",
+      "0610-3.2.8",
+      "0610-3.2.9",
+      "0610-3.3.2",
+      "0610-3.3.3",
+      "0610-4.1.1",
+      "0610-4.1.4",
+      "0610-5.1.1",
+      "0610-5.1.2",
+      "0610-5.1.3",
+      "0610-5.1.6",
+      "0610-5.1.7",
+      "0610-5.1.8",
+      "0610-5.1.9",
+      "0610-16.4.1",
+      "0610-16.4.2",
+      "0610-9.2.1",
+      "0610-9.2.8",
+      "0610-16.3.1",
+      "0610-16.3.2",
+      "0610-19.2.3",
+      "0610-19.1.1",
+      "0610-19.3.1",
+      "0610-19.3.2",
+      "0610-19.3.3",
+      "0610-3.2.5",
+      "0610-3.1.1",
+      "0610-3.3.1",
+      "0610-3.2.7",
+      "0610-5.1.5",
+      "0610-5.1.4",
+      "0610-6.1.2",
+      "0610-8.1.1",
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-7.1.2",
+      "0610-7.1.3",
+      "0610-14.3.2",
+      "0610-14.4.2",
+      "0610-19.4.1",
+      "0610-19.4.2",
+      "0610-19.4.3",
+      "0610-20.4.1",
+      "0610-20.4.4",
+      "0610-2.1.3",
+      "0610-2.1.4",
+      "0610-2.2.1",
+      "0610-2.2.2",
+      "0610-2.2.3",
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-7.4.3",
+      "0610-7.3.2",
+      "0610-7.3.7",
+      "0610-7.5.1",
+      "0610-7.5.2",
+      "0610-7.2.2",
+      "0610-9.3.3",
+      "0610-9.4.3",
+      "0610-11.1.4",
+      "0610-11.1.1",
+      "0610-6.1.6",
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2",
+      "0610-14.1.4",
+      "0610-14.1.5",
+      "0610-14.2.3",
+      "0610-14.4.8",
+      "0610-14.4.7",
+      "0610-16.3.5",
+      "0610-16.2.2",
+      "0610-16.1.1",
+      "0610-16.1.2",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13",
+      "0610-18.3.1",
+      "0610-18.1.6",
+      "0610-18.1.7",
+      "0610-19.2.6",
+      "0610-19.2.14",
+      "0610-19.2.4",
+      "0610-19.2.5",
+      "0610-19.2.9",
+      "0610-19.4.4",
+      "0610-20.3.1",
+      "0610-13.1.1",
+      "0610-13.1.2",
+      "0610-13.1.3",
+      "0610-1.3.2",
+      "0610-1.3.3",
+      "0610-1.2.4",
+      "0610-4.1.3",
+      "0610-4.1.2",
+      "0610-10.1.4",
+      "0610-10.1.3",
+      "0610-10.1.5",
+      "0610-12.2.1",
+      "0610-12.2.2",
+      "0610-12.3.3",
+      "0610-12.3.4",
+      "0610-15.1.2",
+      "0610-15.1.4",
+      "0610-15.1.3",
+      "0610-21.2.1",
+      "0610-21.2.2",
+      "0610-21.2.3",
+      "0610-AO3-performance"
+    ],
+    "rights": "original"
+  },
+  {
+    "sourceId": "legacy-b6fcc489caf78b",
+    "sourceReference": "Source archive materials/questions.json, b6fcc489caf78b, 0610 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-3.2.5",
+      "0610-3.2.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0618bfa808d7ad",
+    "sourceReference": "Source archive materials/questions.json, 0618bfa808d7ad, 0610 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-3.2.5",
+      "0610-3.2.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e9a1e0de0efa82",
+    "sourceReference": "Source archive materials/questions.json, e9a1e0de0efa82, 0610 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-3.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-999a50788e50ce",
+    "sourceReference": "Source archive materials/questions.json, 999a50788e50ce, 0610 · 3.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-3.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-94dc8976823f84",
+    "sourceReference": "Source archive materials/questions.json, 94dc8976823f84, 0610 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-5.1.5",
+      "0610-5.1.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2bb1a91004644a",
+    "sourceReference": "Source archive materials/questions.json, 2bb1a91004644a, 0610 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-5.1.5",
+      "0610-5.1.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5f5beda08bd184",
+    "sourceReference": "Source archive materials/questions.json, 5f5beda08bd184, 0610 · 5.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-5.1.5",
+      "0610-5.1.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f4d92eea6b706e",
+    "sourceReference": "Source archive materials/questions.json, f4d92eea6b706e, 0610 · 8.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-02d263acf32f6b",
+    "sourceReference": "Source archive materials/questions.json, 02d263acf32f6b, 0610 · 8.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-8.1.1"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bf5fbc4e5cca97",
+    "sourceReference": "Source archive materials/questions.json, bf5fbc4e5cca97, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-95f5da4abe35d4",
+    "sourceReference": "Source archive materials/questions.json, 95f5da4abe35d4, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1b9a7d529abec5",
+    "sourceReference": "Source archive materials/questions.json, 1b9a7d529abec5, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3d6718a8bc1abf",
+    "sourceReference": "Source archive materials/questions.json, 3d6718a8bc1abf, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-77d9b04d0dc5d0",
+    "sourceReference": "Source archive materials/questions.json, 77d9b04d0dc5d0, 0610 · 11.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-11.1.4",
+      "0610-11.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-1a5fa3614170cf",
+    "sourceReference": "Source archive materials/questions.json, 1a5fa3614170cf, 0610 · 3.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-3.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-fd82cb43857c1c",
+    "sourceReference": "Source archive materials/questions.json, fd82cb43857c1c, 0610 · 14.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.4.2",
+      "0610-14.4.8",
+      "0610-14.4.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ce3c5aac4ddeec",
+    "sourceReference": "Source archive materials/questions.json, ce3c5aac4ddeec, 0610 · 19.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-19.2.6",
+      "0610-19.2.14",
+      "0610-19.2.4",
+      "0610-19.2.5",
+      "0610-19.2.9"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-fc439e914f8b39",
+    "sourceReference": "Source archive materials/questions.json, fc439e914f8b39, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c908c65e1501fe",
+    "sourceReference": "Source archive materials/questions.json, c908c65e1501fe, 0610 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-2.2.1",
+      "0610-2.2.2",
+      "0610-2.2.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bef3491f3a8147",
+    "sourceReference": "Source archive materials/questions.json, bef3491f3a8147, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-99ad6e70f000ef",
+    "sourceReference": "Source archive materials/questions.json, 99ad6e70f000ef, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9c9337033f31fc",
+    "sourceReference": "Source archive materials/questions.json, 9c9337033f31fc, 0610 · 3.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-3.2.5",
+      "0610-3.2.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-549516faeae206",
+    "sourceReference": "Source archive materials/questions.json, 549516faeae206, 0610 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-2.2.1",
+      "0610-2.2.2",
+      "0610-2.2.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ec4443a5265f14",
+    "sourceReference": "Source archive materials/questions.json, ec4443a5265f14, 0610 · 2.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-2.2.1",
+      "0610-2.2.2",
+      "0610-2.2.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-12e5754789a791",
+    "sourceReference": "Source archive materials/questions.json, 12e5754789a791, 0610 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-2.1.3",
+      "0610-2.1.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d784ddd350d430",
+    "sourceReference": "Source archive materials/questions.json, d784ddd350d430, 0610 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-4.1.3",
+      "0610-4.1.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c08fdd35d82fe2",
+    "sourceReference": "Source archive materials/questions.json, c08fdd35d82fe2, 0610 · 2.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-2.1.3",
+      "0610-2.1.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7cc76a015ae033",
+    "sourceReference": "Source archive materials/questions.json, 7cc76a015ae033, 0610 · 7.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.4.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f8bf58abde3729",
+    "sourceReference": "Source archive materials/questions.json, f8bf58abde3729, 0610 · 7.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.4.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2b88a340797719",
+    "sourceReference": "Source archive materials/questions.json, 2b88a340797719, 0610 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-4.1.3",
+      "0610-4.1.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c1f16fd9163560",
+    "sourceReference": "Source archive materials/questions.json, c1f16fd9163560, 0610 · 7.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.3.2",
+      "0610-7.3.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-27b127ca41786b",
+    "sourceReference": "Source archive materials/questions.json, 27b127ca41786b, 0610 · 7.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.2.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-6bb95bf1cbb1b2",
+    "sourceReference": "Source archive materials/questions.json, 6bb95bf1cbb1b2, 0610 · 7.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.5.1",
+      "0610-7.5.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-277fcb37cc3b8e",
+    "sourceReference": "Source archive materials/questions.json, 277fcb37cc3b8e, 0610 · 7.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.5.1",
+      "0610-7.5.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-afc8c3a12ca1a1",
+    "sourceReference": "Source archive materials/questions.json, afc8c3a12ca1a1, 0610 · 7.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.5.1",
+      "0610-7.5.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d33b15cc363ef7",
+    "sourceReference": "Source archive materials/questions.json, d33b15cc363ef7, 0610 · 9.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-9.3.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dce876af877242",
+    "sourceReference": "Source archive materials/questions.json, dce876af877242, 0610 · 7.5; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-7.5.1",
+      "0610-7.5.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-485c6553c1c5ca",
+    "sourceReference": "Source archive materials/questions.json, 485c6553c1c5ca, 0610 · 9.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-9.3.3"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-009ef34312e334",
+    "sourceReference": "Source archive materials/questions.json, 009ef34312e334, 0610 · 9.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-9.2.1"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d88201539f68b5",
+    "sourceReference": "Source archive materials/questions.json, d88201539f68b5, 0610 · 9.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-9.4.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-de4e12e13dd470",
+    "sourceReference": "Source archive materials/questions.json, de4e12e13dd470, 0610 · 9.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-9.2.8"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a74780a4b331cc",
+    "sourceReference": "Source archive materials/questions.json, a74780a4b331cc, 0610 · 9.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-AO3-data"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dd51fdd3b7a739",
+    "sourceReference": "Source archive materials/questions.json, dd51fdd3b7a739, 0610 · 11.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-11.1.4",
+      "0610-11.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f81793582e67ca",
+    "sourceReference": "Source archive materials/questions.json, f81793582e67ca, 0610 · 11.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-11.1.4",
+      "0610-11.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9ccbc1ea9222f4",
+    "sourceReference": "Source archive materials/questions.json, 9ccbc1ea9222f4, 0610 · 11.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-11.1.4",
+      "0610-11.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7f7a9eec382a47",
+    "sourceReference": "Source archive materials/questions.json, 7f7a9eec382a47, 0610 · 11.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-11.1.4",
+      "0610-11.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-738ed298dc3856",
+    "sourceReference": "Source archive materials/questions.json, 738ed298dc3856, 0610 · 11.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-11.1.4",
+      "0610-11.1.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-17112b82713b75",
+    "sourceReference": "Source archive materials/questions.json, 17112b82713b75, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ef1702da81ba20",
+    "sourceReference": "Source archive materials/questions.json, ef1702da81ba20, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-017d24ddcf2a1f",
+    "sourceReference": "Source archive materials/questions.json, 017d24ddcf2a1f, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d0a0eb7d8a4252",
+    "sourceReference": "Source archive materials/questions.json, d0a0eb7d8a4252, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-dfe0a8689f78a5",
+    "sourceReference": "Source archive materials/questions.json, dfe0a8689f78a5, 0610 · 6.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-6.1.2",
+      "0610-6.1.6"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c31de5c06b1865",
+    "sourceReference": "Source archive materials/questions.json, c31de5c06b1865, 0610 · 8.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-933e9d841ab4a4",
+    "sourceReference": "Source archive materials/questions.json, 933e9d841ab4a4, 0610 · 8.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-98724e914e45be",
+    "sourceReference": "Source archive materials/questions.json, 98724e914e45be, 0610 · 8.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cba0a624c7a838",
+    "sourceReference": "Source archive materials/questions.json, cba0a624c7a838, 0610 · 8.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-63413f8b977148",
+    "sourceReference": "Source archive materials/questions.json, 63413f8b977148, 0610 · 8.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-8.3.3",
+      "0610-8.3.1",
+      "0610-8.3.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c702e02644fde9",
+    "sourceReference": "Source archive materials/questions.json, c702e02644fde9, 0610 · 14.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.1.4",
+      "0610-14.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-41c14a4e884bd3",
+    "sourceReference": "Source archive materials/questions.json, 41c14a4e884bd3, 0610 · 14.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.2.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9992c9a8fd1cd6",
+    "sourceReference": "Source archive materials/questions.json, 9992c9a8fd1cd6, 0610 · 14.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.1.4",
+      "0610-14.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-aadebfabd8ce2a",
+    "sourceReference": "Source archive materials/questions.json, aadebfabd8ce2a, 0610 · 14.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.1.4",
+      "0610-14.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7e88a160da8b0a",
+    "sourceReference": "Source archive materials/questions.json, 7e88a160da8b0a, 0610 · 14.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.1.4",
+      "0610-14.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-be74bd81b83e54",
+    "sourceReference": "Source archive materials/questions.json, be74bd81b83e54, 0610 · 14.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.4.2",
+      "0610-14.4.8",
+      "0610-14.4.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5324f1dfc7a602",
+    "sourceReference": "Source archive materials/questions.json, 5324f1dfc7a602, 0610 · 14.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.4.2",
+      "0610-14.4.8",
+      "0610-14.4.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4b8ffe4b08a97b",
+    "sourceReference": "Source archive materials/questions.json, 4b8ffe4b08a97b, 0610 · 14.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.4.2",
+      "0610-14.4.8",
+      "0610-14.4.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a6937136ae6c34",
+    "sourceReference": "Source archive materials/questions.json, a6937136ae6c34, 0610 · 14.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.4.2",
+      "0610-14.4.8",
+      "0610-14.4.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-acc14a7853b0c8",
+    "sourceReference": "Source archive materials/questions.json, acc14a7853b0c8, 0610 · 14.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-14.4.2",
+      "0610-14.4.8",
+      "0610-14.4.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0eb5d9a3eafb10",
+    "sourceReference": "Source archive materials/questions.json, 0eb5d9a3eafb10, 0610 · 16.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-16.3.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0245122a73398e",
+    "sourceReference": "Source archive materials/questions.json, 0245122a73398e, 0610 · 16.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-16.3.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8d1c07f6961fe8",
+    "sourceReference": "Source archive materials/questions.json, 8d1c07f6961fe8, 0610 · 16.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-16.3.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-63e76988934822",
+    "sourceReference": "Source archive materials/questions.json, 63e76988934822, 0610 · 16.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-16.3.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7414e95a8cc82f",
+    "sourceReference": "Source archive materials/questions.json, 7414e95a8cc82f, 0610 · 16.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-16.3.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8c198d71995e8f",
+    "sourceReference": "Source archive materials/questions.json, 8c198d71995e8f, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-199fb1a8bbb4fc",
+    "sourceReference": "Source archive materials/questions.json, 199fb1a8bbb4fc, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-c91a24e55dd06a",
+    "sourceReference": "Source archive materials/questions.json, c91a24e55dd06a, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-8faf2b2cd3cf39",
+    "sourceReference": "Source archive materials/questions.json, 8faf2b2cd3cf39, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-680f011648c70a",
+    "sourceReference": "Source archive materials/questions.json, 680f011648c70a, 0610 · 17.4; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-17.4.4",
+      "0610-17.4.6",
+      "0610-17.4.11",
+      "0610-17.4.12",
+      "0610-17.4.8",
+      "0610-17.4.9",
+      "0610-17.4.13"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3f7bd26ac91c29",
+    "sourceReference": "Source archive materials/questions.json, 3f7bd26ac91c29, 0610 · 18.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-18.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-086be0254dd74b",
+    "sourceReference": "Source archive materials/questions.json, 086be0254dd74b, 0610 · 18.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-18.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5baa4f79cae265",
+    "sourceReference": "Source archive materials/questions.json, 5baa4f79cae265, 0610 · 18.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-18.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2434fdbdb0eabc",
+    "sourceReference": "Source archive materials/questions.json, 2434fdbdb0eabc, 0610 · 18.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-18.1.6",
+      "0610-18.1.7"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ab72d8d9602b08",
+    "sourceReference": "Source archive materials/questions.json, ab72d8d9602b08, 0610 · 18.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-18.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-227e46f9a4766c",
+    "sourceReference": "Source archive materials/questions.json, 227e46f9a4766c, 0610 · 19.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-19.2.6",
+      "0610-19.2.14",
+      "0610-19.2.4",
+      "0610-19.2.5",
+      "0610-19.2.9"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9cab2b4d7b5892",
+    "sourceReference": "Source archive materials/questions.json, 9cab2b4d7b5892, 0610 · 19.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-19.1.1"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-134eda2d50b4f2",
+    "sourceReference": "Source archive materials/questions.json, 134eda2d50b4f2, 0610 · 19.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-19.2.6",
+      "0610-19.2.14",
+      "0610-19.2.4",
+      "0610-19.2.5",
+      "0610-19.2.9"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-218fe2ca1a274f",
+    "sourceReference": "Source archive materials/questions.json, 218fe2ca1a274f, 0610 · 19.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": ["0610-19.3.3"],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-09da2e9c6ade7b",
+    "sourceReference": "Source archive materials/questions.json, 09da2e9c6ade7b, 0610 · 19.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-19.2.6",
+      "0610-19.2.14",
+      "0610-19.2.4",
+      "0610-19.2.5",
+      "0610-19.2.9"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f6fbb85e75480f",
+    "sourceReference": "Source archive materials/questions.json, f6fbb85e75480f, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-a147e9468bc7e6",
+    "sourceReference": "Source archive materials/questions.json, a147e9468bc7e6, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-88c08826911f3d",
+    "sourceReference": "Source archive materials/questions.json, 88c08826911f3d, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bd9f20ab011b04",
+    "sourceReference": "Source archive materials/questions.json, bd9f20ab011b04, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2672563f4faa14",
+    "sourceReference": "Source archive materials/questions.json, 2672563f4faa14, 0610 · AO3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-AO3-design",
+      "0610-AO3-data",
+      "0610-AO3-performance"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-4fef04c9018c5a",
+    "sourceReference": "Source archive materials/questions.json, 4fef04c9018c5a, 0610 · 20.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-20.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-65b3ae1790559f",
+    "sourceReference": "Source archive materials/questions.json, 65b3ae1790559f, 0610 · 20.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-20.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-138501c3b5e7d2",
+    "sourceReference": "Source archive materials/questions.json, 138501c3b5e7d2, 0610 · 20.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-20.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e4182d70d6ca4e",
+    "sourceReference": "Source archive materials/questions.json, e4182d70d6ca4e, 0610 · 20.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-20.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-de3e28b0af251c",
+    "sourceReference": "Source archive materials/questions.json, de3e28b0af251c, 0610 · 20.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-20.3.1"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-5e68e2274f7478",
+    "sourceReference": "Source archive materials/questions.json, 5e68e2274f7478, 0610 · 9.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-9.3.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-db01ee49acd6d1",
+    "sourceReference": "Source archive materials/questions.json, db01ee49acd6d1, 0610 · 13.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-13.1.1",
+      "0610-13.1.2",
+      "0610-13.1.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-71c141d39f66b4",
+    "sourceReference": "Source archive materials/questions.json, 71c141d39f66b4, 0610 · 13.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-13.1.1",
+      "0610-13.1.2",
+      "0610-13.1.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-0c8e539f67d774",
+    "sourceReference": "Source archive materials/questions.json, 0c8e539f67d774, 0610 · 13.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-13.1.1",
+      "0610-13.1.2",
+      "0610-13.1.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-3a13f687c2e31b",
+    "sourceReference": "Source archive materials/questions.json, 3a13f687c2e31b, 0610 · 13.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-13.1.1",
+      "0610-13.1.2",
+      "0610-13.1.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-bbddd270a3f235",
+    "sourceReference": "Source archive materials/questions.json, bbddd270a3f235, 0610 · 1.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-1.3.2",
+      "0610-1.3.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-cf7dccb34a5b47",
+    "sourceReference": "Source archive materials/questions.json, cf7dccb34a5b47, 0610 · 1.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-1.3.2",
+      "0610-1.3.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e3ba89fa09c027",
+    "sourceReference": "Source archive materials/questions.json, e3ba89fa09c027, 0610 · 1.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-1.2.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-d226c2ffa64694",
+    "sourceReference": "Source archive materials/questions.json, d226c2ffa64694, 0610 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-4.1.3",
+      "0610-4.1.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-125a25faa44146",
+    "sourceReference": "Source archive materials/questions.json, 125a25faa44146, 0610 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-4.1.3",
+      "0610-4.1.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-b0af4a61916ad6",
+    "sourceReference": "Source archive materials/questions.json, b0af4a61916ad6, 0610 · 4.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-4.1.3",
+      "0610-4.1.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-9b57f7c241d708",
+    "sourceReference": "Source archive materials/questions.json, 9b57f7c241d708, 0610 · 10.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-10.1.4",
+      "0610-10.1.3",
+      "0610-10.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-2c40589242b89b",
+    "sourceReference": "Source archive materials/questions.json, 2c40589242b89b, 0610 · 10.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-10.1.4",
+      "0610-10.1.3",
+      "0610-10.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-46e5b88d595d5b",
+    "sourceReference": "Source archive materials/questions.json, 46e5b88d595d5b, 0610 · 10.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-10.1.4",
+      "0610-10.1.3",
+      "0610-10.1.5"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-ebe30e13846920",
+    "sourceReference": "Source archive materials/questions.json, ebe30e13846920, 0610 · 12.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-12.3.3",
+      "0610-12.3.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-fb7de6a2d039bb",
+    "sourceReference": "Source archive materials/questions.json, fb7de6a2d039bb, 0610 · 12.3; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-12.3.3",
+      "0610-12.3.4"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7572705f0ef227",
+    "sourceReference": "Source archive materials/questions.json, 7572705f0ef227, 0610 · 12.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-12.2.1",
+      "0610-12.2.2"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-286df26a6b9eb1",
+    "sourceReference": "Source archive materials/questions.json, 286df26a6b9eb1, 0610 · 15.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-15.1.2",
+      "0610-15.1.4",
+      "0610-15.1.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-f6daaebce870c5",
+    "sourceReference": "Source archive materials/questions.json, f6daaebce870c5, 0610 · 15.1; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-15.1.2",
+      "0610-15.1.4",
+      "0610-15.1.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-e035ce4d69142a",
+    "sourceReference": "Source archive materials/questions.json, e035ce4d69142a, 0610 · 21.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-21.2.1",
+      "0610-21.2.2",
+      "0610-21.2.3"
+    ],
+    "rights": "link-only"
+  },
+  {
+    "sourceId": "legacy-7b2f54936a224a",
+    "sourceReference": "Source archive materials/questions.json, 7b2f54936a224a, 0610 · 21.2; subsection-level reference only.",
+    "decision": "reference-only",
+    "reason": "Retain the source item as a coverage reference. Do not distribute it as an official question. New items use independent wording and examples; broad written explanations are not auto-marked.",
+    "objectiveIds": [
+      "0610-21.2.1",
+      "0610-21.2.2",
+      "0610-21.2.3"
+    ],
+    "rights": "link-only"
+  }
+]

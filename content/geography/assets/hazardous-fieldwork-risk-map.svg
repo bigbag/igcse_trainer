@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 244" role="img" aria-labelledby="title">
+  <title id="title">Simulated flood-risk survey map</title>
+  <rect width="445" height="244" fill="#f6f6eb"/>
+  <path d="M0 186Q150 166 240 190T445 180V207Q375 235 240 212T0 212Z" fill="#a9d5ed"/>
+  <path d="M82 45V174" fill="none" stroke="#607066" stroke-width="4" stroke-dasharray="7 5"/>
+  <g fill="#245d4b"><circle cx="82" cy="61" r="5"/><circle cx="82" cy="111" r="5"/><circle cx="82" cy="161" r="5"/></g>
+  <g fill="#20332e" font-family="system-ui,sans-serif" font-size="16">
+    <text x="14" y="29">Simulated public viewpoints</text><text x="394" y="37">↑ N</text>
+    <text x="99" y="66">Raised park entrance</text><text x="99" y="114">Level school entrance</text>
+    <text x="99" y="166">Low underpass · blocked drain</text><text x="311" y="206">River</text>
+    <text x="14" y="235">Dashed line: survey route · not to scale</text>
+  </g>
+</svg>
