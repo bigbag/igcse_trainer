@@ -57,7 +57,8 @@ export function updateShell(shell: Shell, state: LearnerState, levels: readonly 
     const exams = link('Mock exams',`#/exams/${state.courseId}`);
     const revision = link('Exam revision','#/exam-revision');
     if (route.kind === 'exam-revision') revision.setAttribute('aria-current','page');
-    if (route.kind === 'ixl') revision.setAttribute('aria-current','location');
+    const ixl = link('Practise with IXL','#/ixl');
+    if (route.kind === 'ixl') ixl.setAttribute('aria-current','page');
     const profile = link('Progress','#/profile');
     if (route.kind === 'profile') profile.setAttribute('aria-current','page');
     if (route.kind === 'manage-progress') profile.setAttribute('aria-current','location');
@@ -65,6 +66,6 @@ export function updateShell(shell: Shell, state: LearnerState, levels: readonly 
     if (route.kind === 'exam-list') exams.setAttribute('aria-current','page');
     if (route.kind === 'topic' || route.kind === 'practice') topics.setAttribute('aria-current','location');
     if (route.kind === 'review') (state.activeAttempt?.mode === 'exam' ? exams : topics).setAttribute('aria-current','location');
-    shell.nav.append(topics,exams,revision,profile);
+    shell.nav.append(topics,exams,revision,ixl,profile);
   }
 }

@@ -4,7 +4,6 @@ import { el, link } from './shell.ts';
 export function renderExamRevision(): HTMLElement {
   const page = el('section');
   page.append(el('h1','Exam revision'),el('p','Year 11 IGCSE · 2027','lead'));
-  const extra = el('p'); extra.append(link('Practise with IXL · Biology and Mathematics','#/ixl')); page.append(extra);
   for (const kind of ['mock','final'] as const) {
     const section = el('section');
     const heading = el('h2',kind === 'mock' ? 'January mock priorities' : 'Final exam syllabus');
