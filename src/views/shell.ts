@@ -41,12 +41,12 @@ export function renderShell(catalog: Catalog, actions: {course:(id:string) => vo
   content.append(notice,main,footer); root.replaceChildren(skip,header,content);
   return {main,notice,nav,controls,course,level};
 }
-export function updateShell(shell: Shell, state: LearnerState, levels: readonly Level[], route: Route): void {
+export function updateShell(shell: Shell, state: LearnerState, levels: readonly Level[], route: Route, viewLevelId: string): void {
   const locked = state.activeAttempt?.mode === 'exam' && state.activeAttempt.status !== 'complete';
-  shell.controls.hidden = route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision';
+  shell.controls.hidden = route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision' || route.kind === 'ixl';
   shell.course.value = state.courseId; shell.course.disabled = locked;
   shell.level.replaceChildren(...levels.map(l => new Option(l.title,l.id)));
-  shell.level.value = state.levelId; shell.level.disabled = locked || levels.length === 1;
+  shell.level.value = viewLevelId; shell.level.disabled = locked || levels.length === 1;
   shell.nav.replaceChildren();
   if (locked) {
     const current = link('Current mock exam',`#/exam/${state.activeAttempt!.id}`);
@@ -57,6 +57,7 @@ export function updateShell(shell: Shell, state: LearnerState, levels: readonly 
     const exams = link('Mock exams',`#/exams/${state.courseId}`);
     const revision = link('Exam revision','#/exam-revision');
     if (route.kind === 'exam-revision') revision.setAttribute('aria-current','page');
+    if (route.kind === 'ixl') revision.setAttribute('aria-current','location');
     const profile = link('Progress','#/profile');
     if (route.kind === 'profile') profile.setAttribute('aria-current','page');
     if (route.kind === 'manage-progress') profile.setAttribute('aria-current','location');

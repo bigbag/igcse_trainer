@@ -20,6 +20,7 @@ import { renderSolution } from './views/solution.ts';
 import { renderReview } from './views/review.ts';
 import { renderCoverage } from './views/coverage.ts';
 import { renderExamRevision } from './views/exam-revision.ts';
+import { renderIxlPractice } from './views/ixl-practice.ts';
 import { renderManageProgress, renderProfile } from './views/profile.ts';
 
 const base = new URL(import.meta.env.BASE_URL,document.baseURI).href;
@@ -53,10 +54,10 @@ function save(): void {
 function go(hash: string): void { if (location.hash === hash) void render(); else location.hash = hash; }
 function routeHash(route: Route): string {
   if (route.kind === 'home') return `#/course/${route.courseId ?? state.courseId}`;
-  if (route.kind === 'topic') return `#/topic/${route.courseId}/${route.topicId}`;
+  if (route.kind === 'topic') return `#/topic/${route.courseId}/${route.topicId}${route.levelId ? `/${route.levelId}` : ''}`;
   if (route.kind === 'exam-list') return `#/exams/${route.courseId}`;
   if (route.kind === 'coverage') return `#/coverage/${route.courseId}`;
-  if (route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision') return `#/${route.kind}`;
+  if (route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision' || route.kind === 'ixl') return `#/${route.kind}`;
   return `#/${route.kind}/${route.attemptId}`;
 }
 function answered(attempt: Attempt): number {
@@ -227,19 +228,20 @@ async function render(): Promise<void> {
     const active = 'attemptId' in route ? state.activeAttempt : null;
     const courseId = active?.courseId ?? ('courseId' in route ? route.courseId : undefined) ?? state.courseId;
     const entry = catalog.courses.find(c => c.id === courseId) ?? catalog.courses[0];
-    const pack = active || route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision' ? null : await loadCourse(entry,base);
+    const pack = active || route.kind === 'profile' || route.kind === 'manage-progress' || route.kind === 'exam-revision' || route.kind === 'ixl' ? null : await loadCourse(entry,base);
     if (version !== generation) return;
     current = pack; state.courseId = active?.courseId ?? entry.id;
-    if (active) state.levelId = active.levelId;
-    else if (!entry.levels.some(l => l.id === state.levelId)) state.levelId = entry.defaultLevelId;
+    if (!entry.levels.some(l => l.id === state.levelId)) state.levelId = entry.defaultLevelId;
     route = resolveRoute(route,state,pack);
+    const viewLevelId = active?.levelId ?? (route.kind === 'topic' ? route.levelId : undefined) ?? state.levelId;
     if (location.hash !== routeHash(route)) history.replaceState(null,'',routeHash(route));
     const levels = active && !entry.levels.some(level => level.id === active.levelId) ? [{id:active.levelId,title:active.content.levelTitle}] : entry.levels;
-    updateShell(shell,state,levels,route); shell.main.dataset.level = state.levelId;
+    updateShell(shell,state,levels,route,viewLevelId); shell.main.dataset.level = viewLevelId;
     let view: HTMLElement;
     if (route.kind === 'profile') view = renderProfile(catalog.courses,state);
     else if (route.kind === 'manage-progress') view = renderManageProgress(catalog.courses,state,resetSubjects);
     else if (route.kind === 'exam-revision') view = renderExamRevision();
+    else if (route.kind === 'ixl') view = renderIxlPractice();
     else if (active) {
       if (route.kind === 'review') {
         const review = getReview(active);
@@ -255,7 +257,7 @@ async function render(): Promise<void> {
       const schoolScope = stAndrews[pack.course.id][topic.id];
       for (const id of topic.objectiveIds) {
         const objective = pack.objectives.find(o => o.id === id)!;
-        if (!objective.levelIds.includes(state.levelId)) continue;
+        if (!objective.levelIds.includes(viewLevelId)) continue;
         const item = el('li',objective.title);
         if (schoolScope && schoolScope !== true && schoolScope.includes(id)) item.append(schoolBadge());
         list.append(item);
@@ -263,10 +265,10 @@ async function render(): Promise<void> {
       objectives.append(list); view.append(topicNavigation,objectives);
       const draft = state.activeAttempt;
       const resume = draft?.mode === 'practice' && draft.status !== 'complete' && draft.courseId === pack.course.id
-        && draft.levelId === state.levelId && draft.topicId === topic.id ? draft : undefined;
-      view.append(renderLesson(pack.lessons.find(l => l.topicId === topic.id)!,state.levelId,
+        && draft.levelId === viewLevelId && draft.topicId === topic.id ? draft : undefined;
+      view.append(renderLesson(pack.lessons.find(l => l.topicId === topic.id)!,viewLevelId,
         topic.assessment !== 'direct' ? undefined : resume ? {resume:() => go(`#/practice/${resume.id}`)} : {
-          start:count => begin({mode:'practice',topicId:topic.id,levelId:state.levelId,count}),
+          start:count => begin({mode:'practice',topicId:topic.id,levelId:viewLevelId,count}),
           extended:pack.course.id === 'mathematics' || groupedPracticeKind(pack.course.id,topic.id) !== undefined,
         }));
     } else if (route.kind === 'coverage') view = renderCoverage(pack,state.levelId);
@@ -277,7 +279,7 @@ async function render(): Promise<void> {
     updateExamNavigation(); tick();
     const heading = shell.main.querySelector<HTMLElement>(route.kind === 'practice' && state.activeAttempt?.status === 'solution' ? '.solution h2' : 'h1');
     if (heading) { heading.tabIndex = -1; heading.focus(); }
-    document.title = `${route.kind === 'profile' ? 'Progress' : route.kind === 'manage-progress' ? 'Manage progress' : route.kind === 'exam-revision' ? 'Exam revision' : active?.content.courseTitle ?? entry.title} · Year 11 Study desk`;
+    document.title = `${route.kind === 'profile' ? 'Progress' : route.kind === 'manage-progress' ? 'Manage progress' : route.kind === 'exam-revision' ? 'Exam revision' : route.kind === 'ixl' ? 'Practise with IXL' : active?.content.courseTitle ?? entry.title} · Year 11 Study desk`;
   } catch (error) {
     if (version !== generation) return;
     const recovery = error instanceof CourseRevisionMismatch

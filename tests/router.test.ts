@@ -20,6 +20,18 @@ test('direct topic hashes parse and malformed paths safely return home', () => {
   assert.deepEqual(parseRoute('#/exam-revision'),{kind:'exam-revision'});
   for (const hash of ['#/topic/mathematics/%zz','#/topic/unknown/cells','#/exam/a/extra','#/exam-revision/biology']) assert.deepEqual(parseRoute(hash),{kind:'home'});
 });
+
+test('IXL and Higher lesson URLs open directly', () => {
+  assert.deepEqual(parseRoute('#/ixl'),{kind:'ixl'});
+  const higher = structuredClone(course);
+  higher.topics[0].levelIds = ['higher'];
+  const route = parseRoute('#/topic/mathematics/percentages/higher');
+  assert.deepEqual(resolveRoute(route,state(),higher),{kind:'topic',courseId:'mathematics',topicId:'percentages',levelId:'higher'});
+  for (const hash of ['#/topic/biology/cells/higher','#/topic/mathematics/percentages/standard','#/ixl/extra']) {
+    assert.deepEqual(parseRoute(hash),{kind:'home'});
+  }
+  assert.deepEqual(resolveRoute(parseRoute('#/topic/mathematics/missing/higher'),state(),higher),{kind:'home',courseId:'mathematics'});
+});
 test('unknown or ineligible topic routes do not render unavailable lessons', () => {
   assert.deepEqual(resolveRoute({kind:'topic',courseId:'mathematics',topicId:'missing'},state(),course),{kind:'home',courseId:'mathematics'});
   const higher = structuredClone(course);
@@ -29,7 +41,7 @@ test('unknown or ineligible topic routes do not render unavailable lessons', () 
 test('an active exam blocks lessons, coverage and earlier reviews until finalisation', () => {
   const learner = state();
   learner.activeAttempt = startAttempt(course,{mode:'exam',blueprintId:'maths-practice'},{id:'active',now:1000,random:() => 0.5,progress:{results:{},lastVariantByFamily:{}}});
-  for (const route of ['#/topic/mathematics/percentages','#/review/older','#/coverage/biology','#/profile','#/manage-progress','#/exam-revision']) assert.deepEqual(resolveRoute(parseRoute(route),learner,course),{kind:'exam',attemptId:'active'});
+  for (const route of ['#/topic/mathematics/percentages','#/topic/mathematics/percentages/higher','#/review/older','#/coverage/biology','#/profile','#/manage-progress','#/exam-revision','#/ixl']) assert.deepEqual(resolveRoute(parseRoute(route),learner,course),{kind:'exam',attemptId:'active'});
   transition(learner.activeAttempt,{type:'tick'},61000);
   assert.deepEqual(resolveRoute({kind:'exam',attemptId:'active'},learner,course),{kind:'review',attemptId:'active'});
   assert.deepEqual(resolveRoute({kind:'profile'},learner,null),{kind:'profile'});

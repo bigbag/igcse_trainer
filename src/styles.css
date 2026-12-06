@@ -34,3 +34,4 @@ main :where(p,ul,ol,pre,blockquote,.option>span):not(.profile-history){max-inlin
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 .course-controls[hidden]{display:none}
 .profile-subject{border-top:1px solid var(--border);padding-block:20px}.profile-subject:last-child{padding-bottom:0}.profile-subject details{margin-bottom:16px}
+.ixl-topic{border-top:1px solid var(--border);margin-bottom:8px}.ixl-topic summary{padding-block:6px;font-weight:650}.ixl-topic a{display:inline-block;padding-block:2px}
